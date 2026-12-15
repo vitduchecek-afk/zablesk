@@ -50,3 +50,18 @@ describe('fetchery', () => {
     expect(items[0].summary).toBe('Dec 12, 2026');
   });
 });
+
+describe('rss 1.0 / rdf', () => {
+  it('parses RDF items (Nature)', async () => {
+    const { parseFeed } = await import('../src/fetchers/rss');
+    const xml = `<?xml version="1.0"?><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <channel rdf:about="x"><title>Nature</title></channel>
+      <item rdf:about="https://www.nature.com/articles/a1"><title>Nový objev</title><link>https://www.nature.com/articles/a1</link><description>Popis objevu</description><dc:date>2026-12-14</dc:date></item>
+      <item rdf:about="https://www.nature.com/articles/a2"><title>Druhý</title><link>https://www.nature.com/articles/a2</link></item>
+    </rdf:RDF>`;
+    const items = parseFeed(xml, 'nature');
+    expect(items).toHaveLength(2);
+    expect(items[0]).toMatchObject({ title: 'Nový objev', url: 'https://www.nature.com/articles/a1', summary: 'Popis objevu' });
+    expect(items[0].publishedAt).toMatch(/^2026-12-14/);
+  });
+});

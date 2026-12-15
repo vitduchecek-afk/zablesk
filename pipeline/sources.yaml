@@ -109,6 +109,7 @@ sources:
     topics: [ai-news]
     language: en
     enabled: true
+    maxPerRun: 2
     refreshMinutes: 15
 
   - id: arxiv-cs-cl
@@ -119,6 +120,7 @@ sources:
     topics: [ai-news]
     language: en
     enabled: true
+    maxPerRun: 2
     refreshMinutes: 15
 
   - id: verge-ai
@@ -151,6 +153,7 @@ sources:
     topics: [tech]
     language: en
     enabled: true
+    maxPerRun: 2
     refreshMinutes: 1440
 
   - id: ars-technica
@@ -198,6 +201,137 @@ sources:
     name: Nature (nature.rss)
     type: rss
     url: https://www.nature.com/nature.rss
+    tier: trusted
+    topics: [science]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+
+  # --- Doplněno 2026-12-15: oficiální API místo zakázaných feedů (robots.txt zakazuje /releases.atom a /api/ pro crawlery) ---
+  - id: wikipedia-cs-onthisday
+    name: Wikipedie – Tento den (cs)
+    type: wikipedia-onthisday
+    url: https://cs.wikipedia.org/api/rest_v1/feed/onthisday/selected/{MM}/{DD}
+    tier: reference
+    topics: [history, science, popculture, tech]
+    language: cs
+    enabled: true
+    refreshMinutes: 1440
+  - id: wikipedia-en-onthisday
+    name: Wikipedia – On this day (en)
+    type: wikipedia-onthisday
+    url: https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{MM}/{DD}
+    tier: reference
+    topics: [history, science, popculture, tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: gh-ollama
+    name: Ollama – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/ollama/ollama
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+  - id: gh-llama-cpp
+    name: llama.cpp – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/ggml-org/llama.cpp
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+  - id: gh-transformers
+    name: Transformers – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/huggingface/transformers
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+  - id: gh-gemini-cli
+    name: Gemini CLI – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/google-gemini/gemini-cli
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+  - id: gh-openai-python
+    name: OpenAI Python SDK – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/openai/openai-python
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+  - id: gh-langchain
+    name: LangChain – vydání (GitHub)
+    type: github-releases
+    url: https://github.com/langchain-ai/langchain
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  # --- Kurátorské YouTube kanály (YouTube Data API v3, volitelný YOUTUBE_API_KEY). ID ověřena 2026-12-15. ---
+  # Vzdělávací kanály jsou na mém kurátorském seznamu jako 'trusted'; změň tier, pokud jim nedůvěřuješ.
+  - id: yt-google-deepmind
+    name: Google DeepMind (YouTube)
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: yt-openai
+    name: OpenAI (YouTube)
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: yt-two-minute-papers
+    name: Two Minute Papers
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg
+    tier: trusted
+    topics: [ai-news, tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: yt-3blue1brown
+    name: 3Blue1Brown
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+    tier: trusted
+    topics: [science, tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: yt-veritasium
+    name: Veritasium
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA
+    tier: trusted
+    topics: [science, tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+  - id: yt-kurzgesagt
+    name: Kurzgesagt – In a Nutshell
+    type: youtube-api
+    url: https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q
     tier: trusted
     topics: [science]
     language: en

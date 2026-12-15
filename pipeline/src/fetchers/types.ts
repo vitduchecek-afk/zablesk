@@ -5,6 +5,8 @@ export interface RawItem {
   publishedAt: string | null;
   summary: string;
   videoId?: string;
+  videoDurationSec?: number;
+  channelName?: string;
 }
 
 export function stripHtml(s: string): string {

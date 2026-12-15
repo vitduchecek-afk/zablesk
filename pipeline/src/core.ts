@@ -153,9 +153,12 @@ export async function produceCard(
   const publishedAt = mode === 'ai' && dates.length ? new Date(Math.min(...dates)).toISOString() : now.toISOString();
   const topic = draft.topic;
   const wiki = sources.some((s) => /wikipedia\.org/i.test(s.url));
+  // Video karta: shluk obsahuje video z kurátorského kanálu → vloží se oficiální přehrávač.
+  const vid = cl.items.find((i) => i.videoId && i.videoDurationSec);
   const card: Card = {
     id: prior?.id ?? cardId(topic, cluster.key),
-    type: 'text',
+    type: vid ? 'video' : 'text',
+    ...(vid ? { video: { provider: 'youtube' as const, videoId: vid.videoId!, channelName: vid.channelName ?? smap.get(vid.sourceId)?.name ?? 'YouTube', durationSec: vid.videoDurationSec! } } : {}),
     topic,
     tags: draft.tags,
     hook: draft.hook,
@@ -254,11 +257,18 @@ export async function runAi(ctx: Ctx): Promise<void> {
     .filter((i) => {
       const n = perSource.get(i.sourceId) ?? 0;
       perSource.set(i.sourceId, n + 1);
-      return n < MAX_PER_SOURCE;
+      return n < (ctx.sources.find((x) => x.id === i.sourceId)?.maxPerRun ?? MAX_PER_SOURCE);
     })
     .filter((i) => !ctx.state.processed[canonicalUrl(i.url)]);
-  const clusters = clusterItems(fresh);
-  ctx.log.info(`režim ai: ${items.length} položek, ${fresh.length} nových, ${clusters.length} shluků`);
+  // Úspora free tieru: v jednom běhu jen N shluků, přednost mají oficiální zdroje a nejčerstvější zprávy.
+  // Zbytek se zpracuje v dalších bězích (pipeline běží každých 15 minut).
+  const smap = sourceMap(ctx.sources);
+  const tierRank = { official: 0, trusted: 1, reference: 2, general: 3 } as const;
+  const rank = (cl: Cluster) => Math.min(...cl.items.map((i) => tierRank[smap.get(i.sourceId)?.tier ?? 'general']));
+  const newest = (cl: Cluster) => Math.max(...cl.items.map((i) => Date.parse(i.publishedAt ?? '') || 0));
+  const allClusters = clusterItems(fresh).sort((a, b) => rank(a) - rank(b) || newest(b) - newest(a));
+  const clusters = allClusters.slice(0, ctx.cfg.maxClustersPerRun);
+  ctx.log.info(`režim ai: ${items.length} položek, ${fresh.length} nových, ${allClusters.length} shluků, zpracuji ${clusters.length} (MAX_CLUSTERS_PER_RUN=${ctx.cfg.maxClustersPerRun})`);
   for (const cl of clusters) {
     const cap = capsReached(ctx, 'ai');
     if (cap) {

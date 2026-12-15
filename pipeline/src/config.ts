@@ -27,6 +27,7 @@ export interface PipelineConfig {
   dailyMaxCards: number;
   dailyMaxCalls: number;
   evergreenPerDay: number;
+  maxClustersPerRun: number;
   flags: Flags;
   paths: {
     root: string;
@@ -67,6 +68,7 @@ export function loadConfig(env: NodeJS.ProcessEnv, flags: Flags, root: string = 
     dailyMaxCards: num(env, 'DAILY_MAX_CARDS', 60),
     dailyMaxCalls: num(env, 'DAILY_MAX_CALLS', 400),
     evergreenPerDay: num(env, 'EVERGREEN_PER_DAY', 20),
+    maxClustersPerRun: num(env, 'MAX_CLUSTERS_PER_RUN', 8),
     flags,
     paths: {
       root,

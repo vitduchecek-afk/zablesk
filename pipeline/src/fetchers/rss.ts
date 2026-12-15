@@ -32,8 +32,11 @@ function atomLink(link: unknown): string {
 export function parseFeed(xml: string, sourceId: string, max = 50): RawItem[] {
   const doc = parser.parse(xml) as Record<string, any>;
   const out: RawItem[] = [];
-  if (doc.rss?.channel) {
-    for (const it of arr<any>(doc.rss.channel.item)) {
+  // RSS 2.0 (<rss><channel><item>) a RSS 1.0/RDF (<rdf:RDF><item>, např. Nature) mají stejné položky.
+  const rdf = doc['rdf:RDF'];
+  if (doc.rss?.channel || rdf) {
+    const items = doc.rss?.channel ? doc.rss.channel.item : (rdf.item ?? rdf.channel?.item);
+    for (const it of arr<any>(items)) {
       const url = txt(it.link).trim();
       const title = stripHtml(txt(it.title));
       if (!url || !title) continue;
@@ -63,7 +66,7 @@ export function parseFeed(xml: string, sourceId: string, max = 50): RawItem[] {
       out.push(item);
     }
   } else {
-    throw new Error('Neznámý formát feedu (ani RSS, ani Atom)');
+    throw new Error('Neznámý formát feedu (ani RSS, RDF, ani Atom)');
   }
   return out.slice(0, max);
 }

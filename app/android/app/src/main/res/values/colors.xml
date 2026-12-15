@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zablesk_background">#15171F</color>
+    <color name="colorPrimary">#241255</color>
+    <color name="colorPrimaryDark">#15171F</color>
+    <color name="colorAccent">#8A6CFF</color>
+</resources>

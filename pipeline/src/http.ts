@@ -4,7 +4,9 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { HttpError } from './retry';
 
+// Popisný User-Agent (vyžadují ho např. podmínky Wikimedia API). Kontakt lze doplnit v .env (BOT_CONTACT, např. URL repozitáře).
 export const USER_AGENT = 'ZableskBot/0.1 (personal reader)';
+export const userAgent = () => (process.env.BOT_CONTACT ? `ZableskBot/0.1 (personal reader; ${process.env.BOT_CONTACT})` : USER_AGENT);
 export type FetchFn = (url: string, init?: { headers?: Record<string, string>; redirect?: 'follow' }) => Promise<{
   ok: boolean;
   status: number;
@@ -25,6 +27,8 @@ export interface FetchOptions {
   cacheTtlMs?: number;
   respectRobots?: boolean;
   now?: () => number;
+  /** Další hlavičky (např. x-goog-api-key pro YouTube Data API – klíč nikdy nejde do URL ani do logu). */
+  headers?: Record<string, string>;
 }
 
 // ---- robots.txt ----
@@ -126,7 +130,7 @@ async function rawGet(url: string, doFetch: FetchFn, opts: FetchOptions): Promis
       /* cache miss */
     }
   }
-  const res = await doFetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: '*/*' }, redirect: 'follow' });
+  const res = await doFetch(url, { headers: { 'User-Agent': userAgent(), Accept: '*/*', ...(opts.headers ?? {}) }, redirect: 'follow' });
   if (!res.ok) {
     const ra = Number(res.headers.get('retry-after'));
     throw new HttpError(res.status, `HTTP ${res.status} pro ${url}`, Number.isFinite(ra) && res.headers.get('retry-after') ? ra : undefined);

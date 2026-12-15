@@ -6,13 +6,15 @@ import { TOPICS } from '@zablesk/shared';
 export const SourceSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
-  type: z.enum(['rss', 'atom', 'youtube-rss', 'wikipedia-onthisday', 'html-changelog', 'hn-algolia']),
+  type: z.enum(['rss', 'atom', 'youtube-rss', 'wikipedia-onthisday', 'html-changelog', 'hn-algolia', 'github-releases', 'youtube-api']),
   url: z.string().min(1),
   tier: z.enum(['official', 'trusted', 'reference', 'general']),
   topics: z.array(z.enum(TOPICS)).min(1),
   language: z.string().min(2),
   enabled: z.boolean().default(true),
   minPoints: z.number().int().nonnegative().optional(),
+  /** Max. položek z tohoto zdroje za běh (např. arXiv, HN). */
+  maxPerRun: z.number().int().positive().optional(),
   refreshMinutes: z.number().int().positive().optional(),
 });
 export const SourcesFileSchema = z.object({ sources: z.array(SourceSchema) });

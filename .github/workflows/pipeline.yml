@@ -1,0 +1,101 @@
+# Záblesk – automatická výroba karet (Gemini API, nikdy Claude/Anthropic).
+# Spouští se až po nahrání repozitáře na GitHub a nastavení tajemství (Settings → Secrets and variables → Actions):
+#   GEMINI_API_KEY (povinné), YOUTUBE_API_KEY (volitelné).
+# Proměnné (Variables, volitelné): GEMINI_MODEL_WRITER, GEMINI_MODEL_CHECKER, DAILY_MAX_CARDS, DAILY_MAX_CALLS, MAX_CLUSTERS_PER_RUN.
+#
+# Výstup: větev "feed" obsahuje jen veřejný obsah karet (cards.json, archiv). GitHub Pages ji servíruje
+# (Settings → Pages → Branch: feed / root). Stav pipeline se drží v cache Actions, ne ve veřejné větvi.
+name: pipeline
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'   # AI novinky
+    - cron: '20 4 * * *'     # evergreen (historie, věda) + přeověření, jednou denně
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Režim (ai | evergreen | recheck | all)'
+        default: 'ai'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Bezpečnostní kontrola – žádné volání Anthropic/Claude
+        run: node scripts/check-no-anthropic.mjs
+
+      - name: Načíst větev feed do složky feed/
+        run: |
+          if git ls-remote --exit-code --heads origin feed >/dev/null; then
+            git clone --depth 1 --branch feed "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feed
+          else
+            mkdir feed && cd feed && git init -b feed && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+
+      - name: Obnovit stav pipeline
+        uses: actions/cache/restore@v4
+        with:
+          path: pipeline/state
+          key: pipeline-state-${{ github.run_id }}
+          restore-keys: pipeline-state-
+
+      - name: Spustit pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_MODEL_WRITER: ${{ vars.GEMINI_MODEL_WRITER }}
+          GEMINI_MODEL_CHECKER: ${{ vars.GEMINI_MODEL_CHECKER }}
+          DAILY_MAX_CARDS: ${{ vars.DAILY_MAX_CARDS }}
+          DAILY_MAX_CALLS: ${{ vars.DAILY_MAX_CALLS }}
+          MAX_CLUSTERS_PER_RUN: ${{ vars.MAX_CLUSTERS_PER_RUN }}
+          BOT_CONTACT: https://github.com/${{ github.repository }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "20 4 * * *" ]; then MODE=all; else MODE=ai; fi
+          fi
+          npm run start -w pipeline -- --mode "$MODE"
+
+      - name: Uložit stav pipeline
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipeline/state
+          key: pipeline-state-${{ github.run_id }}
+
+      - name: Zveřejnit feed (jen obsah karet)
+        run: |
+          cd feed
+          touch .nojekyll
+          git config user.name "zablesk-bot"
+          git config user.email "zablesk-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Žádné nové karty."; exit 0; fi
+          git commit -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin feed
+
+      - name: Log běhu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-log-${{ github.run_id }}
+          path: pipeline/logs
+          retention-days: 7
+          if-no-files-found: ignore

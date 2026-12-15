@@ -8,6 +8,7 @@ import { useFeed } from './feed/useFeed';
 import { onBackButton } from './platform/native';
 import { FeedView } from './ui/FeedView';
 import { Guard } from './ui/Guard';
+import { VideoEmbed } from './ui/VideoEmbed';
 import { BrainIcon, FlameIcon, Mark, SettingsIcon } from './ui/icons';
 import { plural } from './ui/format';
 import { Brain, Onboarding, SettingsScreen, Stats } from './ui/screens';
@@ -87,6 +88,10 @@ function Main({ settings, onSettings, onWiped }: { settings: Settings; onSetting
           onShare={feed.share}
           onSource={feed.openSource}
           onLess={feed.lessLikeThis}
+          renderMedia={(item, isActive, i) =>
+            item.card.type === 'video' && item.card.video ? (
+              <VideoEmbed video={item.card.video} active={isActive && screen === 'feed'} onOpenExternal={(url) => feed.openSource(i, url)} />
+            ) : null}
         />
       </div>
       {screen !== 'feed' && <div className="overlay-screen">

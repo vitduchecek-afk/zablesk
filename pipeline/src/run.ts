@@ -11,6 +11,7 @@ import { guardClient, runAi, type Ctx, type Logger, type Outcome } from './core'
 import { runEvergreen } from './evergreen';
 import { runRecheck } from './recheck';
 import { createMockClient } from './mock';
+import { createGeminiClient } from './gemini';
 import type { LlmClient } from './llm';
 import type { FetchOptions } from './http';
 import type { Clock } from './rateLimiter';
@@ -83,8 +84,20 @@ export async function runPipeline(cfg: PipelineConfig, deps: RunDeps = {}): Prom
     if (!sources.length) throw new ConfigError(`Zdroj "${flags.source}" neexistuje nebo je vypnutý.`);
   }
   const state = await loadState(cfg.paths.stateFile, now());
-  const rawLlm = deps.llm ?? (flags.mock ? createMockClient() : null);
-  if (!rawLlm) throw new ConfigError('Skutečný Gemini klient zatím není zapojen (milník D). Použij --mock.');
+  // Spotřeba tokenů podle modelu (zapisuje se do logu – ověření, které modely běží a kolik stojí).
+  const usage = new Map<string, { calls: number; inTok: number; outTok: number; thinkTok: number }>();
+  const rawLlm = deps.llm ?? (flags.mock
+    ? createMockClient()
+    : createGeminiClient({
+        apiKey: cfg.geminiApiKey,
+        log: (m) => log.info(m),
+        onUsage: (u) => {
+          const k = `${u.purpose}:${u.model}`;
+          const e = usage.get(k) ?? { calls: 0, inTok: 0, outTok: 0, thinkTok: 0 };
+          e.calls++; e.inTok += u.promptTokens; e.outTok += u.outputTokens; e.thinkTok += u.thoughtTokens;
+          usage.set(k, e);
+        },
+      }));
   const llm = guardClient(rawLlm, cfg, state, { sleep: deps.sleep, clock: deps.clock });
   const http: FetchOptions = deps.http ?? { cacheDir: cfg.paths.cacheDir, cacheTtlMs: 10 * 60_000 };
 
@@ -115,6 +128,7 @@ export async function runPipeline(cfg: PipelineConfig, deps: RunDeps = {}): Prom
   log.info('--- Souhrn ---');
   log.info(`přijato: ${acc.length}, zamítnuto: ${rej.length}, odstraněno: ${ctx.removeIds.length}, karet ve feedu: ${pub.feed.cards.length}, archivováno: ${pub.archivedCount}`);
   log.info(`volání LLM dnes: ${state.daily.calls}/${cfg.dailyMaxCalls}, karet dnes: ${state.daily.cards}/${cfg.dailyMaxCards}`);
+  for (const [k, e] of usage) log.info(`  spotřeba ${k}: ${e.calls} volání, vstup ${e.inTok} tok., výstup ${e.outTok} tok., přemýšlení ${e.thinkTok} tok.`);
   if (ctx.stoppedBy) log.info(`Běh ukončen předčasně kvůli stropu: ${ctx.stoppedBy}`);
   if (flags.dryRun) log.info('DRY-RUN: do feedu ani do stavu se nic nezapsalo.');
   log.info('--- Zamítnuté karty ---');

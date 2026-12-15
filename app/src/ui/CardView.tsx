@@ -31,7 +31,7 @@ function CardViewImpl({ card, kind, index, isActive, saved, onSave, onShare, onS
 
   return (
     <article
-      className={`card t-${card.topic}${revealed ? ' is-revealed' : ''}${isActive ? ' is-active' : ''}${kind === 'wow' ? ' is-wow' : ''}`}
+      className={`card t-${card.topic}${revealed ? ' is-revealed' : ''}${isActive ? ' is-active' : ''}${kind === 'wow' ? ' is-wow' : ''}${media ? ' has-media' : ''}`}
       aria-roledescription="karta"
       aria-label={card.hook}
     >

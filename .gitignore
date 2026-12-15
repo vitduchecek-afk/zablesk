@@ -17,3 +17,6 @@ pipeline/logs/
 coverage/
 *.log
 .DS_Store
+
+# Větev feed se v GitHub Actions klonuje sem; v hlavní větvi se neverzuje
+/feed/

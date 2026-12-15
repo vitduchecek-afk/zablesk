@@ -110,3 +110,15 @@ Poznámky k zařazeným:
 8. **ČT24 věda a technologie**: Důvod: rubrika RSS nebyla nalezena (404 nebo přesměrování na regionální rubriku).
 
 Počet: 6 + 7 + 2 + 1 + 1 + 1 + 1 + 1 = 20 vyřazených položek (kandidátů). Anthropic RSS (`/rss.xml`, 404) není vyřazený zdroj, protože Anthropic je zařazen přes HTML stránku /news.
+
+## Doplněk 2026-12-15 – oficiální API místo zakázaných feedů
+
+Feedy výše vyřazené kvůli robots.txt nahrazují oficiální API. robots.txt řídí prohledávače webu (crawlery), API mají vlastní podmínky. Ty dodržujeme: popisný User-Agent, cache, nízká frekvence a backoff.
+
+| id | URL | stav | podmínky |
+|---|---|---|---|
+| wikipedia-cs-onthisday | https://cs.wikipedia.org/api/rest_v1/feed/onthisday/selected/{MM}/{DD} | 200, 5 událostí (15. 12.) | Wikimedia API Usage Guidelines: programový přístup povolen s popisným User-Agentem |
+| wikipedia-en-onthisday | https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{MM}/{DD} | 200, 17 událostí | dtto |
+| gh-ollama, gh-llama-cpp, gh-transformers, gh-gemini-cli, gh-openai-python, gh-langchain | https://api.github.com/repos/{owner}/{repo}/releases | 200 | GitHub REST API, bez klíče 60 požadavků/h (6 repozitářů × 4 běhy/h = 24/h) |
+
+YouTube: `/feeds/videos.xml` zakazuje robots.txt. Videa (milník E) se proto berou z YouTube Data API v3 s volitelným klíčem `YOUTUBE_API_KEY`, nebo z ručního kurátorského seznamu `pipeline/videos.yaml`.

@@ -14,7 +14,7 @@ interface Props {
   onShare: (i: number) => void;
   onSource: (i: number, url: string) => void;
   onLess: (i: number) => void;
-  renderMedia?: (item: FeedItem, isActive: boolean) => React.ReactNode;
+  renderMedia?: (item: FeedItem, isActive: boolean, index: number) => React.ReactNode;
 }
 
 export function FeedView({ items, active, savedIds, onActive, onSave, onShare, onSource, onLess, renderMedia }: Props) {
@@ -77,7 +77,7 @@ export function FeedView({ items, active, savedIds, onActive, onSave, onShare, o
               onShare={onShare}
               onSource={onSource}
               onLess={goNext}
-              media={renderMedia?.(item, i === active)}
+              media={renderMedia?.(item, i === active, i)}
             />
           ) : null}
         </section>
