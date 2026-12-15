@@ -12,7 +12,9 @@
     "test": "npm test -w shared && npm test -w app && npm test -w pipeline --if-present",
     "check:no-anthropic": "node scripts/check-no-anthropic.mjs",
     "build:app": "npm run build -w app",
-    "pipeline": "npm run start -w pipeline --"
+    "pipeline": "npm run start -w pipeline --",
+    "apk": "node scripts/build-apk.mjs",
+    "apk:debug": "node scripts/build-apk.mjs --debug"
   },
   "devDependencies": {
     "vitest": "^4.0.0"

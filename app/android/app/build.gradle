@@ -22,8 +22,24 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // Podpis vydání: klíč leží MIMO repozitář (výchozí D:\zablesk-klice\keystore.properties,
+    // jinde lze nastavit proměnnou ZABLESK_KEYSTORE_PROPS). Bez něj se release nepodepíše.
+    def ksPropsFile = file(System.getenv("ZABLESK_KEYSTORE_PROPS") ?: "${rootDir}/../../../zablesk-klice/keystore.properties")
+    if (ksPropsFile.exists()) {
+        def ks = new Properties()
+        ksPropsFile.withInputStream { ks.load(it) }
+        signingConfigs {
+            release {
+                storeFile file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
     buildTypes {
         release {
+            if (ksPropsFile.exists()) signingConfig signingConfigs.release
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
@@ -42,12 +58,4 @@ dependencies {
 }
 
 apply from: 'capacitor.build.gradle'
-
-try {
-    def servicesJSON = file('google-services.json')
-    if (servicesJSON.text) {
-        apply plugin: 'com.google.gms.google-services'
-    }
-} catch(Exception e) {
-    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
-}
+// Bez Firebase / Google Services: aplikace nepoužívá žádnou telemetrii třetích stran.
