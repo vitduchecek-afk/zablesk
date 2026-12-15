@@ -1,0 +1,1704 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T08:00:00Z",
+  "lang": "cs",
+  "cards": [
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": 6,
+      "verification": "OFFICIAL",
+      "id": "seed-ai-news-google-flow-agent",
+      "topic": "ai-news",
+      "tags": [
+        "google",
+        "flow",
+        "video",
+        "agent"
+      ],
+      "hook": "Google Flow teď natočí video za vás",
+      "body": "Google 15. prosince představil přepracovaného agenta ve Flow. V jednom chatu naplánuje, vygeneruje, ohodnotí a upraví vícezáběrové video dlouhé až 60 sekund. Přidá namluvený komentář i hudbu z Lyrie. Zatím je to předběžný přístup pro vybrané předplatitele Google AI Ultra na webu, širší spuštění se plánuje na začátek roku 2027.",
+      "whyItMatters": "Tvorba krátkých videí se přesouvá z ručního střihu na zadání v chatu.",
+      "sayIt": "Google ve Flow spustil agenta, který z jednoho chatu udělá celé video až do minuty.",
+      "recap": "Flow agent od Googlu umí z chatu udělat video do 60 sekund; zatím jen pro Ultra.",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "sources": [
+        {
+          "name": "Google Blog: A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "tier": "official",
+          "publishedAt": "2026-12-15T18:00:00Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google 15. prosince 2026 představil přepracovaného agenta ve Flow.",
+          "status": "supported"
+        },
+        {
+          "text": "Agent v jednom chatu plánuje, generuje, hodnotí a upravuje vícezáběrová videa dlouhá až 60 sekund.",
+          "status": "supported"
+        },
+        {
+          "text": "Umí napsat a vygenerovat komentář a přidat podkladovou hudbu vytvořenou pomocí Lyrie.",
+          "status": "supported"
+        },
+        {
+          "text": "Je v předběžném přístupu pro vybrané předplatitele Google AI Ultra na webu.",
+          "status": "supported"
+        },
+        {
+          "text": "Širší spuštění je plánované na začátek roku 2027.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": 6,
+      "verification": "OFFICIAL",
+      "id": "seed-ai-news-synthid-c2pa",
+      "topic": "ai-news",
+      "tags": [
+        "google",
+        "synthid",
+        "c2pa",
+        "deepfake"
+      ],
+      "hook": "SynthID Detector teď kontroluje i C2PA značky",
+      "body": "Google 10. prosince rozšířil nástroj SynthID Detector. Nahraný obrázek, video nebo zvuk teď zkontroluje nejen na vodoznak SynthID, ale i na C2PA Content Credentials, tedy údaje o původu souboru. Vodoznaky jsou od Googlu i partnerů jako OpenAI, NVIDIA, Kakao a Apple. Novým partnerem je HeyGen.",
+      "whyItMatters": "Ověřit, zda je obsah vytvořený umělou inteligencí, je díky společným standardům snazší.",
+      "sayIt": "Google nově v detektoru SynthID čte i C2PA, takže ověří původ obrázků, videí i zvuku.",
+      "recap": "SynthID Detector kontroluje vodoznak SynthID i údaje o původu C2PA u obrázků, videa a zvuku.",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "sources": [
+        {
+          "name": "Google Blog: New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "tier": "official",
+          "publishedAt": "2026-12-10T17:00:00Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google 10. prosince 2026 oznámil aktualizaci SynthID Detectoru.",
+          "status": "supported"
+        },
+        {
+          "text": "Detektor kontroluje nahrané obrázky, videa a zvuk na C2PA Content Credentials kromě vodoznaků SynthID.",
+          "status": "supported"
+        },
+        {
+          "text": "Kontrolované vodoznaky pocházejí od Googlu a partnerů včetně OpenAI, NVIDIA, Kakao a Apple.",
+          "status": "supported"
+        },
+        {
+          "text": "HeyGen je nový partner.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.55
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": 6,
+      "verification": "OFFICIAL",
+      "id": "seed-ai-news-mistral-multimodal-embed",
+      "topic": "ai-news",
+      "tags": [
+        "mistral",
+        "embedding",
+        "open-weight",
+        "search"
+      ],
+      "hook": "Mistral otevřel model, co hledá v obrázcích i videu",
+      "body": "Mistral 30. listopadu vydal Multimodal Embed. Model má 1,24 miliardy parametrů a převádí obrázky, videa i text do jednoho společného prostoru, takže se v nich dá hledat textem. Váhy jsou na Hugging Face pod licencí Apache 2.0 a model poběží na jedné grafické kartě NVIDIA H100 nebo H200.",
+      "whyItMatters": "Vlastní vyhledávání ve fotkách a videích půjde postavit bez placeného cloudu.",
+      "sayIt": "Mistral vydal otevřený model, který dokáže hledat textem v obrázcích i videích.",
+      "recap": "Mistral Multimodal Embed: otevřený model (Apache 2.0) pro společné hledání v textu, obrázcích a videu.",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "sources": [
+        {
+          "name": "Mistral AI: Introducing Mistral Multimodal Embed",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "tier": "official",
+          "publishedAt": "2026-11-30T00:00:00Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mistral vydal model Multimodal Embed 30. listopadu 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Model má 1,24 miliardy parametrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Zobrazuje obrázky, videa a text ve vícero jazycích do jednoho sdíleného embeddingového prostoru.",
+          "status": "supported"
+        },
+        {
+          "text": "Váhy a inferenční kód jsou na Hugging Face pod licencí Apache 2.0.",
+          "status": "supported"
+        },
+        {
+          "text": "Model běží na jedné grafické kartě NVIDIA H100 nebo H200.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.5
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": 6,
+      "verification": "OFFICIAL",
+      "id": "seed-ai-news-diffusers-js",
+      "topic": "ai-news",
+      "tags": [
+        "huggingface",
+        "webgpu",
+        "diffusion",
+        "browser"
+      ],
+      "hook": "Obrázky a hudbu z AI teď vygeneruje prohlížeč",
+      "body": "Hugging Face 15. prosince ve verzi preview vydal Diffusers.js. Knihovna pouští difuzní modely lokálně v prohlížeči přes WebGPU, bez serveru a bez API klíče. Umí obrázky, krátké video i hudbu. První spuštění ale stáhne několik gigabajtů vah, které se pak uloží do mezipaměti.",
+      "whyItMatters": "Vaše zadání i výsledky zůstávají v zařízení a nic neplatíte za servery.",
+      "sayIt": "Hugging Face vydal knihovnu, která generuje obrázky, video i hudbu přímo v prohlížeči.",
+      "recap": "Diffusers.js generuje obrázky, video a hudbu lokálně v prohlížeči přes WebGPU; je ve verzi preview.",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "sources": [
+        {
+          "name": "Hugging Face Blog: Introducing Diffusers.js",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "tier": "official",
+          "publishedAt": "2026-12-15T00:00:00Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Hugging Face 15. prosince 2026 vydal Diffusers.js ve verzi preview.",
+          "status": "supported"
+        },
+        {
+          "text": "Knihovna pouští difuzní modely lokálně v prohlížeči přes WebGPU bez serveru a bez API klíče.",
+          "status": "supported"
+        },
+        {
+          "text": "Podporuje generování obrázků, videa (Wan 2.1) i hudby (ACE-Step 1.5).",
+          "status": "supported"
+        },
+        {
+          "text": "První spuštění stáhne několik gigabajtů vah, které se poté ukládají do cache.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.65
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": 6,
+      "verification": "OFFICIAL",
+      "id": "seed-ai-news-openai-skydive",
+      "topic": "ai-news",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agent",
+        "macos"
+      ],
+      "hook": "ChatGPT teď ovládá váš Mac hlasem",
+      "body": "OpenAI 14. prosince představilo Skydive, funkci desktopové aplikace ChatGPT pro macOS. Počítač ovládá hlasem nebo textem a podle OpenAI je přes desetkrát rychlejší než dosavadní ovládání počítače. Místo snímků obrazovky model dostává živý přenos plochy. Nasazuje se pro uživatele Pro mimo EHP, Británii a Švýcarsko a pro Business Premium.",
+      "whyItMatters": "AI asistenti se přesouvají od psaní odpovědí k samostatné práci v aplikacích.",
+      "sayIt": "OpenAI ukázalo Skydive, díky kterému ChatGPT ovládá počítač hlasem a údajně desetkrát rychleji.",
+      "recap": "Skydive: ChatGPT na macOS ovládá počítač hlasem nebo textem, podle OpenAI 10x rychleji než dřív.",
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "sources": [
+        {
+          "name": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "tier": "official",
+          "publishedAt": "2026-12-14T18:00:00Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "OpenAI 14. prosince 2026 představilo Skydive, funkci desktopové aplikace ChatGPT pro macOS.",
+          "status": "supported"
+        },
+        {
+          "text": "Skydive ovládá počítač hlasem nebo textem.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle OpenAI je přes desetkrát rychlejší než dosavadní ovládání počítače v ChatGPT.",
+          "status": "supported"
+        },
+        {
+          "text": "Model dostává živý přenos obrazu plochy místo smyčky snímků obrazovky.",
+          "status": "supported"
+        },
+        {
+          "text": "Nasazuje se pro uživatele Pro mimo EHP, Spojené království a Švýcarsko a pro všechny uživatele Business Premium.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-openai-prompt-caching",
+      "tags": [
+        "tokeny",
+        "cache",
+        "openai",
+        "prompt"
+      ],
+      "hook": "Šetřete tokeny: neměnný text dejte na začátek promptu",
+      "body": "OpenAI automaticky znovu využívá výpočet pro stejný začátek promptu. Funguje to jen tehdy, když se shoduje celý předchozí úsek, proto dávejte napřed pevné instrukce a sdílené podklady a proměnlivý text až nakonec. Nové zprávy přidávejte na konec. U modelů GPT-5.6 a novějších stojí čtení z cache desetinu běžné ceny vstupu.",
+      "whyItMatters": "Stejná otázka s dlouhými instrukcemi vyjde levněji a odpověď přijde dřív.",
+      "sayIt": "Když dám do promptu neměnnou část na začátek, OpenAI ji znovu nepočítá a vyjde to levněji.",
+      "recap": "Stabilní obsah na začátek, proměnlivý na konec: shodný začátek promptu se z cache účtuje levněji.",
+      "sources": [
+        {
+          "name": "OpenAI Docs: Prompt caching",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Prompt caching je u podporovaných modelů OpenAI zapnutý automaticky.",
+          "status": "supported"
+        },
+        {
+          "text": "Opětovné využití vyžaduje shodu celého předchozího začátku promptu.",
+          "status": "supported"
+        },
+        {
+          "text": "Stabilní obsah se má dávat na začátek a dynamický na konec.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové zprávy se mají přidávat na konec místo přepisování dřívějších.",
+          "status": "supported"
+        },
+        {
+          "text": "U GPT-5.6 a novějších stojí čtení z cache 0,1násobek běžné ceny vstupu.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-gemini-caching",
+      "tags": [
+        "tokeny",
+        "cache",
+        "gemini",
+        "sleva"
+      ],
+      "hook": "Gemini: opakovaný začátek promptu stojí o 95 % méně",
+      "body": "Gemini API používá implicitní cache automaticky. U modelů Gemini 4 se opakovaný vstup účtuje s 95% slevou, ale musí mít aspoň 4 096 tokenů. Aby cache zabrala, řaďte obsah od neměnného k proměnlivému: systémové instrukce a nástroje držte stejné, časové údaje a otázku dejte až do poslední zprávy. Úspora ale není zaručená.",
+      "whyItMatters": "Při dlouhých dokumentech v promptu může správné pořadí obsahu výrazně snížit účet.",
+      "sayIt": "U Gemini 4 stojí opakovaný začátek promptu o 95 procent méně, když dám proměnlivé věci nakonec.",
+      "recap": "Gemini cachuje shodný začátek promptu automaticky; neměnné dej napřed, proměnlivé nakonec.",
+      "sources": [
+        {
+          "name": "Google AI Studio Docs: Context caching",
+          "url": "https://aistudio.google.com/docs/caching",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Implicitní cache je u Gemini 2.5 a novějších zapnutá ve výchozím stavu.",
+          "status": "supported"
+        },
+        {
+          "text": "U Gemini 4 je sleva na cachovaný vstup 95 %.",
+          "status": "supported"
+        },
+        {
+          "text": "Minimální vstup pro cache u Gemini 4 a 3 je 4 096 tokenů.",
+          "status": "supported"
+        },
+        {
+          "text": "Obsah se má řadit od statického po proměnlivý a časové údaje a otázka patří do poslední zprávy.",
+          "status": "supported"
+        },
+        {
+          "text": "Dokumentace nezaručuje retenci ani úsporu.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-structured-outputs",
+      "tags": [
+        "json",
+        "schema",
+        "openai",
+        "strukturovany-vystup"
+      ],
+      "hook": "Ať AI vrací data přesně podle vašeho schématu",
+      "body": "Když chcete z AI dostat data pro program, nestačí napsat „vrať JSON“. Structured Outputs od OpenAI donutí model držet se zadaného JSON schématu, takže povinná pole i povolené hodnoty sedí. Obyčejný režim JSON zaručuje jen platný JSON, ne schéma. Odmítnutí odpovědi nebo useknutý výstup si ale musí aplikace ohlídat sama.",
+      "whyItMatters": "Program nemusí hádat, jak odpověď vypadá, a méně se rozbíjí.",
+      "sayIt": "Structured Outputs zaručí, že odpověď AI sedí na schéma, což prostý JSON režim nedokáže.",
+      "recap": "Structured Outputs hlídá JSON schéma; JSON mode zaručí jen platný JSON. Odmítnutí kontroluj sám.",
+      "sources": [
+        {
+          "name": "OpenAI Docs: Structured Outputs",
+          "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Structured Outputs omezuje výstup modelu na JSON schéma, které zadáte.",
+          "status": "supported"
+        },
+        {
+          "text": "Zaručuje dodržení povinných polí a hodnot enum.",
+          "status": "supported"
+        },
+        {
+          "text": "Režim JSON zaručuje platný JSON, ale ne dodržení schématu.",
+          "status": "supported"
+        },
+        {
+          "text": "Aplikace musí sama ošetřit odmítnutí, neúplné odpovědi a chyby.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.5
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-retrieval-rag",
+      "tags": [
+        "rag",
+        "vektory",
+        "vyhledavani",
+        "openai"
+      ],
+      "hook": "AI hledá ve vašich souborech podle smyslu, ne slov",
+      "body": "Základ RAG: vaše soubory se rozdělí na kousky, převedou na vektory a uloží do vektorového úložiště. Při dotazu pak hledání podle významu najde relevantní úryvky, i když sdílejí s dotazem málo slov. Úryvky spolu s otázkou předáte modelu, který z nich odpoví. Výchozí kousek má v dokumentaci OpenAI 800 tokenů s překryvem 400.",
+      "whyItMatters": "Model se opírá o vaše vlastní podklady a nemusí si odpovědi vymýšlet.",
+      "sayIt": "RAG znamená, že AI nejdřív vyhledá správné úryvky z mých souborů a až z nich odpovídá.",
+      "recap": "RAG: soubory na kousky, vektory, hledání podle významu, nalezené úryvky dát modelu k odpovědi.",
+      "sources": [
+        {
+          "name": "OpenAI Docs: Retrieval",
+          "url": "https://developers.openai.com/api/docs/guides/retrieval",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Soubory přidané do vektorového úložiště se automaticky dělí na části, převádí na embeddingy a indexují.",
+          "status": "supported"
+        },
+        {
+          "text": "Sémantické hledání najde výsledky i při minimální shodě klíčových slov.",
+          "status": "supported"
+        },
+        {
+          "text": "Nalezené úryvky se předají spolu s dotazem chatovacímu modelu, který odpoví na jejich základě.",
+          "status": "supported"
+        },
+        {
+          "text": "Výchozí velikost části je 800 tokenů s překryvem 400 tokenů.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.55
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-context-window",
+      "tags": [
+        "kontext",
+        "context-rot",
+        "anthropic",
+        "pamet"
+      ],
+      "hook": "Víc kontextu pro AI neznamená vždy lépe",
+      "body": "Kontextové okno je pracovní paměť modelu: vejde se do něj vše, co mu pošlete, včetně jeho odpovědí. Více ale neznamená lépe, s přibývajícími tokeny klesá přesnost, což dokumentace Anthropicu nazývá context rot. Proto vybírejte jen důležité a u dlouhých úkolů nechte starší část konverzace shrnout, tedy zkompaktovat.",
+      "whyItMatters": "Úklid kontextu může zlepšit odpovědi i snížit spotřebu tokenů.",
+      "sayIt": "Přeplněný kontext AI nepomáhá, zhoršuje přesnost, takže do něj dávám jen to důležité.",
+      "recap": "Kontext je pracovní paměť AI; s délkou klesá přesnost, takže vybírej jen podstatné a shrnuj.",
+      "sources": [
+        {
+          "name": "Claude Docs: Context windows",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Kontextové okno je pracovní paměť modelu zahrnující i jeho odpověď.",
+          "status": "supported"
+        },
+        {
+          "text": "S rostoucím počtem tokenů klesá přesnost a recall, což se nazývá context rot.",
+          "status": "supported"
+        },
+        {
+          "text": "Výběr obsahu v kontextu je stejně důležitý jako dostupný prostor.",
+          "status": "supported"
+        },
+        {
+          "text": "Pro dlouhé konverzace je hlavní strategií serverová kompakce, tedy shrnutí starších částí.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-memory-tool",
+      "tags": [
+        "pamet",
+        "agent",
+        "anthropic",
+        "kontext"
+      ],
+      "hook": "Jak dát AI paměť, která přežije nový chat",
+      "body": "Memory tool od Anthropicu nechá model ukládat poznatky do souborů ve složce /memories a v dalších konverzacích je znovu číst. Nenačítá se tak všechno předem, jen to potřebné, a kontext zůstává štíhlý. Soubory ale spravuje vaše aplikace, ne Anthropic: model jen požádá o operaci a vy ji provedete.",
+      "whyItMatters": "Asistent si pamatuje projekt napříč sezeními, aniž by zaplnil kontext.",
+      "sayIt": "Paměť pro AI jsou obyčejné soubory, které model čte podle potřeby, takže přežijí i nový chat.",
+      "recap": "Memory tool: model zapisuje a čte soubory v /memories, které ukládá vaše aplikace; kontext zůstane malý.",
+      "sources": [
+        {
+          "name": "Claude Docs: Memory tool",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Memory tool umožňuje modelu ukládat a číst informace napříč konverzacemi v souborech.",
+          "status": "supported"
+        },
+        {
+          "text": "Informace se čtou podle potřeby místo načtení všeho předem, což udržuje kontext zaměřený.",
+          "status": "supported"
+        },
+        {
+          "text": "Nástroj běží na straně klienta: model žádá o operace a aplikace je provádí v úložišti, které řídíte.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "OFFICIAL",
+      "topic": "ai-howto",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "id": "seed-ai-howto-smaller-model",
+      "tags": [
+        "naklady",
+        "model",
+        "batch",
+        "openai"
+      ],
+      "hook": "Na jednoduché úkoly stačí menší, levnější model",
+      "body": "Podle dokumentace OpenAI snížíte náklady a zpoždění tím, že vyberete menší model, který si udrží potřebnou přesnost. Další páky jsou kratší vstupy i výstupy a méně požadavků na jeden úkol. Co nespěchá, pošlete přes Batch API, které běží asynchronně za nižší cenu. Přesná procenta slev dokumentace neuvádí.",
+      "whyItMatters": "Rutinní práci nemusíte dělat nejdražším modelem, takže kredity vydrží déle.",
+      "sayIt": "Na jednoduché úkoly volím menší model a to, co nespěchá, posílám přes dávkové API.",
+      "recap": "Jednoduché úkoly dej menšímu modelu, zkrať vstupy a výstupy, nespěchající práci posílej dávkově.",
+      "sources": [
+        {
+          "name": "OpenAI Docs: Cost optimization",
+          "url": "https://developers.openai.com/api/docs/guides/cost-optimization",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Dokumentace radí vybrat menší model, který udrží přesnost při nižší ceně a latenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Dalšími kroky jsou snížení počtu tokenů a počtu požadavků.",
+          "status": "supported"
+        },
+        {
+          "text": "Batch API je vhodné pro úlohy, které mohou počkat, běží asynchronně a je zlevněné.",
+          "status": "supported"
+        },
+        {
+          "text": "Dokumentace nezveřejňuje konkrétní procentní slevy.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.5
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-emu-war",
+      "tags": [
+        "australie",
+        "1932",
+        "armada",
+        "ptaci"
+      ],
+      "hook": "Austrálie prohrála válku s ptáky",
+      "tease": "Armáda proti ptákům. Kdo vyhrál?",
+      "body": "V listopadu 1932 poslala Austrálie na emu v Západní Austrálii vojáky se dvěma kulomety Lewis a 10 000 náboji. Ptáci se rozdělili na malé, pohyblivé skupinky, takže střelba moc nepomáhala. Velitel hlásil 986 zabitých emu na 9 860 nábojů. Na populaci to ale mělo minimální vliv. Vyhráli tedy emu, velitele odvolali 10. prosince 1932.",
+      "whyItMatters": "Ukazuje, že i dobře vyzbrojená armáda může narazit na problém, na který nestačí.",
+      "sayIt": "V roce 1932 Austrálie poslala armádu s kulomety na emu a ptáci vyhráli.",
+      "recap": "Emu válka 1932: vojáci s kulomety nezvládli rozptýlená emu a stáhli se.",
+      "publishedAt": "1932-11-02T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Emu War",
+          "url": "https://en.wikipedia.org/wiki/Emu_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Emu War, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Vojenský zásah proti emu v Západní Austrálii trval od 2. listopadu do 10. prosince 1932.",
+          "status": "supported"
+        },
+        {
+          "text": "Vojáci měli dva kulomety Lewis a 10 000 nábojů.",
+          "status": "supported"
+        },
+        {
+          "text": "Emu se rozdělili do malých pohyblivých skupin, což akci ztížilo.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle velitelovy zprávy bylo potvrzeno 986 zabitých emu z 9 860 nábojů.",
+          "status": "supported"
+        },
+        {
+          "text": "Zásah měl na populaci emu minimální vliv a velitel byl 10. prosince 1932 odvolán.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.85
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-operation-mincemeat",
+      "tags": [
+        "ww2",
+        "spionaz",
+        "sicilie",
+        "klam"
+      ],
+      "hook": "Mrtvý tulák oklamal Hitlera",
+      "tease": "Nejlepší agent války byl mrtvý.",
+      "body": "V roce 1943 Britové vyplavili u španělského pobřeží mrtvého muže v uniformě fiktivního důstojníka Williama Martina. Měl falešné dokumenty a fotku vymyšlené snoubenky. Ve skutečnosti šlo o tuláka Glyndwra Michaela. Němci uvěřili, že se Spojenci vylodí v Řecku, a posílili ho i Sardinii. Sicílie posily nedostala a 9. července 1943 byla napadena.",
+      "whyItMatters": "Dobře vymyšlený podvod dokáže ovlivnit vojenské rozhodnutí víc než zbraně.",
+      "sayIt": "Spojenci v roce 1943 podstrčili Němcům mrtvolu s falešnými dokumenty a Hitler tak špatně bránil Sicílii.",
+      "recap": "Operace Mincemeat 1943: mrtvola s falešnými papíry odvedla Německo od Sicílie k Řecku.",
+      "publishedAt": "1943-04-30T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Operation Mincemeat",
+          "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Operation Mincemeat, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Tělo bylo vypuštěno u Huelvy ve Španělsku 30. dubna 1943.",
+          "status": "supported"
+        },
+        {
+          "text": "Šlo o tuláka Glyndwra Michaela, vydávaného za Williama Martina z Royal Marines.",
+          "status": "supported"
+        },
+        {
+          "text": "Pocket litter zahrnoval fotku vymyšlené snoubenky Pam.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem bylo přesvědčit Němce, že invaze povede do Řecka, ne na Sicílii.",
+          "status": "supported"
+        },
+        {
+          "text": "Němci posílili Řecko a Sardinii, Sicílie posily nedostala.",
+          "status": "supported"
+        },
+        {
+          "text": "Spojenci vpadli na Sicílii 9. července 1943.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.9
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-year-without-summer",
+      "tags": [
+        "1816",
+        "tambora",
+        "frankenstein",
+        "klima"
+      ],
+      "hook": "Rok bez léta zrodil Frankensteina",
+      "body": "V dubnu 1815 vybuchla sopka Tambora v dnešní Indonésii a o rok později se v Evropě i Severní Americe ochladilo, úroda selhala a přišel hlad. V červnu 1816 kvůli dešti zůstali u Ženevského jezera uvnitř Mary a Percy Shelleyovi, lord Byron a John Polidori. Byron vyhlásil soutěž o strašidelný příběh. Mary tehdy začala psát Frankensteina.",
+      "whyItMatters": "Sopečná erupce na druhém konci světa změnila dějiny literatury.",
+      "sayIt": "Frankenstein vznikl kvůli sopce: po erupci Tambory v roce 1816 pršelo a Shelleyovi s Byronem psali strašidelné příběhy.",
+      "recap": "Erupce Tambory způsobila rok bez léta 1816; kvůli dešti u Ženevského jezera začala vznikat kniha Frankenstein.",
+      "publishedAt": "1816-06-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Year Without a Summer",
+          "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Year Without a Summer, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Erupce sopky Tambora začala 10. dubna 1815.",
+          "status": "supported"
+        },
+        {
+          "text": "Rok 1816 byl chladný, s neúrodou a hladem v Evropě i Severní Americe.",
+          "status": "supported"
+        },
+        {
+          "text": "V červnu 1816 zůstali Mary a Percy Shelleyovi, Byron a Polidori kvůli dešti u Ženevského jezera uvnitř.",
+          "status": "supported"
+        },
+        {
+          "text": "Byron navrhl soutěž o strašidelný příběh.",
+          "status": "supported"
+        },
+        {
+          "text": "Mary Shelleyová tehdy začala psát Frankensteina.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.8
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-antikythera-mechanism",
+      "tags": [
+        "recko",
+        "antika",
+        "astronomie",
+        "pocitac"
+      ],
+      "hook": "Před 2000 lety někdo postavil analogový počítač",
+      "body": "Mechanismus z Antikythéry vylovili v roce 1901 potápěči z vraku římské lodi u řeckého ostrova. Vznikl ve 2. století př. n. l. a je považován za nejstarší známý analogový počítač: předpovídal polohy Slunce a Měsíce, fáze Luny i zatmění. Dnes má 82 zlomků. Stroje podobné složitosti se v Evropě objevily až ve 14. století.",
+      "whyItMatters": "Antická technika byla pokročilejší, než se dlouho čekalo.",
+      "sayIt": "Antikythérský mechanismus je dvoutisíc let starý přístroj na předpověď zatmění a o patnáct století předběhl svou dobu.",
+      "recap": "Antikythéra: 2000 let starý ozubený přístroj předpovídal Slunce, Měsíc a zatmění.",
+      "publishedAt": "1901-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Antikythera mechanism",
+          "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Antikythera mechanism, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Mechanismus našli v roce 1901 potápěči mořských hub ve vraku římské lodi u ostrova Antikythéra.",
+          "status": "supported"
+        },
+        {
+          "text": "Vznikl ve 2. století př. n. l.",
+          "status": "supported"
+        },
+        {
+          "text": "Je to ruční orrery a nejstarší známý analogový počítač.",
+          "status": "supported"
+        },
+        {
+          "text": "Předpovídal polohy Slunce a Měsíce, fáze Měsíce a zatmění.",
+          "status": "supported"
+        },
+        {
+          "text": "Dnes se skládá z 82 zlomků.",
+          "status": "supported"
+        },
+        {
+          "text": "Podobně složité stroje se v západní Evropě znovu objevily ve 14. století.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.75
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-dancing-plague-1518",
+      "tags": [
+        "1518",
+        "strasbourg",
+        "zahada",
+        "stredovek"
+      ],
+      "hook": "Celé město tančilo týdny a nemohlo přestat",
+      "body": "V červenci 1518 začala ve Štrasburku Frau Troffea tančit na ulici a v příštích týdnech se k ní podle odhadů přidalo 50 až 400 lidí. Úřady nejdřív radily tančit dál a zajistily hudebníky, pak tanec zakázaly a tanečníky poslaly na poutní místo svatého Víta. Příčina je nejasná, nejčastěji se zmiňuje masová psychogenní nemoc. Počet mrtvých je sporný.",
+      "whyItMatters": "Ukazuje, jak silně může stres a víra v kolektivu ovlivnit tělo, a že i historici si občas nejsou jistí.",
+      "sayIt": "V roce 1518 ve Štrasburku tančily stovky lidí týdny bez přestávky a nikdo přesně neví proč.",
+      "recap": "Taneční mor 1518 ve Štrasburku: desítky až stovky lidí tančily týdny; příčina je dodnes nejasná.",
+      "publishedAt": "1518-07-14T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Dancing plague of 1518",
+          "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Dancing plague of 1518, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Epidemie tance začala kolem 14. července 1518 ve Štrasburku, kde Frau Troffea tančila na ulici.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle odhadů se zapojilo 50 až 400 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Úřady zprvu radily tančit dál a zajistily hudebníky, poté tanec zakázaly.",
+          "status": "supported"
+        },
+        {
+          "text": "Tanečníci byli posláni k svatyni svatého Víta.",
+          "status": "supported"
+        },
+        {
+          "text": "Nejčastěji uváděná hypotéza je masová psychogenní nemoc.",
+          "status": "supported"
+        },
+        {
+          "text": "Počet obětí je sporný.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.8
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-stanislav-petrov",
+      "tags": [
+        "1983",
+        "sssr",
+        "jaderna-zbran",
+        "poplach"
+      ],
+      "hook": "Muž, který nevěřil poplachu o raketách",
+      "body": "Dne 26. září 1983 hlásil sovětský satelitní systém Oko start jedné americké rakety a pak dalších čtyř. Podplukovník Stanislav Petrov měl službu a poplach označil za planý. Nevěřil mu, protože útok by podle něj byl masivní a pozemní radar nic nepotvrdil. Příčinou byl odraz slunečního světla od oblaků nad Severní Dakotou.",
+      "whyItMatters": "Připomíná, proč má mít u kritických rozhodnutí poslední slovo uvažující člověk, ne jen stroj.",
+      "sayIt": "V roce 1983 sovětský důstojník Petrov označil falešný raketový poplach za chybu a nevyvolal jaderný konflikt.",
+      "recap": "Petrov 1983: satelit ohlásil pět amerických raket, on správně usoudil, že jde o planý poplach.",
+      "publishedAt": "1983-09-26T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Stanislav Petrov",
+          "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Stanislav Petrov, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "26. září 1983 hlásil systém Oko jednu raketu USA a čtyři další za ní.",
+          "status": "supported"
+        },
+        {
+          "text": "Stanislav Petrov byl podplukovník a službu konající důstojník velitelského střediska.",
+          "status": "supported"
+        },
+        {
+          "text": "Poplach označil za planý a nahlásil ho jako falešný.",
+          "status": "supported"
+        },
+        {
+          "text": "Důvodem byla masivnost očekávaného útoku a chybějící potvrzení pozemním radarem.",
+          "status": "supported"
+        },
+        {
+          "text": "Příčinou poplachu bylo slunce, oblaka nad Severní Dakotou a dráhy družic Molnija.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.85
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-hedy-lamarr",
+      "tags": [
+        "hollywood",
+        "patent",
+        "wifi",
+        "ww2"
+      ],
+      "hook": "Herečka Hedy Lamarr patentovala skákání frekvencí",
+      "body": "Herečka Hedy Lamarr a skladatel George Antheil vymysleli za války rádiové řízení torpéd, které přeskakovalo mezi frekvencemi, aby je nešlo rušit. Americký patent dostali 11. srpna 1942. Námořnictvo nápad odmítlo, údajně kvůli velikosti zařízení, a v praxi se podobná technika začala používat až od roku 1962. Wi-Fi či Bluetooth dnes využívají příbuzný princip rozprostřeného spektra.",
+      "whyItMatters": "Nápad vzešel z neočekávaného místa a vlastní princip dnes slouží v běžné bezdrátové technice.",
+      "sayIt": "Hedy Lamarr nebyla jen hvězda filmu: spolu s Antheilem patentovala skákání frekvencí, příbuzné principu v dnešním Wi-Fi.",
+      "recap": "Hedy Lamarr a Antheil patentovali 1942 skákání frekvencí; podobný princip dnes používá Wi-Fi.",
+      "publishedAt": "1942-08-11T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Hedy Lamarr",
+          "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Hedy Lamarr, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Hedy Lamarr byla rakousko-americká herečka a vynálezkyně.",
+          "status": "supported"
+        },
+        {
+          "text": "S George Antheilem vymyslela rádiové navádění torpéd s přeskakováním frekvencí odolné vůči rušení.",
+          "status": "supported"
+        },
+        {
+          "text": "Americký patent 2 292 387 byl udělen 11. srpna 1942.",
+          "status": "supported"
+        },
+        {
+          "text": "Námořnictvo nápad odmítlo, údajně kvůli příliš velkému zařízení.",
+          "status": "supported"
+        },
+        {
+          "text": "Technologie se v provozních systémech objevila od roku 1962.",
+          "status": "supported"
+        },
+        {
+          "text": "Bluetooth, Wi-Fi a GPS využívají principy příbuzné rozprostřenému spektru.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.75
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "history",
+      "id": "seed-history-great-stink-1858",
+      "tags": [
+        "londyn",
+        "1858",
+        "kanalizace",
+        "viktorianska-doba"
+      ],
+      "hook": "Smrad z Temže přinutil parlament jednat",
+      "body": "V létě 1858 horko zhoršilo zápach neupravených odpadů v Temži tak, že rušil práci britského parlamentu. Závěsy namočené ve vápně nepomohly a poslanci se bavili o přesunu do Oxfordu. Zákon, který umožnil financovat novou kanalizaci, prošel za sedm týdnů. Joseph Bazalgette pak v letech 1859 až 1875 postavil síť odvádějící splašky na východ za město.",
+      "whyItMatters": "Krize, která se nedala ignorovat, zrychlila stavbu infrastruktury, kterou Londýn používá dodnes.",
+      "sayIt": "Londýnská kanalizace vznikla kvůli tomu, že smrad z Temže v roce 1858 vyhnal poslance z parlamentu.",
+      "recap": "Velký smrad 1858: zápach z Temže ochromil parlament a urychlil Bazalgetteovu kanalizaci.",
+      "publishedAt": "1858-08-02T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Great Stink",
+          "url": "https://en.wikipedia.org/wiki/Great_Stink",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Great Stink, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Zápach z Temže vyvrcholil v červenci a srpnu 1858 po horkém suchém počasí.",
+          "status": "supported"
+        },
+        {
+          "text": "Narušoval práci parlamentu a probíralo se přemístění do Oxfordu nebo St Albans.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákon dovolující půjčku 3 milionů liber byl předložen 15. června a schválen 2. srpna 1858, tedy asi za sedm týdnů.",
+          "status": "supported"
+        },
+        {
+          "text": "Joseph Bazalgette budoval síť v letech 1859 až 1875.",
+          "status": "supported"
+        },
+        {
+          "text": "Kanalizace odváděla splašky na východ za město.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "popculture",
+      "id": "seed-popculture-wilhelm-scream",
+      "tags": [
+        "film",
+        "zvuk",
+        "star-wars",
+        "ben-burtt"
+      ],
+      "hook": "Stejný výkřik zní ve stovkách filmů",
+      "body": "Wilhelmův výkřik je oblíbený zvukový efekt, poprvé nahraný pro film Distant Drums z roku 1951. Jméno má podle postavy vojáka Wilhelma z filmu z roku 1953. Zvukař Ben Burtt ho našel v archivu a použil ve Star Wars (1977), když Luke sestřelí štormtroopera z římsy. Podle britského Národního muzea vědy a médií zazněl ve více než 400 filmech.",
+      "whyItMatters": "Až ho příště uslyšíte, poznáte to, co si filmoví zvukaři vtipně tradují už desítky let.",
+      "sayIt": "Ten výkřik, když někoho odpálí výbuch, je pořád stejný: Wilhelmův výkřik z roku 1951 a najdete ho i ve Star Wars.",
+      "recap": "Wilhelmův výkřik z filmu z roku 1951 používá Ben Burtt od Star Wars; zazněl ve stovkách filmů.",
+      "publishedAt": "1951-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Wilhelm scream",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_scream",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Wilhelm scream, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Jde o zvukový efekt poprvé nahraný pro film Distant Drums (1951).",
+          "status": "supported"
+        },
+        {
+          "text": "Název pochází od postavy vojáka Wilhelma ve filmu The Charge at Feather River (1953).",
+          "status": "supported"
+        },
+        {
+          "text": "Ben Burtt ho našel v archivu studia a použil ve Star Wars (1977).",
+          "status": "supported"
+        },
+        {
+          "text": "Podle britského Národního muzea vědy a médií byl použit ve více než 400 filmech.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.65
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "popculture",
+      "id": "seed-popculture-toy-story-2-deleted",
+      "tags": [
+        "pixar",
+        "film",
+        "zaloha",
+        "toy-story"
+      ],
+      "hook": "Pixar si omylem smazal celý film",
+      "tease": "Zachránila ho jedna maminka.",
+      "body": "V roce 1998 jeden animátor spustil mazací příkaz na složku s Toy Story 2 a zmizelo asi 90 % dvouleté práce. Zálohy navíc asi měsíc nefungovaly. Film zachránila technická ředitelka Galyn Susman, která pracovala z domova kvůli novorozenému dítěti a měla kopii na domácím počítači. Pixar obnovil téměř vše, chyběly jen poslední dny práce.",
+      "whyItMatters": "Neověřené zálohy mohou selhat, i když je máte v systému.",
+      "sayIt": "Pixar si při Toy Story 2 omylem smazal většinu filmu a zachránila ho záloha z domácího počítače jedné kolegyně.",
+      "recap": "Toy Story 2 se v roce 1998 smazal skoro celý; zachránila ho kopie z domova Galyn Susman.",
+      "publishedAt": "1998-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Toy Story 2",
+          "url": "https://en.wikipedia.org/wiki/Toy_Story_2",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Toy Story 2, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "V roce 1998 animátor omylem spustil příkaz rm -r -f * na složku s materiály Toy Story 2.",
+          "status": "supported"
+        },
+        {
+          "text": "Zmizelo asi 90 % práce z předchozích dvou let.",
+          "status": "supported"
+        },
+        {
+          "text": "Zálohy asi měsíc nefungovaly.",
+          "status": "supported"
+        },
+        {
+          "text": "Galyn Susman měla kopii filmu na domácím počítači, protože pracovala z domova s novorozencem.",
+          "status": "supported"
+        },
+        {
+          "text": "Pixar obnovil téměř vše kromě několika posledních dnů práce.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.9
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "popculture",
+      "id": "seed-popculture-tetris-origin",
+      "tags": [
+        "hry",
+        "tetris",
+        "sssr",
+        "game-boy"
+      ],
+      "hook": "Tetris napsal sovětský vědec za tři týdny",
+      "body": "Alexej Pažitnov, sovětský programátor a výzkumník umělé inteligence, napsal Tetris ve volném čase ve Výpočetním centru Akademie věd na počítači Elektronika 60. První verze mu zabrala asi tři týdny. Název spojuje slovo tetra, čtyři, a tenis, jeho oblíbený sport. Hra se v USA stala přibalenou ke Game Boyi, který vyšel 31. července 1989.",
+      "whyItMatters": "Jedna z nejhranějších her vznikla jako volnočasový experiment, ne jako obchodní plán.",
+      "sayIt": "Tetris vymyslel sovětský vědec Pažitnov a první verzi napsal za asi tři týdny.",
+      "recap": "Tetris: Alexej Pažitnov ho napsal v SSSR za asi tři týdny; později se přibaloval ke Game Boyi.",
+      "publishedAt": "1985-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Tetris",
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Tetris, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Tetris vytvořil sovětský programátor a výzkumník umělé inteligence Alexej Pažitnov.",
+          "status": "supported"
+        },
+        {
+          "text": "Vznikl ve volném čase ve Výpočetním centru Dorodnicyna na počítači Elektronika 60.",
+          "status": "supported"
+        },
+        {
+          "text": "První verze trvala asi tři týdny.",
+          "status": "supported"
+        },
+        {
+          "text": "Název vznikl spojením slova tetra (čtyři) a tenisu.",
+          "status": "supported"
+        },
+        {
+          "text": "V USA byl přibalen ke Game Boyi vydanému 31. července 1989.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "popculture",
+      "id": "seed-popculture-rubik-cube",
+      "tags": [
+        "hlavolam",
+        "madarsko",
+        "vynalez",
+        "kostka"
+      ],
+      "hook": "Rubik se vlastní kostku učil skládat měsíc",
+      "body": "Maďarský sochař a profesor architektury Ernő Rubik vynalezl kostku v roce 1974, původně pod názvem Magic Cube (maďarsky bűvös kocka). Šlo mu hlavně o konstrukční problém: aby se mnoho malých dílků pohybovalo samostatně v jednom celku. Vlastní kostku prý skládal asi měsíc. Má přes 43 trilionů možných pozic.",
+      "whyItMatters": "I tvůrce slavného hlavolamu ho musel dlouho řešit a každá pozice je řešitelná v 20 tazích.",
+      "sayIt": "Ernő Rubik se kostku, kterou sám vymyslel, učil skládat asi měsíc.",
+      "recap": "Rubikovu kostku vymyslel Maďar Ernő Rubik v roce 1974; sám ji skládal asi měsíc.",
+      "publishedAt": "1974-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Rubik's Cube",
+          "url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Rubik's Cube, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Ernő Rubik byl maďarský sochař a profesor architektury.",
+          "status": "supported"
+        },
+        {
+          "text": "Kostku vynalezl v roce 1974 pod názvem Magic Cube (bűvös kocka).",
+          "status": "supported"
+        },
+        {
+          "text": "Šlo mu hlavně o konstrukční problém pohybu malých dílků v jednom celku.",
+          "status": "supported"
+        },
+        {
+          "text": "Vlastní kostku prý řešil asi měsíc.",
+          "status": "supported"
+        },
+        {
+          "text": "Standardní kostka má 43 252 003 274 489 856 000 dosažitelných pozic.",
+          "status": "supported"
+        },
+        {
+          "text": "Každou pozici lze podle důkazu z roku 2010 vyřešit nejvýše ve 20 tazích.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "tech",
+      "id": "seed-tech-trojan-room-coffee-pot",
+      "tags": [
+        "webkamera",
+        "internet",
+        "1991",
+        "cambridge"
+      ],
+      "hook": "První webkamera hlídala kávovar",
+      "body": "V roce 1991 na univerzitě v Cambridge nasměrovali kameru na konvici s kávou, aby si lidé z počítače ověřili, zda není prázdná. Quentin Stafford-Fraser a Paul Jardetzky tak vytvořili první webkameru. Obraz měl 128×128 pixelů v odstínech šedi. Na web se dostal v listopadu 1993. Kamera se vypnula 22. srpna 2001.",
+      "whyItMatters": "Ukazuje, že obyčejná praktická potíž může odstartovat novou technologii.",
+      "sayIt": "První webkamera na světě vznikla v Cambridge kvůli tomu, aby se nechodilo k prázdnému kávovaru.",
+      "recap": "První webkamera (1991, Cambridge) ukazovala konvici s kávou, aby nikdo nechodil zbytečně.",
+      "publishedAt": "1991-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Trojan Room coffee pot",
+          "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Trojan Room coffee pot, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Kamera vznikla v roce 1991 v Počítačové laboratoři Univerzity v Cambridge.",
+          "status": "supported"
+        },
+        {
+          "text": "Dala lidem v budově přes počítač vidět, zda je konvice s kávou prázdná.",
+          "status": "supported"
+        },
+        {
+          "text": "První webkameru vytvořili Quentin Stafford-Fraser a Paul Jardetzky.",
+          "status": "supported"
+        },
+        {
+          "text": "Obraz měl 128×128 pixelů v odstínech šedi.",
+          "status": "supported"
+        },
+        {
+          "text": "Po připojení k internetu byl obraz v listopadu 1993 dostupný přes HTTP.",
+          "status": "supported"
+        },
+        {
+          "text": "Kamera byla vypnuta 22. srpna 2001.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "tech",
+      "id": "seed-tech-qr-code-origin",
+      "tags": [
+        "qr-kod",
+        "japonsko",
+        "denso",
+        "vynalez"
+      ],
+      "hook": "QR kód vznikl kvůli dílům do aut",
+      "body": "QR kód vymyslel Masahiro Hara s týmem firmy Denso Wave v roce 1994. Měl sledovat druhy a počty autodílů, jeden štítek nahradil mnoho čárových kódů na jednotlivých bednách. QR znamená quick response, rychlá odezva. Denso Wave sice drží patenty, ale uplatňuje je omezeně a standardizované kódy lze používat zdarma.",
+      "whyItMatters": "Technologie z továrních skladů dnes slouží denně milionům lidí při platbách i jídelních lístcích.",
+      "sayIt": "QR kód vznikl v roce 1994 v Japonsku, aby se v továrně sledovaly součástky do aut.",
+      "recap": "QR kód: Denso Wave, 1994, původně pro sledování autodílů; QR znamená quick response.",
+      "publishedAt": "1994-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): QR code",
+          "url": "https://en.wikipedia.org/wiki/QR_code",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, QR code, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "QR kód vynalezl Masahiro Hara s týmem firmy Denso Wave v roce 1994.",
+          "status": "supported"
+        },
+        {
+          "text": "Původně sloužil ke sledování druhů a počtů automobilových dílů.",
+          "status": "supported"
+        },
+        {
+          "text": "Jeden QR štítek nahradil jednotlivé čárové kódy na každé bedně.",
+          "status": "supported"
+        },
+        {
+          "text": "QR je zkratka pro quick response.",
+          "status": "supported"
+        },
+        {
+          "text": "Denso Wave patenty uplatňuje omezeně a standardizované kódy lze používat zdarma.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.6
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "tech",
+      "id": "seed-tech-robot-word-capek",
+      "tags": [
+        "robot",
+        "capek",
+        "cestina",
+        "divadlo"
+      ],
+      "hook": "Slovo robot dal světu Čapkův bratr",
+      "body": "Slovo robot se proslavilo hrou R.U.R. Karla Čapka z roku 1920. Premiéru měla 2. ledna 1921 v Hradci Králové. Pochází z českého slova robota, tedy nucená práce poddaných pro pána. Sám Karel Čapek v článku v Lidových novinách označil za skutečného vynálezce slova svého bratra Josefa.",
+      "whyItMatters": "Jedno z mála českých slov, které znají ve všech jazycích světa, má původ v české hře.",
+      "sayIt": "Slovo robot vzniklo z české roboty a vymyslel ho podle Karla Čapka jeho bratr Josef.",
+      "recap": "Robot pochází z české roboty; hru R.U.R. napsal Karel Čapek, slovo vymyslel bratr Josef.",
+      "publishedAt": "1921-01-02T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): R.U.R.",
+          "url": "https://en.wikipedia.org/wiki/R.U.R.",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, R.U.R., licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Hru R.U.R. napsal Karel Čapek v roce 1920.",
+          "status": "supported"
+        },
+        {
+          "text": "Premiéra se konala 2. ledna 1921 v Hradci Králové.",
+          "status": "supported"
+        },
+        {
+          "text": "Slovo robot pochází z českého slova robota, tedy nucené práce poddaných.",
+          "status": "supported"
+        },
+        {
+          "text": "Karel Čapek označil za skutečného vynálezce slova svého bratra Josefa.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.75
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "verification": "REFERENCE",
+      "topic": "tech",
+      "id": "seed-tech-apollo-guidance-computer",
+      "tags": [
+        "apollo",
+        "pocitac",
+        "pamet",
+        "nasa"
+      ],
+      "hook": "Na Měsíc letěl počítač s 2 048 slovy paměti",
+      "body": "Naváděcí počítač Apolla měl pracovní paměť jen 2 048 slov z magnetických jader a pevnou paměť o 36 864 slovech v takzvané lanové jádrové paměti, kde se drátky proplétaly přes magnetická jádra. Taktoval na 1,024 MHz a vážil asi 32 kg. Verze Block II letěla k Měsíci.",
+      "whyItMatters": "Dnešní telefon je nesrovnatelně výkonnější než stroj, který navedl lidi na Měsíc.",
+      "sayIt": "Počítač, který navedl Apollo na Měsíc, měl jen 2 048 slov pracovní paměti.",
+      "recap": "Apollo Guidance Computer: 2 048 slov RAM, 36 864 slov pevné paměti, 1 MHz, 32 kg.",
+      "publishedAt": "1966-08-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Apollo Guidance Computer",
+          "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Apollo Guidance Computer, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Měl 2 048 slov pracovní paměti z magnetických jader.",
+          "status": "supported"
+        },
+        {
+          "text": "Pevná paměť měla 36 864 slov v lanové jádrové paměti (Block II).",
+          "status": "supported"
+        },
+        {
+          "text": "Lanová paměť vznikala proplétáním drátů skrz a kolem magnetických jader.",
+          "status": "supported"
+        },
+        {
+          "text": "Vnitřní hodiny běžely na 1,024 MHz.",
+          "status": "supported"
+        },
+        {
+          "text": "Vážil asi 32 kg.",
+          "status": "supported"
+        },
+        {
+          "text": "Verze Block II letěla k Měsíci.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "topic": "science",
+      "id": "seed-science-carrington-event",
+      "verification": "TRUSTED",
+      "tags": [
+        "slunce",
+        "bourka",
+        "1859",
+        "nasa"
+      ],
+      "hook": "Sluneční bouře z roku 1859 zapalovala telegrafy",
+      "body": "Carringtonova událost z roku 1859 je nejsilnější zaznamenaná geomagnetická bouře. Jméno nese po britském astronomovi Richardu Carringtonovi, který pozoroval sluneční erupci 1. září 1859. Telegrafní sítě po světě selhávaly, jiskry šokovaly operátory a zapalovaly telegrafní papír. Polární záře byla vidět až na Kubě či Havaji a podle NASA bylo možné číst noviny.",
+      "whyItMatters": "Podobná bouře by dnes mohla ohrozit elektronickou infrastrukturu mnohem víc než tehdejší telegrafy.",
+      "sayIt": "Při sluneční bouři v roce 1859 jiskřily telegrafy a polární záře svítila až nad Kubou.",
+      "recap": "Carringtonova událost 1859: nejsilnější známá geomagnetická bouře, jiskřící telegrafy a polární záře u Kuby.",
+      "publishedAt": "1859-09-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "NASA Science: Sun Facts",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "tier": "trusted",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Carringtonova událost je podle NASA nejsilnější zaznamenaná geomagnetická bouře.",
+          "status": "supported"
+        },
+        {
+          "text": "Pojmenována je po Richardu Carringtonovi, který pozoroval sluneční erupci 1. září 1859.",
+          "status": "supported"
+        },
+        {
+          "text": "Telegrafní sítě byly vážně narušeny a jiskry šokovaly operátory a zapalovaly telegrafní papír.",
+          "status": "supported"
+        },
+        {
+          "text": "Polární záře byla vidět až na Kubě, Bahamách, Jamajce, v Salvadoru a na Havaji a podle NASA byla tak jasná, že bylo možné číst noviny.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.8
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "topic": "science",
+      "id": "seed-science-tardigrade-space",
+      "verification": "REFERENCE",
+      "tags": [
+        "zelvuska",
+        "kosmos",
+        "extremofil",
+        "biologie"
+      ],
+      "hook": "Želvušky přežily vakuum vesmíru",
+      "body": "Želvušky jsou obvykle asi půl milimetru dlouhé, ale zvládají extrémy. Po vysušení se z nich stane takzvaný tun, v němž přečkají i roky bez vody a jídla. V roce 2007 byly na deset dní vystaveny vesmíru při misi FOTON-M3. Samotné vakuum jim nevadilo, s plným slunečním UV zářením ale přežili jen tři jedinci druhu Milnesium tardigradum.",
+      "whyItMatters": "Ukazují, kde jsou hranice života, a pomáhají vědcům uvažovat o životě mimo Zemi.",
+      "sayIt": "Želvušky vydržely deset dní ve vesmíru: samotné vakuum jim nevadilo, zabíjelo je až ultrafialové záření.",
+      "recap": "Želvušky se po vysušení stanou odolným tunem; v roce 2007 přežily vakuum vesmíru.",
+      "publishedAt": "2007-09-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Tardigrade",
+          "url": "https://en.wikipedia.org/wiki/Tardigrade",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Tardigrade, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Dospělé želvušky měří obvykle asi 0,5 mm.",
+          "status": "supported"
+        },
+        {
+          "text": "Po vysušení přecházejí do kryptobiotického stavu zvaného tun a bez vody a jídla vydrží i několik let.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 2007 byly při misi FOTON-M3 vystaveny na deset dní vakuu a záření.",
+          "status": "supported"
+        },
+        {
+          "text": "Samotné vakuum nemělo významný účinek.",
+          "status": "supported"
+        },
+        {
+          "text": "Při plném slunečním UV záření přežili jen tři jedinci druhu Milnesium tardigradum.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "topic": "science",
+      "id": "seed-science-voyager-golden-record",
+      "verification": "TRUSTED",
+      "tags": [
+        "voyager",
+        "nasa",
+        "vesmir",
+        "hudba"
+      ],
+      "hook": "Do vesmíru letí zlatá deska se zdravicemi",
+      "body": "Obě sondy Voyager odstartovaly v roce 1977 a nesou 12palcovou zlacenou měděnou desku. Je na ní hudba z různých kultur a období, zvuky přírody jako hrom a ptáci, obrázky a mluvené pozdravy v 55 jazycích. Na obalu jsou návody, jak desku přehrát a jak najít Zemi.",
+      "whyItMatters": "Je to vzkaz lidstva, který poletí kosmem miliardy let.",
+      "sayIt": "Obě sondy Voyager nesou zlatou desku s hudbou, zvuky přírody a pozdravy v 55 jazycích.",
+      "recap": "Voyager Golden Record: zlacená měděná deska z roku 1977 s hudbou, zvuky, obrázky a pozdravy v 55 jazycích.",
+      "publishedAt": "1977-01-01T00:00:00Z",
+      "sources": [
+        {
+          "name": "NASA Science: Voyager Golden Record Overview",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/",
+          "tier": "trusted",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Obě sondy Voyager odstartovaly v roce 1977.",
+          "status": "supported"
+        },
+        {
+          "text": "Nesou 12palcovou zlacenou měděnou desku.",
+          "status": "supported"
+        },
+        {
+          "text": "Deska obsahuje obrázky, přírodní zvuky jako hrom a ptáky, hudbu různých kultur a období a pozdravy v 55 jazycích.",
+          "status": "supported"
+        },
+        {
+          "text": "Obal obsahuje návod k přehrání a určení polohy Země a doby ve vesmíru.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.7
+    },
+    {
+      "type": "text",
+      "firstSeenAt": "2026-12-15T08:00:00Z",
+      "verifiedAt": "2026-12-15T08:00:00Z",
+      "lang": "cs",
+      "freshnessHalfLifeHours": null,
+      "topic": "science",
+      "id": "seed-science-octopus-three-hearts",
+      "verification": "REFERENCE",
+      "tags": [
+        "chobotnice",
+        "biologie",
+        "mozek",
+        "more"
+      ],
+      "hook": "Chobotnice má tři srdce a modrou krev",
+      "body": "Chobotnice má tři srdce: jedno hlavní pumpuje krev tělem a dvě žaberní ji vhánějí do žaber. Krev je modrá, protože kyslík přenáší bílkovina hemocyanin s mědí. Neuronů mají přes 500 milionů, zhruba jako pes, přičemž asi dvě třetiny leží v nervových provazcích ramen. Žijí nanejvýš asi čtyři roky.",
+      "whyItMatters": "Příroda našla úplně jiné řešení stavby těla a inteligence než my.",
+      "sayIt": "Chobotnice má tři srdce, modrou krev a většinu neuronů v ramenech.",
+      "recap": "Chobotnice: tři srdce, modrá krev s mědí a dvě třetiny neuronů v ramenech.",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "sources": [
+        {
+          "name": "Wikipedie (EN): Octopus",
+          "url": "https://en.wikipedia.org/wiki/Octopus",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "attribution": "Zdroj: Wikipedie, Octopus, licence CC BY-SA 4.0",
+      "claims": [
+        {
+          "text": "Chobotnice mají tři srdce: jedno systémové a dvě žaberní.",
+          "status": "supported"
+        },
+        {
+          "text": "Jejich krev je modrá, protože kyslík přenáší hemocyanin bohatý na měď.",
+          "status": "supported"
+        },
+        {
+          "text": "Mají přes 500 milionů neuronů, zhruba jako pes.",
+          "status": "supported"
+        },
+        {
+          "text": "Asi dvě třetiny neuronů jsou v nervových provazcích ramen.",
+          "status": "supported"
+        },
+        {
+          "text": "Žijí nejvýše asi čtyři roky.",
+          "status": "supported"
+        }
+      ],
+      "wowScore": 0.65
+    }
+  ]
+}

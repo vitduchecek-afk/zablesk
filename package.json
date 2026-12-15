@@ -1,0 +1,23 @@
+{
+  "name": "zablesk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "app",
+    "pipeline"
+  ],
+  "scripts": {
+    "test": "npm test -w shared && npm test -w app && npm test -w pipeline --if-present",
+    "check:no-anthropic": "node scripts/check-no-anthropic.mjs",
+    "build:app": "npm run build -w app",
+    "pipeline": "npm run start -w pipeline --"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

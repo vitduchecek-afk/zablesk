@@ -1,0 +1,23 @@
+{
+  "name": "@zablesk/pipeline",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "@zablesk/shared": "*",
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.1",
+    "linkedom": "^0.18.15",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
+  }
+}
