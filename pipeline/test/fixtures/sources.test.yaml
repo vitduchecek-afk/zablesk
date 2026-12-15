@@ -1,0 +1,23 @@
+sources:
+  - id: blog-test
+    name: Blog Příklad
+    type: rss
+    url: https://blog.example.com/feed.xml
+    tier: official
+    topics: [ai-news]
+    language: en
+  - id: wiki-test
+    name: Wikipedie (cs)
+    type: wikipedia-onthisday
+    url: https://cs.wikipedia.org/api/rest_v1/feed/onthisday/selected/{MM}/{DD}
+    tier: reference
+    topics: [history]
+    language: cs
+  - id: off-test
+    name: Vypnuto
+    type: rss
+    url: https://x.example.com/f.xml
+    tier: general
+    topics: [tech]
+    language: en
+    enabled: false

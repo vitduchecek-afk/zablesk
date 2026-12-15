@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+<title>Kanál</title>
+<entry><id>yt:video:abc123XYZ_-</id><yt:videoId>abc123XYZ_-</yt:videoId><title>Jak funguje model</title>
+<link rel="alternate" href="https://www.youtube.com/watch?v=abc123XYZ_-"/><published>2026-12-12T09:00:00+00:00</published>
+<media:group><media:title>Jak funguje model</media:title><media:description>Vysvětlení fungování jazykových modelů krok za krokem.</media:description></media:group></entry>
+</feed>

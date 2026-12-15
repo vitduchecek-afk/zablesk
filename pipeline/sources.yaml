@@ -1,0 +1,205 @@
+sources:
+  # AI - oficialni zdroje (firmy)
+  - id: openai-news
+    name: OpenAI News
+    type: rss
+    url: https://openai.com/news/rss.xml
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: google-deepmind-blog
+    name: Google DeepMind Blog
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: google-ai-blog
+    name: Google AI Blog
+    type: rss
+    url: https://blog.google/innovation-and-ai/technology/ai/rss/
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: google-developers-blog
+    name: Google Developers Blog
+    type: rss
+    url: https://developers.googleblog.com/feeds/posts/default
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: gemini-api-changelog
+    name: Gemini API Changelog (Google AI Studio)
+    type: html-changelog
+    url: https://aistudio.google.com/docs/changelog
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: mistral-news
+    name: Mistral AI News
+    type: rss
+    url: https://mistral.ai/news/rss
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: huggingface-blog
+    name: Hugging Face Blog
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+    tier: official
+    topics: [ai-news, ai-howto]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: anthropic-news
+    name: Anthropic News
+    type: html-changelog
+    url: https://www.anthropic.com/news
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: azure-ai-blog
+    name: Microsoft Azure AI Blog
+    type: rss
+    url: https://azure.microsoft.com/en-us/blog/tag/ai/feed/
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: nvidia-blog
+    name: NVIDIA Blog
+    type: rss
+    url: https://blogs.nvidia.com/feed/
+    tier: official
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  # AI - vyzkum a media
+  - id: arxiv-cs-ai
+    name: arXiv cs.AI
+    type: rss
+    url: https://rss.arxiv.org/rss/cs.AI
+    tier: general
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: arxiv-cs-cl
+    name: arXiv cs.CL
+    type: rss
+    url: https://rss.arxiv.org/rss/cs.CL
+    tier: general
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: verge-ai
+    name: The Verge - AI
+    type: atom
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    tier: general
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  - id: mit-tech-review-ai
+    name: MIT Technology Review - AI
+    type: rss
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+    tier: general
+    topics: [ai-news]
+    language: en
+    enabled: true
+    refreshMinutes: 15
+
+  # Tech a hlavni zpravy
+  - id: hn-top-stories
+    name: Hacker News (body nad 100)
+    type: hn-algolia
+    url: https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points%3E100
+    minPoints: 100
+    tier: general
+    topics: [tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+
+  - id: ars-technica
+    name: Ars Technica
+    type: rss
+    url: https://feeds.arstechnica.com/arstechnica/index
+    tier: general
+    topics: [tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+
+  - id: ct24-hlavni-zpravy
+    name: ČT24 - hlavní zprávy
+    type: rss
+    url: https://ct24.ceskatelevize.cz/rss
+    tier: trusted
+    topics: [popculture]
+    language: cs
+    enabled: true
+    refreshMinutes: 1440
+
+  # Veda
+  - id: nasa-news
+    name: NASA News Releases
+    type: rss
+    url: https://www.nasa.gov/news-release/feed/
+    tier: trusted
+    topics: [science, tech]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+
+  - id: esa-science
+    name: ESA Science
+    type: rss
+    url: https://www.esa.int/rss/science.rss
+    tier: trusted
+    topics: [science]
+    language: en
+    enabled: true
+    refreshMinutes: 1440
+
+  - id: nature-news
+    name: Nature (nature.rss)
+    type: rss
+    url: https://www.nature.com/nature.rss
+    tier: trusted
+    topics: [science]
+    language: en
+    enabled: true
+    refreshMinutes: 1440

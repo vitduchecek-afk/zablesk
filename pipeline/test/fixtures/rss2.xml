@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Blog</title>
+<item><title>Nový model Alfa vydán</title><link>https://blog.example.com/alfa?utm_source=rss</link><pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate><description><![CDATA[<p>Firma vydala model <b>Alfa</b>. Podporuje kontext 200 tisíc tokenů.</p>]]></description></item>
+<item><title>Druhý příspěvek</title><link>https://blog.example.com/dva</link><pubDate>Mon, 14 Dec 2026 12:30:00 GMT</pubDate><description>Krátký popis.</description></item>
+</channel></rss>

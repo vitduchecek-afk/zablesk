@@ -1,0 +1,396 @@
+@import '@fontsource-variable/bricolage-grotesque/wdth.css';
+@import '@fontsource-variable/literata/opsz.css';
+@import '@fontsource-variable/literata/opsz-italic.css';
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--slate);
+  color: var(--ink);
+  font-family: var(--font-read);
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Témata: proměnné pro kartu ---------- */
+.t-ai-news    { --base: var(--t-ai-news);    --glow: var(--t-ai-news-glow); }
+.t-ai-howto   { --base: var(--t-ai-howto);   --glow: var(--t-ai-howto-glow); }
+.t-history    { --base: var(--t-history);    --glow: var(--t-history-glow); }
+.t-popculture { --base: var(--t-popculture); --glow: var(--t-popculture-glow); }
+.t-tech       { --base: var(--t-tech);       --glow: var(--t-tech-glow); }
+.t-science    { --base: var(--t-science);    --glow: var(--t-science-glow); }
+
+/* ---------- Feed ---------- */
+.feed {
+  position: fixed; inset: 0;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+  background: var(--slate);
+}
+.feed::-webkit-scrollbar { display: none; }
+.slot {
+  height: 100dvh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  position: relative;
+}
+
+/* ---------- Karta ---------- */
+.card {
+  position: absolute; inset: 0;
+  overflow: hidden;
+  background: var(--base);
+  isolation: isolate;
+}
+/* Světelný odlesk tématu: dva měkké zdroje světla v rozích. */
+.card-aura {
+  position: absolute; inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(90% 55% at 100% 0%, color-mix(in oklab, var(--glow) 62%, transparent) 0%, transparent 72%),
+    radial-gradient(80% 45% at 0% 100%, color-mix(in oklab, var(--glow) 30%, transparent) 0%, transparent 78%);
+  filter: saturate(1.1);
+  transform: translate3d(0, 0, 0);
+}
+.card.is-wow .card-aura {
+  background:
+    radial-gradient(110% 65% at 100% 0%, color-mix(in oklab, var(--glow) 88%, white 12%) 0%, transparent 72%),
+    radial-gradient(90% 55% at 0% 100%, color-mix(in oklab, var(--glow) 48%, transparent) 0%, transparent 78%);
+}
+
+.card-inner {
+  height: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--safe-top) + 52px) clamp(20px, 6vw, 40px) var(--safe-bottom);
+}
+
+.card-meta {
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+  margin-bottom: var(--s3);
+}
+.card-topic { display: inline-flex; align-items: center; gap: var(--s2); color: var(--ink); font-weight: 600; }
+.card-topic svg { color: var(--glow); }
+.card-when { font-variant-numeric: tabular-nums; }
+
+.card-flag {
+  align-self: flex-start;
+  margin: 0 0 var(--s2);
+  font-family: var(--font-display);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  color: var(--base);
+  background: var(--glow);
+  padding: 3px 8px;
+  border-radius: var(--radius-chip);
+}
+
+/* Háček: hlavní hrdina karty. */
+.card-hook {
+  font-family: var(--font-display);
+  font-variation-settings: 'wdth' 88;
+  font-weight: 700;
+  font-size: var(--fs-hook);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin: 0 0 var(--s4);
+  text-wrap: balance;
+  position: relative;
+}
+/* Záblesk: jediný orchestrovaný pohyb – světlo přejede přes háček při příchodu karty. */
+.card.is-revealed .card-hook {
+  background: linear-gradient(100deg, var(--ink) 0%, var(--ink) 40%, color-mix(in oklab, var(--glow) 50%, white) 50%, var(--ink) 60%, var(--ink) 100%);
+  background-size: 300% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: flash 1.1s var(--ease-out) 0.15s 1 both;
+}
+@keyframes flash { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+
+.card-body {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  margin: 0 0 var(--s4);
+  color: var(--ink);
+  font-variation-settings: 'opsz' 14;
+  hyphens: auto;
+}
+.card-why, .card-say { margin: 0 0 var(--s3); }
+.card-why h3, .card-say h3 {
+  font-family: var(--font-display);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  color: color-mix(in oklab, var(--glow) 62%, white);
+  margin: 0 0 2px;
+}
+.card-why p { margin: 0; font-size: 0.98rem; line-height: 1.45; color: var(--ink-soft); }
+.card-say {
+  padding-left: var(--s3);
+  border-left: 2px solid var(--glow);
+}
+.card-say p { margin: 0; font-style: italic; font-size: 1.02rem; line-height: 1.45; }
+.card-tease {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin: var(--s2) 0 0;
+  color: color-mix(in oklab, var(--glow) 62%, white);
+}
+
+/* Postupné odkrytí (stagger ~300 ms). */
+.reveal { opacity: 0; transform: translateY(10px); transition: opacity 0.5s var(--ease-out), transform 0.6s var(--ease-out); }
+.is-revealed .reveal { opacity: 1; transform: none; }
+.is-revealed .r1 { transition-delay: 0.3s; }
+.is-revealed .r2 { transition-delay: 0.6s; }
+.is-revealed .r3 { transition-delay: 0.9s; }
+.is-revealed .r4 { transition-delay: 1.2s; }
+
+.card-foot { margin-top: auto; padding-top: var(--s3); }
+.card-source { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s2); }
+.chip {
+  font-family: var(--font-display);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: var(--radius-chip);
+  color: #08090d;
+  background: var(--v);
+}
+.v-official { --v: var(--v-official); }
+.v-trusted { --v: var(--v-trusted); }
+.v-multi { --v: var(--v-multi); }
+.v-reference { --v: var(--v-reference); }
+.v-unverified { --v: var(--v-unverified); }
+
+.source-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: none; border: 0; padding: 8px 2px;
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--ink) 40%, transparent);
+  text-underline-offset: 3px;
+  cursor: pointer;
+  min-height: 40px;
+}
+.card-attrib { margin: 0 0 var(--s2); font-size: 0.72rem; color: var(--ink-faint); font-family: var(--font-display); }
+
+.card-actions { display: flex; gap: var(--s2); }
+.card-actions .act { padding: 0 14px; white-space: nowrap; }
+.card-actions .act-less { flex: 1; }
+.act {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 48px;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--line);
+  background: color-mix(in oklab, var(--base) 70%, black 30%);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.18s var(--ease-spring), background-color 0.2s;
+}
+.act:active { transform: scale(0.95); }
+.act.is-on { background: var(--glow); color: var(--base); border-color: transparent; }
+.act-less { color: var(--ink-soft); }
+
+/* ---------- Horní lišta nad feedem ---------- */
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: var(--safe-top) clamp(14px, 4vw, 32px) 0;
+  height: calc(var(--safe-top) + 48px);
+  pointer-events: none;
+  font-family: var(--font-display);
+}
+.topbar > * { pointer-events: auto; }
+.topbar-left { display: flex; align-items: center; gap: var(--s3); font-size: var(--fs-small); }
+.brand { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: 1rem; letter-spacing: -0.01em; }
+.brand svg { color: var(--ink); }
+.learned { color: var(--ink-soft); white-space: nowrap; }
+@media (max-width: 599px) { .brand-name { display: none; } }
+.streak { display: inline-flex; align-items: center; gap: 3px; color: var(--ink); font-weight: 600; }
+.topbar-right { display: flex; gap: var(--s1); }
+.icon-btn {
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  border-radius: 12px;
+  border: 0;
+  background: rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+
+/* ---------- Obrazovky mimo feed ---------- */
+.screen {
+  min-height: 100dvh;
+  background: var(--slate);
+  padding: calc(var(--safe-top) + 8px) clamp(20px, 6vw, 40px) calc(var(--safe-bottom) + 24px);
+  font-family: var(--font-display);
+}
+.screen-inner { max-width: 640px; margin: 0 auto; }
+.screen-head { display: flex; align-items: center; gap: var(--s2); margin-bottom: var(--s5); min-height: 48px; }
+.screen-head h1 { font-size: 1.6rem; margin: 0; letter-spacing: -0.02em; font-variation-settings: 'wdth' 90; }
+.screen h2 { font-size: 1.1rem; margin: var(--s6) 0 var(--s3); }
+.screen p { font-family: var(--font-read); line-height: 1.5; color: var(--ink-soft); }
+.muted { color: var(--ink-faint); font-size: var(--fs-small); }
+
+.overlay-screen { position: fixed; inset: 0; z-index: 20; overflow-y: auto; background: var(--slate); }
+
+/* Onboarding */
+.onb-title {
+  font-size: clamp(2.4rem, 11vw, 4rem);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-variation-settings: 'wdth' 85;
+  margin: var(--s6) 0 var(--s3);
+}
+.topic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s3); margin: var(--s5) 0; }
+@media (min-width: 720px) { .topic-grid { grid-template-columns: repeat(3, 1fr); } }
+.topic-tile {
+  position: relative; overflow: hidden;
+  min-height: 112px;
+  padding: var(--s4);
+  border-radius: var(--radius-panel);
+  border: 2px solid transparent;
+  background: var(--base);
+  text-align: left;
+  display: flex; flex-direction: column; justify-content: space-between;
+  cursor: pointer;
+  transition: transform 0.2s var(--ease-spring), border-color 0.2s;
+}
+.topic-tile::before {
+  content: ''; position: absolute; inset: 0; z-index: 0;
+  background: radial-gradient(80% 70% at 100% 0%, color-mix(in oklab, var(--glow) 55%, transparent), transparent 70%);
+  opacity: 0.55; transition: opacity 0.25s;
+}
+.topic-tile > * { position: relative; }
+.topic-tile svg { color: var(--glow); }
+.topic-tile strong { font-size: 1.05rem; }
+.topic-tile[aria-pressed='true'] { border-color: var(--glow); }
+.topic-tile[aria-pressed='true']::before { opacity: 1; }
+.topic-tile:active { transform: scale(0.97); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s2);
+  min-height: 52px; padding: 0 var(--s5);
+  border-radius: var(--radius-btn);
+  border: 0;
+  background: var(--ink); color: var(--slate);
+  font-family: var(--font-display); font-weight: 700; font-size: 1rem;
+  cursor: pointer;
+}
+.btn[disabled] { opacity: 0.35; cursor: not-allowed; }
+.btn-ghost { background: var(--slate-raised); color: var(--ink); border: 1px solid var(--slate-line); }
+.btn-danger { background: #ff6b6b; color: #1a0707; }
+.btn-block { width: 100%; }
+
+/* Seznamy (Můj mozek, statistiky) */
+.list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s2); }
+.mini {
+  display: grid; grid-template-columns: 40px 1fr; gap: var(--s3); align-items: start;
+  padding: var(--s3);
+  border-radius: 16px;
+  background: var(--base);
+  position: relative; overflow: hidden;
+}
+.mini .ico { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in oklab, var(--glow) 22%, transparent); color: var(--glow); }
+.mini strong { display: block; font-size: 1rem; line-height: 1.2; }
+.mini p { margin: 4px 0 0; font-size: 0.92rem; }
+.mini button.link { background: none; border: 0; padding: 6px 0 0; color: var(--ink-faint); text-decoration: underline; cursor: pointer; font-size: var(--fs-small); }
+.empty { padding: var(--s5); border-radius: 16px; border: 1px dashed var(--slate-line); }
+
+/* Formuláře */
+.field { display: grid; gap: 6px; margin-bottom: var(--s4); }
+.field label, .field .label { font-weight: 600; font-size: 0.95rem; }
+.field input[type='text'], .field input[type='url'], .field input[type='number'], .field select {
+  min-height: 48px; padding: 0 var(--s3);
+  border-radius: 12px; border: 1px solid var(--slate-line);
+  background: var(--slate-raised); color: var(--ink);
+  font-family: var(--font-display); font-size: 1rem;
+  width: 100%;
+}
+.switch-row {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s4);
+  padding: var(--s3) 0; border-bottom: 1px solid var(--slate-line);
+}
+.switch-row span { display: grid; gap: 2px; }
+.switch-row small { color: var(--ink-faint); font-size: var(--fs-small); font-family: var(--font-read); }
+.switch {
+  appearance: none; flex: none;
+  width: 52px; height: 32px; border-radius: 10px;
+  background: var(--slate-line); position: relative; cursor: pointer;
+  transition: background 0.2s;
+}
+.switch::after {
+  content: ''; position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 7px;
+  background: var(--ink); transition: transform 0.22s var(--ease-spring);
+}
+.switch:checked { background: var(--v-official); }
+.switch:checked::after { transform: translateX(20px); }
+.row { display: flex; gap: var(--s2); flex-wrap: wrap; }
+.rule-list li { display: flex; justify-content: space-between; align-items: center; gap: var(--s2); padding: var(--s2) 0; border-bottom: 1px solid var(--slate-line); }
+
+/* Statistiky */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--s3); }
+.stat { padding: var(--s4); border-radius: 16px; background: var(--slate-raised); }
+.stat b { display: block; font-size: 1.8rem; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.bar { height: 8px; border-radius: 4px; background: var(--slate-line); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--glow, var(--v-official)); }
+table.plain { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
+table.plain td, table.plain th { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--slate-line); font-variant-numeric: tabular-nums; }
+
+/* Pojistka */
+.guard {
+  position: fixed; inset: 0; z-index: 50;
+  display: grid; place-items: end center;
+  background: rgba(8, 9, 14, 0.72);
+  backdrop-filter: blur(10px);
+  padding: var(--s4) var(--s4) calc(var(--safe-bottom) + var(--s4));
+  font-family: var(--font-display);
+}
+.guard-panel {
+  width: 100%; max-width: 480px;
+  background: var(--slate-raised);
+  border-radius: var(--radius-panel);
+  padding: var(--s5);
+  animation: rise 0.35s var(--ease-out);
+}
+.guard-panel h2 { margin: 0 0 var(--s2); font-size: 1.5rem; letter-spacing: -0.02em; }
+.guard-panel p { font-family: var(--font-read); color: var(--ink-soft); margin: 0 0 var(--s4); }
+@keyframes rise { from { transform: translateY(24px); opacity: 0; } }
+
+.loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--slate); }
+.loading svg { color: var(--ink); width: 40px; height: 40px; opacity: 0.8; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+  .card.is-revealed .card-hook { background: none; color: var(--ink); -webkit-background-clip: border-box; background-clip: border-box; }
+}
+
+/* Nízké displeje: menší háček a text, aby se karta vešla bez posouvání. */
+@media (max-height: 740px) {
+  :root { --fs-hook: clamp(1.8rem, 7.6vw, 2.6rem); --fs-body: 1.02rem; }
+  .card-why p, .card-say p { font-size: 0.92rem; }
+}
+@media (min-width: 700px) {
+  :root { --fs-body: 1.2rem; }
+  .card-inner { justify-content: center; }
+  .card-foot { margin-top: var(--s5); }
+}

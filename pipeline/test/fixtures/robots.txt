@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /private/
+Allow: /private/public
+Disallow: /tmp
+
+User-agent: ZableskBot
+Disallow: /nobot/
