@@ -6,6 +6,9 @@
 *, *::before, *::after { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
+/* Aplikace, ne dokument: ovládací prvky nejdou označit dlouhým stiskem. Text karet zůstává označitelný (kopírování). */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+.card-hook, .card-body, .card-why, .card-say, .card-tease, input, textarea { -webkit-user-select: text; user-select: text; }
 body {
   background: var(--slate);
   color: var(--ink);
@@ -187,6 +190,7 @@ button { font: inherit; color: inherit; }
   text-underline-offset: 3px;
   cursor: pointer;
   min-height: 40px;
+  text-align: left;
 }
 .card-attrib { margin: 0 0 var(--s2); font-size: 0.72rem; color: var(--ink-faint); font-family: var(--font-display); }
 

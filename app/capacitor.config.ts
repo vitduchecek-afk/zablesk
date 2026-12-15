@@ -22,6 +22,8 @@ const config: CapacitorConfig = {
   },
   plugins: {
     SplashScreen: { launchShowDuration: 0 },
+    // Aplikace je vždy tmavá → světlé ikony stavového řádku i v telefonu se světlým režimem.
+    SystemBars: { style: 'DARK' },
   },
 };
 
