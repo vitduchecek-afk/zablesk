@@ -11,7 +11,7 @@ import { fetchText, type FetchOptions } from './http';
 import { extractText } from './extract';
 import { fetchSource, type RawItem } from './fetchers/index';
 import { createRateLimiter, type Clock } from './rateLimiter';
-import { withRetry } from './retry';
+import { HttpError, isDailyQuota, withRetry } from './retry';
 import { writeCard } from './author';
 import { checkCard } from './checker';
 import { assignVerification } from './label';
@@ -57,23 +57,47 @@ export function guardClient(
   inner: LlmClient,
   cfg: PipelineConfig,
   state: State,
-  opts: { clock?: Clock; sleep?: (ms: number) => Promise<void> } = {},
+  opts: { clock?: Clock; sleep?: (ms: number) => Promise<void>; log?: (msg: string) => void } = {},
 ): LlmClient {
   const lim = {
     writer: createRateLimiter(cfg.rpmWriter, opts.clock),
     checker: createRateLimiter(cfg.rpmChecker, opts.clock),
   };
+  const exhausted = new Set<string>(); // modely, kterým v tomto běhu došel denní limit
+
+  async function call<T>(o: GenerateJsonOptions, retries?: number): Promise<T> {
+    return withRetry(
+      async () => {
+        if (state.daily.calls >= cfg.dailyMaxCalls) throw new CapReachedError(`DAILY_MAX_CALLS=${cfg.dailyMaxCalls}`);
+        await lim[o.purpose].acquire();
+        state.daily.calls++;
+        return inner.generateJson<T>(o);
+      },
+      {
+        sleep: opts.sleep,
+        retries,
+        onRetry: (e, ms, n) => opts.log?.(`  opakuji za ${Math.round(ms / 1000)} s (pokus ${n}): ${(e as Error).message.slice(0, 300)}`),
+      },
+    );
+  }
+
   return {
     async generateJson<T>(o: GenerateJsonOptions): Promise<T> {
-      return withRetry(
-        async () => {
-          if (state.daily.calls >= cfg.dailyMaxCalls) throw new CapReachedError(`DAILY_MAX_CALLS=${cfg.dailyMaxCalls}`);
-          await lim[o.purpose].acquire();
-          state.daily.calls++;
-          return inner.generateJson<T>(o);
-        },
-        { sleep: opts.sleep },
-      );
+      // Hlavní model a za ním náhradní (GEMINI_MODEL_FALLBACK) pro případ vyčerpaného limitu nebo přetížení.
+      const chain = [...new Set([o.model, ...cfg.modelFallbacks])].filter((m) => !exhausted.has(m));
+      for (const [i, model] of chain.entries()) {
+        const last = i === chain.length - 1;
+        try {
+          return await call<T>({ ...o, model }, last ? undefined : 2);
+        } catch (e) {
+          const daily = isDailyQuota(e);
+          if (daily) exhausted.add(model);
+          const overloaded = e instanceof HttpError && (e.status === 429 || e.status >= 500);
+          if (!daily && (last || !overloaded)) throw e;
+          if (!last) opts.log?.(`  model ${model} teď nejde (${daily ? 'vyčerpaný denní limit' : 'přetížení'}), zkouším ${chain[i + 1]}`);
+        }
+      }
+      throw new CapReachedError('denní limit všech Gemini modelů (free tier)');
     },
   };
 }

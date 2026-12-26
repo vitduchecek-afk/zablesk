@@ -21,6 +21,7 @@ export interface PipelineConfig {
   geminiApiKey: string;
   modelWriter: string;
   modelChecker: string;
+  modelFallbacks: string[];
   lang: string;
   rpmWriter: number;
   rpmChecker: number;
@@ -62,6 +63,8 @@ export function loadConfig(env: NodeJS.ProcessEnv, flags: Flags, root: string = 
     geminiApiKey: key,
     modelWriter: (env.GEMINI_MODEL_WRITER ?? '').trim() || 'gemini-3.8-flash',
     modelChecker: (env.GEMINI_MODEL_CHECKER ?? '').trim() || 'gemini-3.5-flash-lite',
+    modelFallbacks: ((env.GEMINI_MODEL_FALLBACK ?? '').trim() || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite')
+      .split(',').map((m) => m.trim()).filter(Boolean),
     lang: (env.CONTENT_LANG ?? '').trim() || 'cs',
     rpmWriter: num(env, 'GEMINI_RPM_WRITER', 10),
     rpmChecker: num(env, 'GEMINI_RPM_CHECKER', 15),

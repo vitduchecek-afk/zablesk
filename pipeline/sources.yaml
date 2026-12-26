@@ -242,7 +242,7 @@ sources:
     tier: official
     topics: [ai-news, ai-howto]
     language: en
-    enabled: true
+    enabled: false  # vydání knihoven pro programátory, do karet pro laika se nehodí
     refreshMinutes: 15
   - id: gh-transformers
     name: Transformers – vydání (GitHub)
@@ -251,7 +251,7 @@ sources:
     tier: official
     topics: [ai-news, ai-howto]
     language: en
-    enabled: true
+    enabled: false  # vydání knihoven pro programátory, do karet pro laika se nehodí
     refreshMinutes: 15
   - id: gh-gemini-cli
     name: Gemini CLI – vydání (GitHub)
@@ -269,7 +269,7 @@ sources:
     tier: official
     topics: [ai-news, ai-howto]
     language: en
-    enabled: true
+    enabled: false  # vydání knihoven pro programátory, do karet pro laika se nehodí
     refreshMinutes: 15
   - id: gh-langchain
     name: LangChain – vydání (GitHub)
@@ -278,7 +278,7 @@ sources:
     tier: official
     topics: [ai-news, ai-howto]
     language: en
-    enabled: true
+    enabled: false  # vydání knihoven pro programátory, do karet pro laika se nehodí
     refreshMinutes: 15
 
   # --- Kurátorské YouTube kanály (YouTube Data API v3, volitelný YOUTUBE_API_KEY). ID ověřena 2026-12-15. ---

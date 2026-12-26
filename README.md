@@ -74,6 +74,7 @@ Log každého běhu je v `pipeline/logs/`. Obsahuje použité modely, spotřebu 
 |---|---|---|
 | `GEMINI_MODEL_WRITER` | `gemini-3.8-flash` | model, který kartu píše |
 | `GEMINI_MODEL_CHECKER` | `gemini-3.5-flash-lite` | model, který ji kontroluje proti zdroji |
+| `GEMINI_MODEL_FALLBACK` | `gemini-3.5-flash-lite,gemini-3.1-flash-lite` | náhradní modely, když hlavní nemá limit nebo je přetížený. Bezplatná verze dává `gemini-3.8-flash` jen 20 dotazů denně |
 | `GEMINI_RPM_WRITER` / `_CHECKER` | 10 / 15 | max. dotazů za minutu |
 | `DAILY_MAX_CARDS` | 60 | max. nových karet za den |
 | `DAILY_MAX_CALLS` | 400 | max. dotazů na Gemini za den |

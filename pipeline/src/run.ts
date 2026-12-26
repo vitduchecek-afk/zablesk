@@ -98,7 +98,7 @@ export async function runPipeline(cfg: PipelineConfig, deps: RunDeps = {}): Prom
           usage.set(k, e);
         },
       }));
-  const llm = guardClient(rawLlm, cfg, state, { sleep: deps.sleep, clock: deps.clock });
+  const llm = guardClient(rawLlm, cfg, state, { sleep: deps.sleep, clock: deps.clock, log: (m) => log.info(m) });
   const http: FetchOptions = deps.http ?? { cacheDir: cfg.paths.cacheDir, cacheTtlMs: 10 * 60_000 };
 
   const ctx: Ctx = { cfg, llm, state, log, http, now, sources, outcomes: [], upsert: [], removeIds: [], sourceCounts: {} };
@@ -130,7 +130,17 @@ export async function runPipeline(cfg: PipelineConfig, deps: RunDeps = {}): Prom
   log.info(`volání LLM dnes: ${state.daily.calls}/${cfg.dailyMaxCalls}, karet dnes: ${state.daily.cards}/${cfg.dailyMaxCards}`);
   for (const [k, e] of usage) log.info(`  spotřeba ${k}: ${e.calls} volání, vstup ${e.inTok} tok., výstup ${e.outTok} tok., přemýšlení ${e.thinkTok} tok.`);
   if (ctx.stoppedBy) log.info(`Běh ukončen předčasně kvůli stropu: ${ctx.stoppedBy}`);
-  if (flags.dryRun) log.info('DRY-RUN: do feedu ani do stavu se nic nezapsalo.');
+  if (flags.dryRun) {
+    // Náhled obsahu, aby šla kvalita karet posoudit ještě před zápisem do feedu.
+    for (const c of upsert) {
+      log.info(`--- Náhled [${c.topic} | ${c.verification}] ${c.hook}`);
+      log.info(`  ${c.body}`);
+      log.info(`  Proč: ${c.whyItMatters}`);
+      log.info(`  Řekni to: ${c.sayIt}`);
+      log.info(`  Zdroj: ${c.sources[0]?.url ?? '-'}`);
+    }
+    log.info('DRY-RUN: do feedu ani do stavu se nic nezapsalo.');
+  }
   log.info('--- Zamítnuté karty ---');
   if (!rej.length) log.info('  (žádné)');
   else {

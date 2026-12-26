@@ -62,6 +62,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_MODEL_WRITER: ${{ vars.GEMINI_MODEL_WRITER }}
           GEMINI_MODEL_CHECKER: ${{ vars.GEMINI_MODEL_CHECKER }}
+          GEMINI_MODEL_FALLBACK: ${{ vars.GEMINI_MODEL_FALLBACK }}
           DAILY_MAX_CARDS: ${{ vars.DAILY_MAX_CARDS }}
           DAILY_MAX_CALLS: ${{ vars.DAILY_MAX_CALLS }}
           MAX_CLUSTERS_PER_RUN: ${{ vars.MAX_CLUSTERS_PER_RUN }}

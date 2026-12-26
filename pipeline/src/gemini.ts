@@ -8,6 +8,7 @@ import { HttpError } from './retry';
 import type { GenerateJsonOptions, LlmClient } from './llm';
 
 export const GEMINI_BASE = 'https://generativelanguage.googleapis.com/v1beta';
+const REQUEST_TIMEOUT_MS = 90_000;
 
 type Variant = 'jsonSchema' | 'responseSchema' | 'promptOnly';
 const VARIANTS: Variant[] = ['jsonSchema', 'responseSchema', 'promptOnly'];
@@ -68,6 +69,11 @@ export function createGeminiClient(opts: GeminiClientOptions): LlmClient {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': opts.apiKey },
       body: JSON.stringify(buildBody(o, variant)),
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    }).catch((e: unknown) => {
+      // Zaseknutý dotaz bereme jako 504, aby se zopakoval s backoffem.
+      if ((e as Error).name === 'TimeoutError') throw new HttpError(504, `Gemini (${o.model}) neodpověděl do ${REQUEST_TIMEOUT_MS / 1000} s`);
+      throw e;
     });
     const text = await res.text();
     if (!res.ok) {
