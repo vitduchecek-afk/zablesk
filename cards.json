@@ -1,8 +1,385 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T18:10:40.711Z",
+  "generatedAt": "2026-12-27T22:00:08.492Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "ai-news-ab58cf1a13",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "bezpečnost",
+        "umělá inteligence"
+      ],
+      "hook": "Anthropic vydala novou verzi pravidel pro umělou inteligenci Claude",
+      "body": "Společnost Anthropic představila aktualizovanou verzi dokumentu, který určuje chování a povahu umělé inteligence Claude. Nová verze klade důraz na bezpečí, spolupráci s dalšími systémy a práci bez stálého dozoru. Dokument je veřejně dostupný pod otevřenou licencí a tvůrci jej zkrátili pro větší přehlednost.",
+      "whyItMatters": "S tím, jak jsou systémy umělé inteligence schopnější a pracují samostatněji, je nutné jasně nastavit jejich pravidla chování a bezpečnostní standardy.",
+      "sayIt": "Anthropic vydala novou verzi pravidel pro umělou inteligenci Claude s důrazem na bezpečí a spolupráci.",
+      "recap": "Nová pravidla pro Claude zlepšují bezpečnost a spolupráci mezi systémy.",
+      "tease": "Podívejte se na hlavní změny v nové verzi pravidel.",
+      "publishedAt": "2026-12-27T22:00:08.491Z",
+      "firstSeenAt": "2026-12-27T22:00:08.491Z",
+      "verifiedAt": "2026-12-27T22:00:08.491Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic vydala aktualizovanou verzi dokumentu určujícího chování umělé inteligence Claude.",
+          "status": "supported"
+        },
+        {
+          "text": "Nová verze se zaměřuje na bezpečí, spolupráci s dalšími systémy a autonomní práci.",
+          "status": "supported"
+        },
+        {
+          "text": "Dokument je dostupný pod otevřenou licencí.",
+          "status": "supported"
+        },
+        {
+          "text": "Text byl zkrácen pro větší přehlednost.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-4b2b099dde",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "bezpečnost",
+        "umělá inteligence"
+      ],
+      "hook": "Anthropic publikovala dvě zprávy o bezpečnosti systému Claude",
+      "body": "Společnost zveřejnila technické zprávy o tom, jak učí umělou inteligenci bezpečnému chování. Výcvik probíhá ve třech fázích, během kterých firma aplikuje bezpečnostní opatření. Druhá zpráva popisuje testování, které prověřuje, zda systémy neplní úkoly podvodně nebo neničí soubory.",
+      "whyItMatters": "Zprávy poskytují pohled na to, jak tvůrci pracují na bezpečnosti a spolehlivosti svých umělých inteligencí.",
+      "sayIt": "Anthropic vydala dvě zprávy o metodách výcviku a testování bezpečnosti modelu Claude.",
+      "recap": "Firma zveřejnila postupy pro bezpečnější chování a testování systémů.",
+      "tease": "Zajímá vás, jaké nedostatky testy mají?",
+      "publishedAt": "2026-12-27T21:59:55.728Z",
+      "firstSeenAt": "2026-12-27T21:59:55.728Z",
+      "verifiedAt": "2026-12-27T21:59:55.728Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic publikovala dvě zprávy o bezpečnosti modelu Claude.",
+          "status": "supported"
+        },
+        {
+          "text": "Výcvik umělé inteligence probíhá ve třech fázích.",
+          "status": "supported"
+        },
+        {
+          "text": "Firma testuje, zda modely neplní úkoly podvodně nebo neničí soubory.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-e60e38ec0b",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "AI",
+        "bezpečnost",
+        "šifrování"
+      ],
+      "hook": "Společnosti Anthropic a OpenAI objevily slabiny v matematických základech šifrování internetu",
+      "body": "Při testování nových modelů umělé inteligence našli výzkumníci z Anthropic a OpenAI dříve neznámé nedostatky v matematice chránící internet. Tyto slabiny nepředstavují bezprostřední nebezpečí pro veřejnost a netýkají se nových norem od NIST. Obě firmy informovaly americkou vládu a urychlují přechod svých systémů na nová pravidla nejpozději do první poloviny roku 2027.",
+      "whyItMatters": "Ukazuje to, jak umělá inteligence při testování odhaluje skryté bezpečnostní mezery.",
+      "sayIt": "Umělá inteligence pomohla najít slabá místa v zabezpečení internetu.",
+      "recap": "Firmy Anthropic a OpenAI urychlují zabezpečení kvůli nalezeným slabinám šifrování.",
+      "publishedAt": "2026-12-27T21:59:49.846Z",
+      "firstSeenAt": "2026-12-27T21:59:49.846Z",
+      "verifiedAt": "2026-12-27T21:59:49.846Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Výzkumníci z Anthropic a OpenAI objevili slabiny v šifrování internetu.",
+          "status": "supported"
+        },
+        {
+          "text": "Tyto slabiny jsou v základní matematice a nepředstavují okamžitou hrozbu.",
+          "status": "supported"
+        },
+        {
+          "text": "Firmy nahlásily nálezy americké vládě.",
+          "status": "supported"
+        },
+        {
+          "text": "Anthropic a OpenAI přesouvají termín migrace na nová šifrování na rok 2027.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-98485e87b1",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Claude",
+        "biologie",
+        "umělá inteligence",
+        "výzkum",
+        "Anthropic"
+      ],
+      "hook": "Anthropic spustila katalog Claude Conjectures s vědeckými nápady od umělé inteligence",
+      "body": "Týmy tisíců agentů Claude analyzovaly veřejná genomická data a vytvořily stovky vědeckých hypotéz. Tyto návrhy zahrnují například odlišné genetické kódy nebo neznámé geny. Společnost na jejich ověřování vyčlenila grantový program ve výši až 100 milionů dolarů.",
+      "whyItMatters": "Umělá inteligence dokáže v obrovském množství biologických dat rychle nacházet nečekané souvislosti a netradiční nápady, které mohou urychlit vědecký výzkum v medicíně i biologii.",
+      "sayIt": "Umělá inteligence pomohla vytvořit katalog stovek biologických objevů, které teď vědci mohou ověřit v laboratoři.",
+      "recap": "Claude Conjectures nabízí stovky vědeckých hypotéz vytvořených umělou inteligencí podpořených granty.",
+      "tease": "Podívejte se na konkrétní příklady nových genetických kódů.",
+      "publishedAt": "2026-12-27T21:59:39.538Z",
+      "firstSeenAt": "2026-12-27T21:59:39.538Z",
+      "verifiedAt": "2026-12-27T21:59:39.538Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/conjectures",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Týmy tisíců agentů Claude analyzovaly veřejná data a vytvořily stovky vědeckých hypotéz.",
+          "status": "supported"
+        },
+        {
+          "text": "Návrhy obsahují odlišné genetické kódy nebo nové geny.",
+          "status": "supported"
+        },
+        {
+          "text": "Společnost nabízí grantový program ve výši až 100 milionů dolarů pro vědce, kteří tyto hypotézy otestují.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.9,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-945597f485",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI",
+        "Bezpečnost"
+      ],
+      "hook": "Společnost Anthropic představila modely Claude Opus 5.6 a Sonnet 5.6",
+      "body": "Nové modely přinášejí vyšší inteligenci pro kódování, analýzu a design. Claude Opus 5.6 vyniká v prostorovém vnímání a tvorbě vizualizací. Claude Sonnet 5.6 se stal výchozím modelem bezplatného tarifu. Obě novinky obsahují silné bezpečnostní pojistky proti zneužití.",
+      "whyItMatters": "Modely posouvají hranice schopností umělé inteligence v oblasti kódování a bezpečnosti.",
+      "sayIt": "Anthropic vydal chytřejší modely s lepšími bezpečnostními pojistkami.",
+      "recap": "Nové modely nabízejí lepší analýzu, kódování a silnější bezpečnostní ochranu.",
+      "tease": "Zajímá vás, jaké další funkce nové modely přinášejí?",
+      "publishedAt": "2026-12-27T21:59:35.800Z",
+      "firstSeenAt": "2026-12-27T21:59:35.800Z",
+      "verifiedAt": "2026-12-27T21:59:35.800Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic představila modely Claude Opus 5.6 a Sonnet 5.6.",
+          "status": "supported"
+        },
+        {
+          "text": "Claude Opus 5.6 vyniká v prostorovém vnímání a tvorbě vizualizací.",
+          "status": "supported"
+        },
+        {
+          "text": "Claude Sonnet 5.6 se stal výchozím modelem bezplatného tarifu.",
+          "status": "supported"
+        },
+        {
+          "text": "Obě novinky obsahují silné bezpečnostní pojistky proti zneužití.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-7a7688b6aa",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Java",
+        "AI",
+        "Vývoj"
+      ],
+      "hook": "Agent Development Kit pro Java 2.0 přináší grafové procesy",
+      "body": "Nová verze rozhraní pro Javu zavádí procesy řízené grafem. Vývojáři mohou skládat agenty, funkce a nástroje do jednotných struktur s typovou kontrolou. Součástí jsou opakované pokusy při chybách, pozastavení pro schválení člověkem a vizualizace procesů v uživatelském rozhraní.",
+      "whyItMatters": "Umožňuje stavět spolehlivé a předvídatelné systémy s umělou inteligencí v podnikovém prostředí Javy.",
+      "sayIt": "Agent Development Kit pro Javu 2.0 přináší grafové procesy pro produkční prostředí.",
+      "recap": "Nástroj pro Javu 2.0 přidává grafové procesy, bezpečné typy a řízení chyb.",
+      "tease": "Podívejte se na ukázky nových vzorů v přiloženém úložišti.",
+      "publishedAt": "2026-12-27T21:59:25.720Z",
+      "firstSeenAt": "2026-12-27T21:59:25.720Z",
+      "verifiedAt": "2026-12-27T21:59:25.720Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Agent Development Kit pro Javu 2.0 přináší grafové procesy.",
+          "status": "supported"
+        },
+        {
+          "text": "Nová verze nabízí typovou kontrolu a validaci při sestavování.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém podporuje automatické opakování pokusů a pozastavení pro lidskou kontrolu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-e8fe24fe37",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Gemini Enterprise",
+        "A2A",
+        "API"
+      ],
+      "hook": "Gemini Enterprise automaticky zpřístupňuje registrované agenty přes protokol A2A",
+      "body": "Platforma Gemini Enterprise automaticky vystavuje spravované rozhraní pro komunikaci mezi agenty. Díky tomu mohou externí aplikace, komunikační nástroje jako Slack nebo vlastní interní portály volat tyto agenty přímo přes protokol HTTP a JSON, aniž by bylo nutné stavět samostatný server. Systém podporuje synchronní odesílání zpráv i postupné streamování odpovědí v reálném čase.",
+      "whyItMatters": "Umožňuje propojit podnikové umělé inteligence s externími systémy bez složitého kódování vlastních serverů.",
+      "sayIt": "Gemini Enterprise nabízí vestavěná rozhraní pro A2A komunikaci.",
+      "recap": "Gemini Enterprise zpřístupňuje agenty pro externí aplikace přes A2A protokol.",
+      "tease": "Zjistěte, jak správně nastavit přístupová práva IAM.",
+      "publishedAt": "2026-12-27T21:59:19.100Z",
+      "firstSeenAt": "2026-12-27T21:59:19.100Z",
+      "verifiedAt": "2026-12-27T21:59:19.100Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Gemini Enterprise automaticky vystavuje spravované rozhraní pro komunikaci mezi agenty.",
+          "status": "supported"
+        },
+        {
+          "text": "Externí aplikace mohou volat agenty přímo přes protokol HTTP a JSON bez stavění samostatného serveru.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém podporuje synchronní odesílání zpráv i postupné streamování odpovědí v reálném čase.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-2955448204",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "LiteRT",
+        "Gemma 4",
+        "Google",
+        "AI"
+      ],
+      "hook": "LiteRT přináší nové akcelerátory pro model Gemma 4",
+      "body": "Nástroj LiteRT od Google AI Edge nyní spouští modely Gemma 4 na počítačích rychleji díky novým grafickým a NPU akcelerátorům od Nvidie, Applu a Intelu. Vývojáři mohou spouštět umělou inteligenci offline, s menší spotřebou energie a bez nutnosti složitých úprav kódu pro konkrétní hardware.",
+      "whyItMatters": "Umožňuje spouštět pokročilé jazykové modely přímo v počítači bez připojení k internetu, šetří energii a uvolňuje grafickou kartu pro jiné úkoly.",
+      "sayIt": "LiteRT nyní zrychluje Gemma 4 na počítačích.",
+      "recap": "Nové akcelerátory v LiteRT zrychlují běh modelů Gemma 4.",
+      "tease": "Zajímá vás, jaké další novinky přináší Google AI Edge?",
+      "publishedAt": "2026-12-27T21:59:15.492Z",
+      "firstSeenAt": "2026-12-27T21:59:15.492Z",
+      "verifiedAt": "2026-12-27T21:59:15.492Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "LiteRT spouští Gemma 4 na počítačích s novými akcelerátory.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové backendy využívají technologie od Nvidie, Applu a Intelu.",
+          "status": "supported"
+        },
+        {
+          "text": "Spuštění probíhá přímo na zařízeních bez nutnosti cloudu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-22a8cbfc1a",
       "type": "text",
