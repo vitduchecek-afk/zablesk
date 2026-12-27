@@ -15,6 +15,8 @@ PRAVIDLA (přísná):
 6. Každé faktické tvrzení z karty uveď i jako položku v "claims" (jedna krátká věta). Tvrzení, bez kterého karta ztrácí smysl, označ core=true.
 7. modelWow je číslo 0 až 1: jak překvapivé a užitečné je to říct v rozhovoru.
 8. topic vyber jen z povolených témat.
+9. Hook musí být konkrétní: jmenuje věc, o které karta je (stavbu, loď, člověka, město, model, nástroj), jejím jménem ze zdroje, a říká, co se stalo nebo co je na ní zvláštní. Čtenář z něj bez čtení karty pozná, o čem je. Neschovávej jméno za opis ani za prázdná slova jako „slavný“, „legendární“, „nový nástroj“ nebo „tragický konec“. Špatně: „Slavná loď vyplula na cestu“. Dobře: „Loď Endurance uvázla v antarktickém ledu“.
+10. Když zdroj začíná rokem a událostí, je karta o té události, ne o obecném popisu místa nebo osoby.
 Odpověz výhradně JSON podle schématu.`;
 
 export function authorSchema(): object {
