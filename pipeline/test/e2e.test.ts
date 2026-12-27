@@ -177,3 +177,16 @@ describe('end-to-end s mock klientem', () => {
     expect(r2.cardsInFeed).toBe(1);
   });
 });
+
+describe('evergreen: stejný článek ve dvou jazycích', () => {
+  it('z české a anglické Wikipedie o téže věci vznikne jen jedna karta', async () => {
+    const { cfg } = await setup({ mode: 'evergreen' });
+    const api = (lang: string) => `https://${lang}.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/15`;
+    const event = (lang: string) => JSON.stringify({ selected: [{ text: 'Loď vyplula na výpravu.', year: 1831, pages: [{ title: 'HMS_Beagle', content_urls: { desktop: { page: `https://${lang}.wikipedia.org/wiki/HMS_Beagle` } }, extract: 'HMS Beagle byla britská výzkumná loď, která v roce 1831 vyplula z anglického přístavu na dlouhou cestu kolem světa. Na palubě cestoval přírodovědec Charles Darwin a během plavby sbíral vzorky hornin, rostlin a živočichů. Poznatky z výpravy později využil ve své knize o původu druhů. Loď předtím mapovala pobřeží Jižní Ameriky a po návratu sloužila při průzkumu Austrálie.' }] }] });
+    const sources = parseSources(`sources:
+  - { id: w-cs, name: cs, type: wikipedia-onthisday, url: '${api('cs').replace('12/15', '{MM}/{DD}')}', tier: reference, topics: [history], language: cs }
+  - { id: w-en, name: en, type: wikipedia-onthisday, url: '${api('en').replace('12/15', '{MM}/{DD}')}', tier: reference, topics: [history], language: en }`);
+    const res = await runPipeline(cfg, { ...deps(), sources, http: { fetch: fakeFetch({ [api('cs')]: event('cs'), [api('en')]: event('en') }), respectRobots: false } });
+    expect(res.outcomes.filter((o) => o.status === 'ACCEPTED')).toHaveLength(1);
+  });
+});

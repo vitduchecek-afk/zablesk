@@ -1,5 +1,5 @@
 // Režim evergreen: z Wikipedie "On this day" a referenčních zdrojů vyrobí až EVERGREEN_PER_DAY karet denně.
-import { canonicalUrl } from './normalize';
+import { canonicalUrl, titleSimilarity } from './normalize';
 import { capsReached, CapReachedError, collectItems, processCluster, type Ctx } from './core';
 
 export async function runEvergreen(ctx: Ctx): Promise<void> {
@@ -12,6 +12,11 @@ export async function runEvergreen(ctx: Ctx): Promise<void> {
       ctx.stoppedBy = cap;
       ctx.log.info(`STOP: ${cap} - končím řádně`);
       return;
+    }
+    // Stejný článek z jiné jazykové Wikipedie (cs/en) má jinou adresu, ale stejný název.
+    if (Object.values(ctx.state.cards).some((c) => c.mode === 'evergreen' && c.sourceTitles.some((t) => titleSimilarity(t, it.title) >= 0.8))) {
+      ctx.log.info(`PŘESKOČENO ${it.title} - o tom už karta je`);
+      continue;
     }
     try {
       await processCluster(ctx, { key: canonicalUrl(it.url), items: [it] }, 'evergreen');
