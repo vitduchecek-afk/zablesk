@@ -1,0 +1,1132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-27T18:10:40.711Z",
+  "lang": "cs",
+  "cards": [
+    {
+      "id": "history-22a8cbfc1a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Hagia Sophia",
+        "Istanbul",
+        "historie",
+        "architektura"
+      ],
+      "hook": "Slavná stavba v Istanbulu vystřídala tři role",
+      "body": "Tato významná památka začala roku 537 jako křesťanský chrám. Později sloužila jako mešita a také jako muzeum. Během své dlouhé historie byla také katedrálou. Původně šlo o největší vnitřní prostor na světě, který ukazuje vrchol starobylého stavitelství.",
+      "whyItMatters": "Ukazuje, jak jedna budova může odrážet měnící se dějiny, náboženství a kultury celé oblasti po staletí.",
+      "sayIt": "Věděli jste, že slavná Hagia Sophia byla chrámem, mešitou i muzeem?",
+      "recap": "Budova sloužila postupně jako chrám, mešita a muzeum.",
+      "tease": "Podobných proměn zažila celá řada.",
+      "publishedAt": "2026-12-27T18:10:40.710Z",
+      "firstSeenAt": "2026-12-27T18:10:40.710Z",
+      "verifiedAt": "2026-12-27T18:10:40.710Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Stavba byla otevřena v roce 537 jako chrám.",
+          "status": "supported"
+        },
+        {
+          "text": "Budova později sloužila jako mešita a muzeum.",
+          "status": "supported"
+        },
+        {
+          "text": "Nachází se v Istanbulu v Turecku.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c03fd66fa7",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Wittenberg",
+        "Martin Luther",
+        "historie"
+      ],
+      "hook": "Nezokoje v německém Wittenbergu ukončil Martin Luther",
+      "body": "Německé město Wittenberg zažilo v roce nepokoje. Způsobili je tři muži z takzvané radikální reformace. Situace se uklidnila, jakmile se Martin Luther dostal na svobodu.",
+      "whyItMatters": "Ukazuje to významnou historickou událost spojenou s Martinem Lutherem a městem Wittenberg.",
+      "sayIt": "Věděl jsi, že nepokoje ve Wittenbergu ukončil návrat Martina Luthera z vězení?",
+      "recap": "Návrat Martina Luthera ukončil wittenberské nepokoje.",
+      "tease": "Chceš vědět víc o historii tohoto města?",
+      "publishedAt": "2026-12-27T18:10:31.982Z",
+      "firstSeenAt": "2026-12-27T18:10:31.982Z",
+      "verifiedAt": "2026-12-27T18:10:31.982Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Wittenberg",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1521 proběhly ve Wittenbergu nepokoje.",
+          "status": "supported"
+        },
+        {
+          "text": "Nepokoje vyvolali tři muži radikální reformace.",
+          "status": "supported"
+        },
+        {
+          "text": "Situaci uklidnilo propuštění Martina Luthera.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-023da75611",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "kolonie",
+        "kvakeři",
+        "Nové Nizozemsko"
+      ],
+      "hook": "Kolonisté v Americe žádali svobodu vyznání",
+      "body": "V roce 1657 podali obyvatelé Nového Nizozemska petici představenému kolonie. Chtěli výjimku ze zákazu bohoslužeb pro náboženskou skupinu kvakerů. Nové Nizozemsko bylo území nizozemské republiky na východním pobřeží dnešních Spojených států, které sahalo od poloostrova Delmarva až po Cape Cod a zahrnovalo oblasti dnešních několika států.",
+      "whyItMatters": "Tato událost ukazuje rané snahy o náboženskou svobodu v amerických koloniích.",
+      "sayIt": "V roce 1657 protestovali obyvatelé proti zákazu kvakerských bohoslužeb.",
+      "recap": "Obyvatelé Nového Nizozemska usilovali o zrušení zákazu kvakerských bohoslužeb v roce 1657.",
+      "publishedAt": "2026-12-27T18:10:16.810Z",
+      "firstSeenAt": "2026-12-27T18:10:16.810Z",
+      "verifiedAt": "2026-12-27T18:10:16.810Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/New_Netherland",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1657 podali obyvatelé Nového Nizozemska petici představiteli kolonie.",
+          "status": "supported"
+        },
+        {
+          "text": "Petice žádala výjimku ze zákazu bohoslužeb pro kvakery.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové Nizozemsko byla kolonie nizozemské republiky na východním pobřeží dnešních USA.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-36da16feb4",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Darwin",
+        "loď"
+      ],
+      "hook": "Slavná loď HMS Beagle vyplula roku 1831",
+      "body": "Britská loď HMS Beagle se vydala na svou slavnou cestu do Jižní Ameriky v roce 1831. Tato plavba přinesla slávu přírodovědci Charlesu Darwinovi. Původně vojenské plavidlo bylo postaveno v roce 1820 a po dokončení nějakou dobu stálo bez stěžňů v přístavu, než bylo upraveno pro zkoumání neznámých končin.",
+      "whyItMatters": "Tato plavba zásadně ovlivnila dějiny vědy díky účasti Charlese Darwina.",
+      "sayIt": "Věděl jsi, že slavná loď HMS Beagle nejdříve dlouho stála v přístavu bez stěžňů?",
+      "recap": "HMS Beagle vyplula na výpravu roku 1831 a pomohla Darwinovi.",
+      "publishedAt": "2026-12-27T18:10:11.462Z",
+      "firstSeenAt": "2026-12-27T18:10:11.462Z",
+      "verifiedAt": "2026-12-27T18:10:11.462Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Beagle",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "HMS Beagle vyplula z Anglie v roce 1831.",
+          "status": "supported"
+        },
+        {
+          "text": "Plavba do Jižní Ameriky proslavila Charlese Darwina jako přírodovědce.",
+          "status": "supported"
+        },
+        {
+          "text": "Loď byla spuštěna na vodu v roce 1820.",
+          "status": "supported"
+        },
+        {
+          "text": "Plavidlo bylo upraveno pro průzkumné výpravy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-a8a27a406b",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "lodě",
+        "Japonsko"
+      ],
+      "hook": "První letadlová loď na světě",
+      "body": "Japonské císařské námořnictvo zařadilo do služby plavidlo Hōshō, které bylo od základu navrženo pro přepravu letadel. Stalo se tak v roce 1922. Samotné námořnictvo fungovalo od roku 1871 až do svého zrušení v roce 1945 po kapitulaci Japonska ve druhé světové válce.",
+      "whyItMatters": "Ukazuje to milník v historii námořního vojenství a vývoji válečných lodí.",
+      "sayIt": "Věděl jsi, že první účelově postavená letadlová loď na světě začala sloužit již v roce 1922?",
+      "recap": "Japonsko spustilo první účelovou letadlovou loď v roce 1922.",
+      "tease": "Chceš vědět, co následovalo v historii námořnictva?",
+      "publishedAt": "2026-12-27T18:10:06.957Z",
+      "firstSeenAt": "2026-12-27T18:10:06.957Z",
+      "verifiedAt": "2026-12-27T18:10:06.957Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1922 bylo do služby zařazeno plavidlo Hōshō.",
+          "status": "supported"
+        },
+        {
+          "text": "Hōshō byla první účelově postavená letadlová loď na světě.",
+          "status": "supported"
+        },
+        {
+          "text": "Japonské císařské námořnictvo existovalo od roku 1871 do roku 1945.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-31c9cfa7d1",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "New York",
+        "architektura"
+      ],
+      "hook": "Slavná koncertní síň v New Yorku",
+      "body": "V newyorském Rockefellerově centru byla roku 1932 otevřena budova Radio City Music Hall, která tehdy ukrývala největší divadelní sál světa. Tento prostor pro zábavu navrhli architekti Edward Durell Stone a Donald Deskey ve stylu art deco. Místo nese přezdívku přehlídka národa a sídlí zde taneční soubor Rockettes.",
+      "whyItMatters": "Ukazuje historii významné kulturní památky a sídla slavného souboru.",
+      "sayIt": "Věděli jste, že Radio City Music Hall otevřeli v roce 1932?",
+      "recap": "Budova otevřená roku 1932 nabízela největší sál světa.",
+      "publishedAt": "2026-12-27T18:09:59.404Z",
+      "firstSeenAt": "2026-12-27T18:09:59.404Z",
+      "verifiedAt": "2026-12-27T18:09:59.404Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Radio_City_Music_Hall",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Radio City Music Hall se otevřela v roce 1932 v New Yorku.",
+          "status": "supported"
+        },
+        {
+          "text": "Objekt měl v té době největší sál na světě.",
+          "status": "supported"
+        },
+        {
+          "text": "Budovu navrhli Edward Durell Stone a Donald Deskey v stylu art deco.",
+          "status": "supported"
+        },
+        {
+          "text": "Místo se nachází v Rockefellerově centru.",
+          "status": "supported"
+        },
+        {
+          "text": "Sídlí zde taneční soubor Rockettes.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-6613b40d8f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "zemětřesení",
+        "Turecko",
+        "historie"
+      ],
+      "hook": "Silné zemětřesení v Turecku roku 1939",
+      "body": "Koncem roku 1939 zasáhlo Turecko velmi silné zemětřesení o síle 7,8 stupně. V oblasti zničilo devadesát procent domů a způsobilo obrovské ztráty na životech. O život přišlo skoro třicet tisíc devět set šedesát osm lidí a přibližně sto tisíc osob utrpělo zranění. Otřesy poničily zemský povrch v délce stovek kilometrů.",
+      "whyItMatters": "Jde o jednu z nejničivějších přírodních katastrof dvacátého století v Turecku, která srovnala se zemí většinu budov v regionu.",
+      "sayIt": "V roce 1939 zničilo silné zemětřesení v Turecku obrovské množství budov.",
+      "recap": "Zemětřesení z roku 1939 v Turecku si vyžádalo desítky tisíc obětí.",
+      "publishedAt": "2026-12-27T18:09:56.358Z",
+      "firstSeenAt": "2026-12-27T18:09:56.358Z",
+      "verifiedAt": "2026-12-27T18:09:56.358Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1939 zasáhlo Turecko zemětřesení o síle 7,8 stupně.",
+          "status": "supported"
+        },
+        {
+          "text": "Při katastrofě bylo zničeno devadesát procent budov v oblasti.",
+          "status": "supported"
+        },
+        {
+          "text": "Zemřelo 32 968 lidí a zhruba 100 000 utrpělo zranění.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-5f08cf7f25",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Sovětský svaz",
+        "Afghánistán"
+      ],
+      "hook": "Sovětský útok v Kábulu zahájil válku",
+      "body": "V roce 1979 vpadla sovětská vojska do paláce u Kábulu a zabila prezidenta i stovky dalších lidí. Tento konflikt trval deset let a stál na jedné straně proti povstalcům, které podporovaly zahraniční státy včetně USA.",
+      "whyItMatters": "Tento konflikt prohloubil napětí mezi velmocemi a ukončil období klidnějších vztahů během studené války.",
+      "sayIt": "Sovětská invaze v roce 1979 odstartovala desetiletou válku v Afghánistánu.",
+      "recap": "Válka v Afghánistánu začala sovětským útokem v roce 1979.",
+      "tease": "Chceš vědět, jaké státy povstalce podporovaly?",
+      "publishedAt": "2026-12-27T18:09:51.250Z",
+      "firstSeenAt": "2026-12-27T18:09:51.250Z",
+      "verifiedAt": "2026-12-27T18:09:51.250Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sovětská vojska v roce 1979 zaútočila na palác u Kábulu.",
+          "status": "supported"
+        },
+        {
+          "text": "Při útoku zemřel afghánský prezident a další lidé.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt trval od prosince 1979 do února 1989.",
+          "status": "supported"
+        },
+        {
+          "text": "Povstalce podporovaly zahraniční země jako USA či Velká Británie.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-e125ebb964",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "historie",
+        "věda",
+        "primatologie"
+      ],
+      "hook": "Tragický konec badatelky studující lidoopy",
+      "body": "V roce devatenáct set osmdesát pět byla nalezena bez známek života americká odbornice na primáty Dian Fosseyová ve svém obydlí v Rwandě. Tento vědní obor se zabývá výzkumem primátů. Zahrnuje lidi i zvířata, a proto úzce souvisí s antropologií a dalšími vědami.",
+      "whyItMatters": "Odbor propojuje zkoumání zvířat a lidí dohromady.",
+      "sayIt": "Věda o primátech zkoumá lidi i zvířata a úzce souvisí s antropologií.",
+      "recap": "Roku 1985 byla zavražděna badatelka Dian Fosseyová.",
+      "tease": "Chcete vědět víc o výzkumu lidoopů?",
+      "publishedAt": "2026-12-27T18:09:46.542Z",
+      "firstSeenAt": "2026-12-27T18:09:46.542Z",
+      "verifiedAt": "2026-12-27T18:09:46.542Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Primatology",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1985 byla nalezena mrtvá americká badatelka Dian Fosseyová v Rwandě.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento obor se zabývá studiem primátů, kam patří lidé i zvířata.",
+          "status": "supported"
+        },
+        {
+          "text": "Obor se překrývá s antropologií a příbuznými vědami.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-265cafc5ee",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Irsko",
+        "konflikt"
+      ],
+      "hook": "Skupina odpadlíků založila násilnou organizaci",
+      "body": "V roce 1996 vznikla v Severním Irsku ozbrojená skupina, když se její vůdce oddělil od jiné organizace po porušení klidu zbraní. Většina členů pocházela z jednotky, které dříve velel. Vůdce této skupiny byl o rok později zabit ve vězení členy jiné frakce.",
+      "whyItMatters": "Ukazuje to, jak se ozbrojené frakce v historii štěpily a jaké to mělo důsledky pro jejich vůdce.",
+      "sayIt": "Víte, že v Severním Irsku se v roce 1996 odštěpila ozbrojená skupina, jejíž vůdce byl brzy nato zabit?",
+      "recap": "Vůdce odštěpené ozbrojené skupiny byl zabit ve vězení v roce 1997.",
+      "publishedAt": "2026-12-27T18:09:41.612Z",
+      "firstSeenAt": "2026-12-27T18:09:41.612Z",
+      "verifiedAt": "2026-12-27T18:09:41.612Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Loyalist_Volunteer_Force",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ozbrojená skupina vznikla v roce 1996 v Severním Irsku.",
+          "status": "supported"
+        },
+        {
+          "text": "Vůdce skupiny byl zabit v roce 1997 ve vězení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-fd84f4bdb7",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "politika",
+        "pákistán"
+      ],
+      "hook": "První žena v čele muslimské země",
+      "body": "Benazir Bhutto vedla Pákistán jako premiérka ve dvou obdobích. Stala se první ženou zvolenou do čela demokratické vlády v zemi s muslimskou většinou. Vede politickou stranu od roku 1982 až do své smrti v roce 2007, kdy byla zavražděna při odchodu z politického shromáždění.",
+      "whyItMatters": "Ukazuje to historický milník, kdy poprvé v historii stanula žena v čele demokratické vlády v muslimské zemi.",
+      "sayIt": "Věděli jste, že první ženou v čele demokratické vlády v muslimské zemi byla pákistánská premiérka?",
+      "recap": "Benazir Bhutto dvakrát vedla Pákistán jako premiérka a stala se historicky první ženskou vůdkyní v muslimském světě.",
+      "tease": "Podíváme se na další významné historické postavy.",
+      "publishedAt": "2026-12-27T18:09:32.111Z",
+      "firstSeenAt": "2026-12-27T18:09:32.111Z",
+      "verifiedAt": "2026-12-27T18:09:32.111Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Benazir Bhutto byla dvakrát premiérkou Pákistánu.",
+          "status": "supported"
+        },
+        {
+          "text": "Stala se první ženou v čele demokratické vlády v muslimské zemi.",
+          "status": "supported"
+        },
+        {
+          "text": "Byla zavražděna v roce 2007 po politickém shromáždění.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-5175fcf330",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "history",
+        "protests",
+        "iran"
+      ],
+      "hook": "Krvavý protest v íránských ulicích",
+      "body": "Po sporném volebním vítězství stávajícího prezidenta v roce dvě tisíce devět vypukly v Íránu rozsáhlé demonstrace. Bezpečnostní složky na protestující v Teheránu střílely. Lidé podporovali opoziční kandidáty a protestní hnutí pokračovalo až do následujícího roku.",
+      "whyItMatters": "Ukazuje to sílu občanského odporu a politických nepokojů v novodobé historii.",
+      "sayIt": "V Íránu po volbách v roce 2009 propukly obrovské demonstrace.",
+      "recap": "Protesty v Íránu začaly po volbách v roce 2009.",
+      "publishedAt": "2026-12-27T18:09:23.309Z",
+      "firstSeenAt": "2026-12-27T18:09:23.309Z",
+      "verifiedAt": "2026-12-27T18:09:23.309Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 2009 propukly v Íránu protesty po prezidentských volbách.",
+          "status": "supported"
+        },
+        {
+          "text": "Íránské bezpečnostní složky zahájily palbu na demonstranty.",
+          "status": "supported"
+        },
+        {
+          "text": "Protesty pokračovaly do roku 2010.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-79df15d298",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Jižní Korea",
+        "politika"
+      ],
+      "hook": "Jihokorejský premiér Han Duck-soo čelil sesazení",
+      "body": "Zákonodárný sbor v Jižní Koreji odvolal z funkce premiéra a úřadujícího prezidenta Hana Duck-soo. Prezident této země stojí v čele státu, řídí exekutivu a velí ozbrojeným silám.",
+      "whyItMatters": "Ukazuje to napětí a politické procesy v nejvyšších patrech vedení státu.",
+      "sayIt": "Slyšel jsi, že v Jižní Koreji parlament odvolal úřadujícího prezidenta?",
+      "recap": "Parlament sesadil úřadujícího prezidenta a premiéra.",
+      "publishedAt": "2026-12-27T18:09:18.015Z",
+      "firstSeenAt": "2026-12-27T18:09:18.015Z",
+      "verifiedAt": "2026-12-27T18:09:18.015Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/President_of_South_Korea",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Úřadující prezident a premiér Jižní Koreje Han Duck-soo byl odvolán Národním shromážděním.",
+          "status": "supported"
+        },
+        {
+          "text": "Prezident Jižní Koreje je hlavou státu, vlády a velitelem ozbrojených sil.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ff132d2cf2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "papež",
+        "katolická církev"
+      ],
+      "hook": "Papež Benedikt XIII. žil v osmnáctém století",
+      "body": "V roce 1726 prohlásil papež Benedikt XIII. za svaté hned tři osobnosti. Šlo o Jana od Kříže, Františka Solana a Peregrína Laziosiho. Tento papež stál v čele katolické církve v letech 1724 až 1730.",
+      "whyItMatters": "Tato událost ukazuje na historické rozhodování papežů v oblasti svatořečení v osmnáctém století.",
+      "sayIt": "Věděl jsi, že papež Benedikt XIII. svatořečil tři osobnosti najednou?",
+      "recap": "Benedikt XIII. svatořečil v roce 1726 tři lidi.",
+      "publishedAt": "2026-12-27T18:09:14.428Z",
+      "firstSeenAt": "2026-12-27T18:09:14.428Z",
+      "verifiedAt": "2026-12-27T18:09:14.428Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Benedikt_XIII.",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Benedikt XIII. byl papežem v letech 1724 až 1730.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1726 svatořečil Jana od Kříže, Františka Solana a Peregrína Laziosiho.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e880461045",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "válka",
+        "Evropa"
+      ],
+      "hook": "Když zemřel císař, začal obří boj o dědictví",
+      "body": "Po úmrtí panovníka Karla VI. odmítly okolní státy uznat novou vládkyni Marii Terezii. Prusko si brousilo zuby na Slezsko a další mocnosti chtěly získat vliv i nová území. Z toho vznikl rozsáhlý evropský konflikt trvající v letech 1740 až 1748.",
+      "whyItMatters": "Tento velký evropský konflikt zásadně zamíchal kartami v tehdejším uspořádání moci na kontinentu.",
+      "sayIt": "Války o rakouské dědictví začaly kvůli sporu o moc a majetek po Karlu VI.",
+      "recap": "Spor o majetek po císaři vedl k velké válce.",
+      "tease": "Podíváme se na další zajímavé momenty z historie.",
+      "publishedAt": "2026-12-27T18:09:09.298Z",
+      "firstSeenAt": "2026-12-27T18:09:09.298Z",
+      "verifiedAt": "2026-12-27T18:09:09.298Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/V%C3%A1lky_o_rakousk%C3%A9_d%C4%9Bdictv%C3%AD",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Války o rakouské dědictví probíhaly v letech 1740 až 1748.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt vypukl po smrti Karla VI.",
+          "status": "supported"
+        },
+        {
+          "text": "Bavorsko a Sasko odmítly uznat nástupnictví Marie Terezie.",
+          "status": "supported"
+        },
+        {
+          "text": "Pruský král Fridrich II. vznesl nároky na Slezsko.",
+          "status": "supported"
+        },
+        {
+          "text": "Do bojů se zapojila Francie, Velká Británie a Španělsko.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-5370ca2e0a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Darwin",
+        "historie",
+        "expedice",
+        "loď"
+      ],
+      "hook": "Slavná loď Beagle vyjela na plavbu roku 1831",
+      "body": "V roce 1831 se na druhou expedici vydala loď HMS Beagle. Na palubě byl také Charles Darwin, jenž poznatky z výpravy uplatnil při tvorbě knihy O původu druhů. Plavidlo britského námořnictva dostalo jméno po psím plemeni bígl a na vodu sjelo v květnu 1820.",
+      "whyItMatters": "Tato výprava významně ovlivnila vývoj vědy a vznik slavné knihy o původu druhů díky účasti Charlese Darwina.",
+      "sayIt": "Věděl jsi, že slavná plavba Charlese Darwina proběhla na lodi pojmenované po psovi?",
+      "recap": "Loď Beagle vezla Darwina na zásadní vědeckou cestu.",
+      "publishedAt": "2026-12-27T18:09:03.711Z",
+      "firstSeenAt": "2026-12-27T18:09:03.711Z",
+      "verifiedAt": "2026-12-27T18:09:03.711Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/HMS_Beagle",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1831 vyplula loď HMS Beagle na druhou expedici.",
+          "status": "supported"
+        },
+        {
+          "text": "Expedice se účastnil Charles Darwin a využil poznatky pro knihu O původu druhů.",
+          "status": "supported"
+        },
+        {
+          "text": "Loď byla pojmenována po psí rase bígl.",
+          "status": "supported"
+        },
+        {
+          "text": "Plavidlo spuštěné na vodu v květnu 1820 patřilo Královskému námořnictvu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-12a534f2e2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "jeskyně",
+        "Mexiko",
+        "historie",
+        "turistika"
+      ],
+      "hook": "Slavná hluboká propast v Mexiku",
+      "body": "Vlaštovčí jeskyně představuje otevřenou jeskynní propast nacházející se blízko obce Aquismón v mexickém státě San Luis Potosí. Široká veřejnost toto místo objevila v roce 1966. Dnes jde o oblíbený cíl turistů, kteří sem míří za pozorováním ptactva a vyhledávají zde také různé adrenalinové aktivity.",
+      "whyItMatters": "Ukazuje to, jak se dříve neznámé přírodní útvary mohou stát vyhledávanými centry cestovního ruchu a dobrodružství.",
+      "sayIt": "Věděl jsi, že slavná Vlaštovčí jeskyně v Mexiku byla pro svět objevena až v roce 1966?",
+      "recap": "Objev z roku 1966 přinesl slávu mexické propasti plné turistů.",
+      "publishedAt": "2026-12-27T18:08:58.494Z",
+      "firstSeenAt": "2026-12-27T18:08:58.494Z",
+      "verifiedAt": "2026-12-27T18:08:58.494Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Vla%C5%A1tov%C4%8D%C3%AD_jeskyn%C4%9B",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vlaštovčí jeskyně je otevřená jeskynní propast v mexickém státě San Luis Potosí.",
+          "status": "supported"
+        },
+        {
+          "text": "Pro svět byla tato jeskyně objevena v roce 1966.",
+          "status": "supported"
+        },
+        {
+          "text": "Místo láká turistické zájemce na pozorování ptáků a adrenalinové sporty.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-95876df9d8",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "vesmír",
+        "kosmodrom",
+        "historie"
+      ],
+      "hook": "Legendární kosmodrom v kazašské stepi",
+      "body": "Historické vesmírné středisko Bajkonur leží v Kazachstánu. Sloužilo Sovětskému svazu a později Rusku k vypouštění lidských posádek, zásobovacích lodí pro vesmírnou stanici, družic i sond k jiným planetám. Startovaly odtud také lodě s lidskou posádkou jako Vostok, Voschod či Sojuz.",
+      "whyItMatters": "Toto místo sehrálo klíčovou roli v dobývání vesmíru a dodnes slouží pro lety do kosmu.",
+      "sayIt": "Vědci odtud posílají do vesmíru lodi s lidskou posádkou už od samého začátku.",
+      "recap": "Bajkonur je hlavní kazašské vesmírné středisko pro lety raket.",
+      "tease": "Zjisti, jaké další zajímavosti se pojí s vesmírnými starty.",
+      "publishedAt": "2026-12-27T18:08:52.759Z",
+      "firstSeenAt": "2026-12-27T18:08:52.759Z",
+      "verifiedAt": "2026-12-27T18:08:52.759Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Kosmodrom_Bajkonur",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Kosmodrom Bajkonur leží v Kazachstánu.",
+          "status": "supported"
+        },
+        {
+          "text": "Středisko využíval Sovětský svaz a později Rusko.",
+          "status": "supported"
+        },
+        {
+          "text": "Odtud startovaly pilotované lodě Vostok, Voschod a Sojuz.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "ai-news-f33a122529",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "Gemini Helium",
+        "Antigravity",
+        "robotika",
+        "MuJoCo"
+      ],
+      "hook": "Nová umělá inteligence pomáhá ovládat roboty",
+      "body": "Google představil model Gemini Helium a rozšíření pro robotiku v rozhraní Antigravity. Systém umožňuje zadávat úkoly běžným jazykem, zefektivňuje plánování pohybů, zrychluje simulace ve3D a pomáhá navrhovat fyzické díly pro tisk. Uživatelé mohou také převádět lidská videa na robotická gesta.",
+      "whyItMatters": "Tento nástroj zjednodušuje a výrazně zrychluje vývoj a programování robotických zařízení pomocí umělé inteligence.",
+      "sayIt": "Google vydal model Gemini Helium a nové robotické pluginy pro Antigravity.",
+      "recap": "Nové nástroje od Googlu usnadňují programování a navrhování robotů.",
+      "tease": "Chcete vědět, jak vytvořit robota za pouhý víkend?",
+      "publishedAt": "2026-12-27T18:08:46.532Z",
+      "firstSeenAt": "2026-12-27T18:08:46.532Z",
+      "verifiedAt": "2026-12-27T18:08:46.532Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google vydal model Gemini Helium pro lepší uvažování a kódování.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové pluginy v Antigravity pomáhají s plánováním pro roboty.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém integruje nástroj MuJoCo pro 3D simulace a fyzikální testy.",
+          "status": "supported"
+        },
+        {
+          "text": "Uživatelé mohou navrhovat 3D tisknutelné díly a ovládat roboty pomocí textových příkazů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.85,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-3d7ea05cc5",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "LiteRT",
+        "TensorFlow Lite",
+        "mobilní aplikace",
+        "umělá inteligence"
+      ],
+      "hook": "Nástroj pro umělou inteligenci v mobilech mění jméno",
+      "body": "Známý systém pro spouštění umělé inteligence v telefonech, který vznikl v roce 2017, se přejmenoval na LiteRT. Přechod přináší rychlejší běh úloh díky grafickým čipům a speciálním procesorům pro umělou inteligenci. Původní modely fungují dál bez úprav, ale nové verze aplikací mohou být menší a zvládnou i pokročilé modely pro práci s textem.",
+      "whyItMatters": "Nová verze přináší vyšší rychlost a menší velikost aplikací, což uživatelům usnadní využívání chytrých funkcí přímo v telefonu.",
+      "sayIt": "Slyšeli jste, že nástroj pro umělou inteligenci v mobilech se mění a zrychluje?",
+      "recap": "Původní systém se přejmenoval na LiteRT a nabízí rychlejší chod aplikací.",
+      "tease": "Podíváme se na to, co tato změna přináší vývojářům.",
+      "publishedAt": "2026-12-27T18:07:02.211Z",
+      "firstSeenAt": "2026-12-27T18:07:02.211Z",
+      "verifiedAt": "2026-12-27T18:07:02.211Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Systém vznikl v roce 2017.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 2024 se přejmenoval na LiteRT.",
+          "status": "supported"
+        },
+        {
+          "text": "Přechod přináší rychlejší běh úloh díky grafickým čipům a procesorům pro umělou inteligenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Původní modely fungují dál bez nutnosti úprav.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové verze aplikací mohou být menší.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-f36ac60bb0",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai",
+        "gemma",
+        "bigquery",
+        "optimalizace"
+      ],
+      "hook": "Efektivnější umělá inteligence pro analýzu dat",
+      "body": "Nová metoda učení pomohla vylepšit model Gemma 4 pro práci s databázemi. Díky speciálnímu trénování systém generuje méně vnitřních poznámek, odesílá méně zbytečných požadavků a odpovídá rychleji. Přitom si zachovává vysokou přesnost a správnost výsledků.",
+      "whyItMatters": "Tento přístup snižuje finanční náklady na provoz a zároveň zrychluje reakce systému při práci s rozsáhlými databázemi.",
+      "sayIt": "Jak se podařilo zrychlit analýzu dat?",
+      "recap": "Optimalizovaný model odpovídá rychleji a s menšími náklady.",
+      "tease": "Podívejte se na další detaily o fungování umělé inteligence.",
+      "publishedAt": "2026-12-27T18:04:07.972Z",
+      "firstSeenAt": "2026-12-27T18:04:07.972Z",
+      "verifiedAt": "2026-12-27T18:04:07.972Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nová metoda učení pomohla vylepšit model Gemma 4 pro práci s databázemi.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém generuje méně vnitřních poznámek, odesílá méně zbytečných požadavků a odpovídá rychleji.",
+          "status": "supported"
+        },
+        {
+          "text": "Metoda snižuje finanční náklady na provoz a zrychluje reakce systému.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-9148e31342",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "AI",
+        "data-centers",
+        "supply-chain"
+      ],
+      "hook": "Google staví AI platformu pro dodavatelské řetězce",
+      "body": "Nová vnitřní platforma propojuje více než sto zdrojů dat pro správu datových center pomocí vývojářské sady agentů a protokolu pro kontext modelů. Systém využívá sémantické routery a ověřené dotazy k odhalení nedostatků v zásobování a urychlení práce inženýrů.",
+      "whyItMatters": "Propojením stovek rozbitých systémů do jedné bezpečné vrstvy ušetří firmy měsíce práce při stavbě náročné infrastruktury.",
+      "sayIt": "Umělá inteligence nám pomohla včas odhalit chybějící chlazení pro datová centra.",
+      "recap": "Nová platforma spojuje data a zrychluje vývoj nástrojů.",
+      "tease": "Podívejte se na detaily o využití umělé inteligence ve velkých provozech.",
+      "publishedAt": "2026-12-27T18:01:19.862Z",
+      "firstSeenAt": "2026-12-27T18:01:19.862Z",
+      "verifiedAt": "2026-12-27T18:01:19.862Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nová vnitřní platforma propojuje více než sto zdrojů dat pro správu datových center.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém využívá sémantické routery a ověřené dotazy k odhalení nedostatků v zásobování.",
+          "status": "supported"
+        },
+        {
+          "text": "Platforma urychluje práci inženýrů při stavbě interních nástrojů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-0195492be3",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "AI",
+        "TPU",
+        "optimalizace"
+      ],
+      "hook": "Nové čipy a úpravy zrychlují provoz umělé inteligence",
+      "body": "Nové softwarové postupy a úpravy výpočtů výrazně zrychlují provoz hybridních modelů na čipech TPU. Inženýři nahradili ruční nastavování systémem, který sám vybírá nejlepší postupy. Díky tomu se zvýšila rychlost zpracování požadavků, snížilo se zpoždění a provoz systému je efektivnější při zachování stejné přesnosti.",
+      "whyItMatters": "Díky těmto vylepšením umělá inteligence reaguje mnohem rychleji a zvládá větší zátěž bez chyb.",
+      "sayIt": "Rychlejší výpočty a lepší rozdělení práce šetří čas při provozu umělé inteligence.",
+      "recap": "Úpravy kódu a chytré plánování zrychlují provoz modelů na čipech TPU.",
+      "tease": "Podívejte se na další detaily o fungování moderních čipů.",
+      "publishedAt": "2026-12-27T17:58:01.602Z",
+      "firstSeenAt": "2026-12-27T17:58:01.602Z",
+      "verifiedAt": "2026-12-27T17:58:01.602Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nové softwarové postupy zrychlují provoz hybridních modelů na čipech TPU.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém sám vybírá nejlepší postupy namísto ručního nastavování.",
+          "status": "supported"
+        },
+        {
+          "text": "Úpravy zvýšily rychlost zpracování a snížily zpoždění při zachování stejné přesnosti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-0f1ee0be94",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Gemini",
+        "bezpečnost",
+        "šifrování",
+        "umělá inteligence"
+      ],
+      "hook": "Nové pojistky v Gemini chrání před prolomením šifrování",
+      "body": "Nástroj Gemini má nová pravidla a ochranné prvky, které zakazují jeho využití k oslabení či prolomení běžných šifrovacích systémů. Opatření reagují na rostoucí rizika spojená s umělou inteligencí a kvantovými počítači. Odborníci na kybernetickou bezpečenskost a vědci však mohou systém nadále používat pro obranné úkoly a výuku.",
+      "whyItMatters": "Šifrování chrání soukromí na internetu včetně financí a komunikace. Bránění zneužití umělé inteligence k útokům je klíčové pro bezpečný přechod na odolnější typy šifer.",
+      "sayIt": "Gemini má nová pravidla, která brání jeho zneužití k prolomení běžného šifrování na internetu.",
+      "recap": "Nová bezpečnostní pravidla v Gemini brání zneužití umělé inteligence k útokům na šifrování.",
+      "tease": "Chceš vědět, jaké další změny čekají svět umělé inteligence?",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "firstSeenAt": "2026-12-27T17:57:36.604Z",
+      "verifiedAt": "2026-12-27T17:57:36.604Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "tier": "official",
+          "publishedAt": "2026-12-27T14:50:31.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Gemini má nové ochranné prvky a pravidla zakazující oslabení šifrovacích systémů.",
+          "status": "supported"
+        },
+        {
+          "text": "Opatření reagují na rizika spojená s umělou inteligencí a kvantovými počítači.",
+          "status": "supported"
+        },
+        {
+          "text": "Bezpečnostní experti a výzkumníci mohou systém nadále používat k obraně a výuce.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    }
+  ]
+}
