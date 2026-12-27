@@ -39,8 +39,10 @@ export const defaultSettings = (): Settings => ({
   guard: { enabled: false, remindAfterMin: 30, dailyLimitMin: null },
 });
 
-export async function loadSettings(d: ZableskDb): Promise<Settings> {
-  return { ...defaultSettings(), ...(await kvGet<Partial<Settings>>(d, 'settings', {})) };
+export async function loadSettings(d: ZableskDb, defaultUrl: string = DEFAULT_FEED_URL): Promise<Settings> {
+  const s = { ...defaultSettings(), ...(await kvGet<Partial<Settings>>(d, 'settings', {})) };
+  // Prázdná adresa = výchozí. Starší sestavení bez adresy si ji uložilo prázdnou.
+  return { ...s, feedUrl: s.feedUrl || defaultUrl };
 }
 
 export async function saveSettings(d: ZableskDb, s: Settings): Promise<void> {

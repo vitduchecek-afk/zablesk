@@ -1,7 +1,7 @@
 // Obrazovky mimo feed: první spuštění, Můj mozek, Nastavení, ladicí statistiky.
 import { useEffect, useState } from 'react';
 import { TOPICS, TOPIC_LABELS, type Card, type Topic } from '@zablesk/shared';
-import { APP_NAME } from '../config/appConfig';
+import { APP_NAME, DEFAULT_FEED_URL } from '../config/appConfig';
 import { db } from '../db/db';
 import { exportAll, stuckThisWeek, wipeAll, type Settings, type SourceRule } from '../db/store';
 import { decayed } from '../feed/affinity';
@@ -142,8 +142,9 @@ export function SettingsScreen({ settings, onChange, onBack, onOpenStats, onWipe
   };
 
   const saveUrl = () => {
-    const v = url.trim();
+    const v = url.trim() || DEFAULT_FEED_URL;
     if (v && !/^https:\/\//.test(v)) { setNote('Adresa feedu musí začínat https://'); return; }
+    setUrl(v);
     set({ feedUrl: v });
     setNote(v ? 'Adresa uložena. Nové karty se stáhnou při příštím spuštění.' : 'Feed vypnut, aplikace použije jen uložené karty.');
   };

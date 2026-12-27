@@ -2,8 +2,8 @@ import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { ZableskDb } from '../db';
 import {
-  currentStreak, learnedToday, loadFeedState, loadInitialCards, loadQueue, saveFeedState, saveQueue,
-  seedCards, stuckThisWeek, syncRemoteFeed, wipeAll,
+  currentStreak, defaultSettings, learnedToday, loadFeedState, loadInitialCards, loadQueue, loadSettings,
+  saveFeedState, saveQueue, saveSettings, seedCards, stuckThisWeek, syncRemoteFeed, wipeAll,
 } from '../store';
 import { emptyState } from '../../feed/engine';
 import { card } from '../../feed/__tests__/fixtures';
@@ -20,6 +20,17 @@ const feedResponse = (cards: unknown[], status = 200, etag = 'v1') =>
   (async () => new Response(status === 304 ? null : JSON.stringify({ version: 1, generatedAt: '2026-12-15T10:00:00Z', lang: 'cs', cards }), {
     status, headers: { ETag: etag, 'Content-Type': 'application/json' },
   })) as unknown as typeof fetch;
+
+describe('settings', () => {
+  it('an empty address saved by an older build falls back to the built-in one', async () => {
+    await saveSettings(d, { ...defaultSettings(), feedUrl: '' });
+    expect((await loadSettings(d, 'https://example.test/cards.json')).feedUrl).toBe('https://example.test/cards.json');
+  });
+  it('keeps an address the user typed', async () => {
+    await saveSettings(d, { ...defaultSettings(), feedUrl: 'https://mine.test/cards.json' });
+    expect((await loadSettings(d, 'https://example.test/cards.json')).feedUrl).toBe('https://mine.test/cards.json');
+  });
+});
 
 describe('bootstrap', () => {
   it('an empty database starts from the bundled seed (offline first run)', async () => {
