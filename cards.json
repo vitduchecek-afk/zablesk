@@ -1,8 +1,1228 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T10:08:20.471Z",
+  "generatedAt": "2026-12-28T13:31:38.641Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "history-b816598032",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "zemětřeseni",
+        "historie",
+        "italie",
+        "katastrofa"
+      ],
+      "hook": "Zemětřesení v Messině zničilo jižní Itálii",
+      "body": "Koncem prosince roku 1908 zasáhlo jižní Itálii silné zemětřesení o síle 7,1 stupně spolu s následnou vlnou tsunami. Epicentrum leželo v Messinské úžině. Města Messina a Reggio Calabria byla téměř srovnána se zemí. Neštěstí si vyžádalo životy desítek tisíc lidí, přičemž odhady mluví až o sto dvaceti tisících obětech. Jde o nejtragičtější otřesy půdy v evropských dějinách.",
+      "whyItMatters": "Tato událost zůstává nejtragičtějším zemětřesením v celé historii Evropy.",
+      "sayIt": "V roce 1908 zničilo ničivé zemětřesení a tsunami jižní Itálii a usmrtilo mnoho lidí.",
+      "recap": "Zemětřesení v roce 1908 zdevastovalo oblast v Messinské úžině.",
+      "tease": "Chceš vědět víc o historii přírodních katastrof?",
+      "publishedAt": "2026-12-28T13:31:38.640Z",
+      "firstSeenAt": "2026-12-28T13:31:38.640Z",
+      "verifiedAt": "2026-12-28T13:31:38.640Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Zemětřesení zasáhlo jižní Itálii 28. prosince 1908.",
+          "status": "supported"
+        },
+        {
+          "text": "Otřesy dosáhly síly 7,1 stupně.",
+          "status": "supported"
+        },
+        {
+          "text": "Zemětřesení a tsunami zabily nejméně 75 000 až 120 000 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Města Messina a Reggio Calabria byla téměř zničena.",
+          "status": "supported"
+        },
+        {
+          "text": "Jedná se o nejtragičtější zemětřesení v evropské historii.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-8fa3c8f0d9",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "stávka",
+        "historie",
+        "dělníci",
+        "Amerika"
+      ],
+      "hook": "Dělníci v Minnesotě zahájili stávku za lepší podmínky",
+      "body": "Tisíce pracovníků v lesích a pilách v americké Minnesotě vstoupily do stávky organizované odbory IWW. Protest začal v prosinci 1916 proti firmě Virginia and Rainy Lake Lumber Company a trval něco přes měsíc. Navzdory zatýkání a potlačení místní buňky odbory hlásily částečný úspěch, protože společnosti nakonec zlepšily podmínky pro dělníky.",
+      "whyItMatters": "Protesty vedly k dílčím zlepšením pracovních podmínek pro dělníky v lesním průmyslu.",
+      "sayIt": "Dělníci v Minnesotě bojovali za lepší podmínky v dřevařském průmyslu.",
+      "recap": "Stávka dřevařů v Minnesotě přinesla zlepšení jejich podmínek.",
+      "publishedAt": "2026-12-28T13:31:29.033Z",
+      "firstSeenAt": "2026-12-28T13:31:29.033Z",
+      "verifiedAt": "2026-12-28T13:31:29.033Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/1916%E2%80%931917_northern_Minnesota_lumber_strike",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Tisíce pracovníků v lesích a pilách v Minnesotě vstoupily do stávky.",
+          "status": "supported"
+        },
+        {
+          "text": "Protesty organizovalo uskupení IWW.",
+          "status": "supported"
+        },
+        {
+          "text": "Stávka začala v prosinci 1916 a skončila v únoru 1917.",
+          "status": "supported"
+        },
+        {
+          "text": "Firmy nakonec zlepšily pracovní podmínky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-1577049b6f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Irsko",
+        "volby",
+        "historie",
+        "politika"
+      ],
+      "hook": "Constance Markievicz byla zvolena první britskou poslankyní",
+      "body": "Během voleb v Irsku v roce 1918 se Constance Markievicz stala první ženou zvolenou do britského parlamentu, avšak své křeslo neobsadila. Tyto volby byly poslední svého druhu v celém Irsku před získáním nezávislosti. Umírněná nacionalistická strana utrpěla porážku, zatímco radikální strana Sinn Féin zaznamenala obrovský úspěch. V regionu Ulster zvítězila Unionistická strana.",
+      "whyItMatters": "Volby v roce 1918 zásadně proměnily irskou politickou scénu a vedly k úspěchu strany prosazující nezávislost.",
+      "sayIt": "Věděli jste, že první zvolená britská poslankyně nikdy nenastoupila do parlamentu?",
+      "recap": "Volební rok 1918 v Irsku přinesl zvolení první poslankyně a vzestup strany Sinn Féin.",
+      "tease": "Podívejte se na další zásadní zvraty v historii.",
+      "publishedAt": "2026-12-28T13:31:24.159Z",
+      "firstSeenAt": "2026-12-28T13:31:24.159Z",
+      "verifiedAt": "2026-12-28T13:31:24.159Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/1918_United_Kingdom_general_election_in_Ireland",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Constance Markievicz byla zvolena jako první žena do britského parlamentu.",
+          "status": "supported"
+        },
+        {
+          "text": "Své křeslo v parlamentu nikdy neobsadila.",
+          "status": "supported"
+        },
+        {
+          "text": "Volby v Irsku se konaly 14. prosince 1918.",
+          "status": "supported"
+        },
+        {
+          "text": "Šlo o poslední britské parlamentní volby konané v celém Irsku.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana Sinn Féin dosáhla ve volbách velkého vítězství.",
+          "status": "supported"
+        },
+        {
+          "text": "V Ulsteru zvítězila Unionistická strana.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-a3174dc449",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "sumo",
+        "Japonsko",
+        "historie"
+      ],
+      "hook": "V roce 1925 vznikla Japonská sumo asociace",
+      "body": "Tato organizace vznikla z podnětu prince regenta Hirohita přeměnou tokijské společnosti. Položila tím základy pro jedinou profesionální asociaci tohoto sportu na světě. Dnes spravuje a řídí profesionální zápasy v Japonsku pod dohledem tamního ministerstva.",
+      "whyItMatters": "Ukazuje to, jak se tradiční sportovní odvětví v Japonsku sjednotilo pod centrální institucí s podporou státu.",
+      "sayIt": "Věděl jsi, že jednotná profesionální asociace pro sumo vznikla roku 1925?",
+      "recap": "Japonská sumo asociace vznikla roku 1925 díky princi regentovi Hirohitovi.",
+      "publishedAt": "2026-12-28T13:31:18.580Z",
+      "firstSeenAt": "2026-12-28T13:31:18.580Z",
+      "verifiedAt": "2026-12-28T13:31:18.580Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Japan_Sumo_Association",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1925 se tokijská asociace stala Celojaponskou asociací sumo.",
+          "status": "supported"
+        },
+        {
+          "text": "Změna proběhla z podnětu prince regenta Hirohita.",
+          "status": "supported"
+        },
+        {
+          "text": "Jde o jedinou profesionální asociaci sumo na světě.",
+          "status": "supported"
+        },
+        {
+          "text": "Asociace funguje pod dohledem japonského ministerstva.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-7edaef86a8",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Niamey",
+        "Niger",
+        "historie",
+        "hlavní město"
+      ],
+      "hook": "Město Niamey se stalo hlavním městem",
+      "body": "V roce 1926 bylo Niamey vybráno za hlavní město kolonie Niger, čímž nahradilo Zinder. Dnes jde o největší a hlavní město státu Niger, které leží na západě země na levém břehu řeky Niger. Město funguje jako hlavní ekonomické středisko a žije v něm mnoho různých etnik.",
+      "whyItMatters": "Ukazuje to historický přelom, kdy se administrativním centrem stalo jiné místo, které dodnes zůstává srdcem státu.",
+      "sayIt": "Věděl jsi, že Niamey je hlavním městem Nigeru už od roku 1926?",
+      "recap": "Niamey nahradilo Zinder v roce 1926 a dodnes je hlavním městem.",
+      "tease": "Chceš vědět, jaké další změny přinesla koloniální éra?",
+      "publishedAt": "2026-12-28T13:31:14.471Z",
+      "firstSeenAt": "2026-12-28T13:31:14.471Z",
+      "verifiedAt": "2026-12-28T13:31:14.471Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Niamey",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1926 bylo Niamey vybráno jako hlavní město kolonie Niger.",
+          "status": "supported"
+        },
+        {
+          "text": "Niamey nahradilo předchozí hlavní město Zinder.",
+          "status": "supported"
+        },
+        {
+          "text": "Niamey leží na levém břehu řeky Niger na západě země.",
+          "status": "supported"
+        },
+        {
+          "text": "Město je hlavní ekonomické středisko a žijí v něm různé etnické skupiny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-73e2202b7b",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "druha-svetova-valka",
+        "ortona",
+        "historie"
+      ],
+      "hook": "1st Canadian Infantry Division dobyla italské město Ortona",
+      "body": "Po osmi dnech krutých bojů dům od domu ovládla 1st Canadian Infantry Division italské město Ortona. Druhá světová válka byla celosvětový konflikt mezi spojenci a mocnostmi Osy. Zemřelo při ní šedesát až sedmdesát pět milionů lidí, přičemž většina obětí byli civilisté. Po vítězství spojenců byli německý a japonský vůdce souzeni za válečné zločiny.",
+      "whyItMatters": "Ukazuje to rozsah a smrtnost největšího konfliktu v lidské historii.",
+      "sayIt": "Válka si vyžádala desítky milionů životů.",
+      "recap": "1st Canadian Infantry Division obsadila Ortonu po osmidenních bojích.",
+      "publishedAt": "2026-12-28T13:31:05.951Z",
+      "firstSeenAt": "2026-12-28T13:31:05.951Z",
+      "verifiedAt": "2026-12-28T13:31:05.951Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/World_War_II",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "1st Canadian Infantry Division dobyla italské město Ortona po osmi dnech bojů.",
+          "status": "supported"
+        },
+        {
+          "text": "Druhá světová válka byla globální konflikt mezi spojenci a mocnostmi Osy.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt si vyžádal 60 až 75 milionů mrtvých, většinou civilistů.",
+          "status": "supported"
+        },
+        {
+          "text": "Vůdci Německa a Japonska byli po vítězství spojenců souzeni za válečné zločiny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-4bbbd7bd06",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "vietnam",
+        "valka",
+        "historie"
+      ],
+      "hook": "Bojovníci Vietcongu v roce 1964 napadli vesnici Bình Giã",
+      "body": "Bitva u Binh Gia začala útokem jednotek Vietcongu na okraj obce v roce 1964. Šlo o konflikt ve Vietnamu, Laosu a Kambodži, kde proti sobě stála Severní a Jižní Vietnam se svými spojenci. Boje skončily v roce 1975 tím, že všechny tři státy ovládli komunisté.",
+      "whyItMatters": "Ukazuje to klíčový moment války, která hluboce ovlivnila dějiny tří asijských zemí a zapojila do nich globální mocnosti.",
+      "sayIt": "Válka ve Vietnamu skončila v roce 1975 tím, že se všechny zapojené země staly komunistickými.",
+      "recap": "Konflikt ve Vietnamu začal bitvou u Binh Gia a skončil roku 1975 vítězstvím komunistů.",
+      "tease": "Chcete vědět, jak přesně probíhalo americké zapojení?",
+      "publishedAt": "2026-12-28T13:30:57.227Z",
+      "firstSeenAt": "2026-12-28T13:30:57.227Z",
+      "verifiedAt": "2026-12-28T13:30:57.227Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1964 pronikli příslušníci Vietcongu k okrajům vesnice Bình Giã.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt probíhal ve Vietnamu, Laosu a Kambodži.",
+          "status": "supported"
+        },
+        {
+          "text": "Všechny tři země se v roce 1975 staly komunistickými.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-7a0f8667b0",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "finance",
+        "historie",
+        "rovnoprávnost",
+        "burza"
+      ],
+      "hook": "Muriel Siebert získala jako první žena místo na burze",
+      "body": "V prosinci 1967 prolomila Muriel Siebert bariéry na newyorské burze cenných papírů. Stala se první ženou, která vlastnila obchodní místo mezi 1 365 muži. Později také vedla jednu z členských firem této burzy, čímž si vysloužila přezdívku první dáma financí.",
+      "whyItMatters": "Její úspěch otevřel dveře ženám v dříve čistě mužském prostředí vrcholných světových financí.",
+      "sayIt": "Muriel Siebert dokázala, že i v ryze mužském světě burzovních makléřů může žena uspět a vést vlastní firmu.",
+      "recap": "Muriel Siebert se roku 1967 stala první ženou s vlastním místem na newyorské burze.",
+      "tease": "Jaké další překážky musela Siebert na své cestě k finančnímu vrcholu překonávat?",
+      "publishedAt": "2026-12-28T13:30:25.392Z",
+      "firstSeenAt": "2026-12-28T13:30:25.392Z",
+      "verifiedAt": "2026-12-28T13:30:25.392Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Muriel_Siebert",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Muriel Siebert se v roce 1967 stala první ženou, která vlastnila místo na newyorské burze.",
+          "status": "supported"
+        },
+        {
+          "text": "Siebert byla první ženou, která vedla členskou firmu této burzy.",
+          "status": "supported"
+        },
+        {
+          "text": "Na burzu vstoupila 28. prosince 1967 mezi 1 365 mužských kolegů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-46a102285a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "krimi"
+      ],
+      "hook": "Tělo Vivianne Ruiz se našlo v Sydney",
+      "body": "V prosinci roku 1991 bylo v australském Sydney nalezeno tělo bez dokladů v igelitových pytlích. Pitva ukázala, že pravděpodobnou příčinou smrti bylo uškrcení. Na oběti se nacházely zvířecí chlupy a v ústech měla nacpané noviny.",
+      "whyItMatters": "Tento případ ukazuje brutální zločin z roku 1991, který vyšetřovatelé museli řešit jen s minimem počátečních stop.",
+      "sayIt": "Věděli jste, že oběť měla v ústech nacpané noviny?",
+      "recap": "V prosinci 1991 našli v Sydney uškrcenou Vivianne Ruiz.",
+      "tease": "Chcete znát další detaily z vyšetřování?",
+      "publishedAt": "2026-12-28T13:30:00.941Z",
+      "firstSeenAt": "2026-12-28T13:30:00.941Z",
+      "verifiedAt": "2026-12-28T13:30:00.941Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Murder_of_Vivianne_Ruiz",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Tělo Vivianne Ruiz bylo nalezeno v prosinci 1991 v Sydney.",
+          "status": "supported"
+        },
+        {
+          "text": "Tělo leželo v igelitových pytlích bez dokladů.",
+          "status": "supported"
+        },
+        {
+          "text": "Pitva určila jako pravděpodobnou příčinu smrti uškrcení.",
+          "status": "supported"
+        },
+        {
+          "text": "Na těle se nacházely zvířecí chlupy a v ústech mělo noviny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-afd2a91a97",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Tibet",
+        "film",
+        "historie",
+        "Cina"
+      ],
+      "hook": "Filmař Dhondup Wangchen byl v Číně odsouzen",
+      "body": "Tibetský tvůrce dokumentů Dhondup Wangchen skončil ve vězení kvůli rozhovorům o dalajlámovi, olympiádě a vládě. Snímek natočil společně s mnichem Jigmem Gyatsem a nahrávky nechal tajně vyvézt ven. V roce 2009 ho po utajeném soudu poslali za mříže za podvracení státu.",
+      "whyItMatters": "Ukazuje to tvrdý postih tvůrců, kteří se snaží ukázat skutečné názory obyčejných lidí na citlivá politická témata.",
+      "sayIt": "Tibetský filmař byl zatčen za dokument o dalajlámovi a olympiádě.",
+      "recap": "Tvůrce dokumentů dostal trest vězení za své nahrávky z Tibetu.",
+      "tease": "Podívejte se na další případy potlačování svobody projevu.",
+      "publishedAt": "2026-12-28T13:29:57.068Z",
+      "firstSeenAt": "2026-12-28T13:29:57.068Z",
+      "verifiedAt": "2026-12-28T13:29:57.068Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Dhondup_Wangchen",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Dhondup Wangchen je tibetský filmař",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 2009 byl odsouzen za podvracení",
+          "status": "supported"
+        },
+        {
+          "text": "Snímek obsahoval rozhovory o dalajlámovi a vládních představitelích",
+          "status": "supported"
+        },
+        {
+          "text": "Na filmu spolupracoval mnich Jigme Gyatso",
+          "status": "supported"
+        },
+        {
+          "text": "Kazety s rozhovory byly tajně pašovány ven",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-8cbeb4c782",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Karáčí",
+        "historie",
+        "Pákistán",
+        "útok"
+      ],
+      "hook": "Bombenatentát v Karáčí z roku 2009 usmrtil 43 lidí",
+      "body": "Při náboženském průvodu v pákistánském Karáčí došlo k výbuchu, který si vyžádal čtyřicet tři lidských životů a desítky zraněných. Útočník se pohyboval v davu desítek tisíc lidí. Úřady zpočátku hlásily nejméně třicet obětí a dodnes vedou spekulace o tom, zda šlo o sebevražedného útočníka, nebo o předem uloženou výbušninu.",
+      "whyItMatters": "Událost ukazuje na extrémní bezpečnostní rizika během velkých náboženských shromáždění.",
+      "sayIt": "Při útoku na průvod v Karáčí zemřelo v roce 2009 přes čtyřicet lidí.",
+      "recap": "Náboženský průvod v Pákistánu zasáhl krvavý útok s desítkami obětí.",
+      "publishedAt": "2026-12-28T13:29:51.002Z",
+      "firstSeenAt": "2026-12-28T13:29:51.002Z",
+      "verifiedAt": "2026-12-28T13:29:51.002Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2009_Karachi_bombing",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sebevražedný útočník zaútočil na šíitský průvod v Karáčí v roce 2009.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok si vyžádal 43 mrtvých a desítky zraněných.",
+          "status": "supported"
+        },
+        {
+          "text": "Úřady spekulovaly, zda šlo o sebevražedného útočníka či nastraženou bombu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-64a6a30742",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "konflikt",
+        "Turecko",
+        "historie"
+      ],
+      "hook": "Turecké stíhačky usmrtily v roce 2011 třicet čtyři vesničanů",
+      "body": "V roce 2011 zaútočila dvojice tureckých stíhaček F-16 na skupinu vesničanů po chybné informaci o přechodu ozbrojenců přes hranici. Tento incident se stal během dlouhého ozbrojeného konfliktu mezi Tureckem a Stranou kurdských pracujících, který trval od roku 1978 do roku 2025. Původním cílem této strany bylo vytvoření samostatného státu, avšak později požadovala samosprávu a větší práva.",
+      "whyItMatters": "Ukazuje to tragické důsledky vojenských operací a zpravodajských omylů během ozbrojených konfliktů.",
+      "sayIt": "Omyl při vojenském zásahu vedl k usmrcení civilistů.",
+      "recap": "V roce 2011 zabily stíhačky při omylu třicet čtyři vesničanů.",
+      "tease": "Chceš vědět více o vývoji tohoto konfliktu?",
+      "publishedAt": "2026-12-28T13:29:43.668Z",
+      "firstSeenAt": "2026-12-28T13:29:43.668Z",
+      "verifiedAt": "2026-12-28T13:29:43.668Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Kurdistan_Workers'_Party_insurgency",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 2011 turecké stíhačky usmrtily 34 vesničanů kvůli chybné informaci.",
+          "status": "supported"
+        },
+        {
+          "text": "Ozbrojený konflikt mezi Tureckem a Stranou kurdských pracujících probíhal v letech 1978 až 2025.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana kurdských pracujících nejdříve usilovala o oddělení od Turecka a později o samosprávu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-3622eaabc5",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "požár",
+        "trajekt",
+        "moře",
+        "nehoda"
+      ],
+      "hook": "Trajekt Norman Atlantic shořel v Jaderském moři",
+      "body": "V prosinci roku 2014 vypukl požár na palubě trajektu Norman Atlantic v Jaderském moři. Toto plavidlo sloužící k přepravě cestujících patřilo italské firmě a v té době si ho pronajala řecká společnost. Neštěstí v Otrantském průlivu si vyžádalo životy zhruba dvaceti osmi lidí.",
+      "whyItMatters": "Tato tragická událost ukazuje na nebezpečí požárů na moři a na rizika spojená s přepravou velkého množství cestujících.",
+      "sayIt": "V roce 2014 shořel trajekt Norman Atlantic v Jaderském moři.",
+      "recap": "Požár trajektu Norman Atlantic v roce 2014 připravil o život přibližně 28 lidí.",
+      "publishedAt": "2026-12-28T13:29:37.144Z",
+      "firstSeenAt": "2026-12-28T13:29:37.144Z",
+      "verifiedAt": "2026-12-28T13:29:37.144Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/MS_Norman_Atlantic",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Trajekt Norman Atlantic shořel v Jaderském moři v roce 2014.",
+          "status": "supported"
+        },
+        {
+          "text": "Neštěstí si vyžádalo životy přibližně 28 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Plavidlo patřilo italské firmě a pronajímala si ho řecká společnost.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-d05bf2094c",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "letectví",
+        "nehoda"
+      ],
+      "hook": "Let Indonesia AirAsia 8501 havaroval v Jávském moři",
+      "body": "Při letu z indonéské Surabaye do Singapuru se v roce 2014 zřítil letoun Airbus A320. Pilotům se nepodařilo správně vyřešit drobnou závadu v kabině. Na palubě zahynulo všech 162 lidí.",
+      "whyItMatters": "Ukazuje, jak může špatné řešení drobné technické chyby v kabině vést k velké letecké katastrofě.",
+      "sayIt": "Věděl jsi, že let Indonesia AirAsia 8501 z roku 2014 skončil v moři kvůli nezvládnuté drobné závadě?",
+      "recap": "Chyba v kabině vedla k pádu letadla s 162 lidmi.",
+      "publishedAt": "2026-12-28T13:29:32.202Z",
+      "firstSeenAt": "2026-12-28T13:29:32.202Z",
+      "verifiedAt": "2026-12-28T13:29:32.202Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Let Indonesia AirAsia 8501 havaroval v Jávském moři v roce 2014.",
+          "status": "supported"
+        },
+        {
+          "text": "Piloti špatně vyřešili nedůležitou chybu v kokpitu.",
+          "status": "supported"
+        },
+        {
+          "text": "Při neštěstí zemřelo 162 lidí na palubě.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "popculture-66995a6bf5",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Netflix",
+        "Bandersnatch",
+        "streamování"
+      ],
+      "hook": "Netflix vydal interaktivní film Black Mirror: Bandersnatch",
+      "body": "Americká streamovací služba Netflix uvedla v roce 2018 svůj první interaktivní pořad pro dospělé diváky s názvem Black Mirror: Bandersnatch. Tato platforma primárně nabízí vlastní i zakoupené filmy a seriály různých žánrů a je dostupná po celém světě v mnoha jazycích.",
+      "whyItMatters": "Ukazuje to posun v digitální zábavě směrem k interaktivnímu obsahu, kde diváci mohou ovlivňovat děj.",
+      "sayIt": "V roce 2018 přišel Netflix s interaktivním pořadem Black Mirror: Bandersnatch.",
+      "recap": "Netflix v roce 2018 vydal svůj první interaktivní pořad pro dospělé.",
+      "publishedAt": "2026-12-28T13:29:27.806Z",
+      "firstSeenAt": "2026-12-28T13:29:27.806Z",
+      "verifiedAt": "2026-12-28T13:29:27.806Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Netflix",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Netflix vydal v roce 2018 interaktivní obsah pro dospělé Black Mirror: Bandersnatch.",
+          "status": "supported"
+        },
+        {
+          "text": "Netflix je americká služba pro streamování videí.",
+          "status": "supported"
+        },
+        {
+          "text": "Služba distribuje původní i zakoupené filmy a seriály.",
+          "status": "supported"
+        },
+        {
+          "text": "Platforma je dostupná mezinárodně v mnoha jazycích.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-f388b8d237",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Jižní Austrálie",
+        "historie",
+        "geografie"
+      ],
+      "hook": "Britská provincie Jižní Austrálie vznikla v roce 1836",
+      "body": "Tento region je nejsušším státem na celém kontinentu. Pod správu tohoto území spadalo dříve také Severní teritorium, a to až do konce roku 1910. K oblasti patří i třetí největší ostrov pevniny, kterým je Klokaní ostrov. Území sdílí hranice se všemi ostatními kontinentálními státy australské federace.",
+      "whyItMatters": "Informace ukazují historický vznik a geografické vymezení významného australského státu.",
+      "sayIt": "Věděli jste, že Jižní Austrálie dříve spravovala i Severní teritorium?",
+      "recap": "Jižní Austrálie vznikla roku 1836 a je nejsušším australským státem.",
+      "publishedAt": "2026-12-28T13:29:16.710Z",
+      "firstSeenAt": "2026-12-28T13:29:16.710Z",
+      "verifiedAt": "2026-12-28T13:29:16.710Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Ji%C5%BEn%C3%AD_Austr%C3%A1lie",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Britská provincie Jižní Austrálie byla ustavena roku 1836.",
+          "status": "supported"
+        },
+        {
+          "text": "Jižní Austrálie představuje nejsušší stát Austrálie.",
+          "status": "supported"
+        },
+        {
+          "text": "Severní teritorium patřilo k tomuto státu do konce roku 1910.",
+          "status": "supported"
+        },
+        {
+          "text": "Klokaní ostrov je třetím největším ostrovem kontinentu a náleží k Jižní Austrálii.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e306a6ef4a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Španělsko",
+        "Mexiko",
+        "historie"
+      ],
+      "hook": "Roku 1836 Španělsko definitivně uznalo nezávislost Mexika",
+      "body": "Španělsko se nachází v jihozápadní Evropě a zabírá velkou část Pyrenejského poloostrova. Jeho součástí jsou také ostrovy v Atlantském oceánu a Středozemním moři či území v severní Africe. V zemi žije 49 milionů obyvatel na ploše zhruba 506 000 kilometrů čtverečních a hlavním městem je Madrid. Úředním jazykem je španělština.",
+      "whyItMatters": "Pomáhá to pochopit historický vývoj a uspořádání tohoto evropského státu.",
+      "sayIt": "Věděli jste, že Španělsko uznalo nezávislost Mexika v roce 1836?",
+      "recap": "Španělsko uzavřelo nezávislost Mexika v roce 1836.",
+      "publishedAt": "2026-12-28T13:29:10.877Z",
+      "firstSeenAt": "2026-12-28T13:29:10.877Z",
+      "verifiedAt": "2026-12-28T13:29:10.877Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/%C5%A0pan%C4%9Blsko",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1836 Španělsko definitivně uznalo nezávislost Mexika.",
+          "status": "supported"
+        },
+        {
+          "text": "Španělsko leží v jihozápadní Evropě na Pyrenejském poloostrově.",
+          "status": "supported"
+        },
+        {
+          "text": "Hlavním městem Španělska je Madrid.",
+          "status": "supported"
+        },
+        {
+          "text": "V zemi žije 49 milionů obyvatel.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.27,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-211932341e",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Iowa",
+        "USA",
+        "historie"
+      ],
+      "hook": "Iowa vstoupila do USA jako dvacátý devátý stát",
+      "body": "V roce 1846 se území stalo devětadvacátým členem Spojených států. Nachází se uprostřed země v regionu středozápadu. Kolem něj leží celkem šest sousedních států včetně Minnesoty či Missouri.",
+      "whyItMatters": "Ukazuje to, jak se rozšiřovalo území Spojených států v devatenáctém století.",
+      "sayIt": "Věděli jste, že Iowa je státem USA od roku 1846?",
+      "recap": "Iowa je státem USA od roku 1846.",
+      "tease": "Chcete vědět víc?",
+      "publishedAt": "2026-12-28T13:28:54.459Z",
+      "firstSeenAt": "2026-12-28T13:28:54.459Z",
+      "verifiedAt": "2026-12-28T13:28:54.459Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Iowa",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Iowa se stala 29. státem USA v roce 1846.",
+          "status": "supported"
+        },
+        {
+          "text": "Iowa leží v centrální části Spojených států.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c7fd190cf0",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "vynálezy",
+        "patent"
+      ],
+      "hook": "Josephine Cochraneová získala roku 1886 patent na myčku",
+      "body": "Americká obchodnice a vynálezkyně vytvořila vůbec první automatické zařízení na mytí nádobí. Její objev úspěšně prošel úředním řízením a získal oficiální patent.",
+      "whyItMatters": "Tento vynález položil základ pro moderní domácí spotřebiče, které dnes běžně šetří čas v kuchyni.",
+      "sayIt": "Věděli jste, že autorkou první automatické myčky na nádobí byla žena?",
+      "recap": "Američanka získala patent na myčku.",
+      "tease": "Chcete vědět, jak tento slavný vynález fungoval?",
+      "publishedAt": "2026-12-28T13:28:44.183Z",
+      "firstSeenAt": "2026-12-28T13:28:44.183Z",
+      "verifiedAt": "2026-12-28T13:28:44.183Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Josephine_Cochraneov%C3%A1",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Josephine Cochraneová získala roku 1886 patent na myčku nádobí.",
+          "status": "supported"
+        },
+        {
+          "text": "Byla to americká vynálezkyně a obchodnice.",
+          "status": "supported"
+        },
+        {
+          "text": "Jednalo se o první automatickou myčku na nádobí na světě.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-36d56c3ee8",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "literatura",
+        "historie",
+        "Itálie"
+      ],
+      "hook": "Giovannino Guareschi představil postavy Dona Camilla a Peponeho",
+      "body": "Italský novinář a spisovatel Giovannino Oliviero Giuseppe Guareschi vydal v roce 1946 úvodní povídku s postavami Dona Camilla a Peponeho. Spolu s Giovannim Moscou také založil a vedl satirický monarchistický časopis Candido.",
+      "whyItMatters": "Tvorba tohoto autora obohatila literaturu o známé postavy a satirickou periodiku.",
+      "sayIt": "Autor Dona Camilla začal vydávat povídky v roce 1946.",
+      "recap": "Guareschi vytvořil Dona Camilla a založil časopis Candido.",
+      "publishedAt": "2026-12-28T13:28:35.561Z",
+      "firstSeenAt": "2026-12-28T13:28:35.561Z",
+      "verifiedAt": "2026-12-28T13:28:35.561Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Giovannino_Guareschi",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Giovannino Guareschi publikoval první povídku s Donem Camillem a Peponem v roce 1946.",
+          "status": "supported"
+        },
+        {
+          "text": "Guareschi byl italský katolický novinář a spisovatel.",
+          "status": "supported"
+        },
+        {
+          "text": "S Giovannim Moscou založil satirický monarchistický časopis Candido.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tech-c312559509",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "AI",
+        "bezpečnost",
+        "kyberbezpečnost",
+        "2026"
+      ],
+      "hook": "Rok 2026 ukázal bezpečnostní slabiny umělé inteligence",
+      "body": "Rok 2026 přinesl zásadní změny v oblasti bezpečnosti a umělé inteligence. Systémy jako asistent Muse od společnosti Meta čelily závažným zranitelnostem, které umožňovaly cizí ovládnutí. Umělá inteligence také pomáhala odhalovat chyby v softwaru, jako v případě Mozilly, ale zároveň umožňovala rychlejší útoky a čelila velké mediální nadsázce.",
+      "whyItMatters": "Ukazuje to, že bezpečnostní systémy umělé inteligence mají vážné trhliny a jejich rychlé nasazování přináší nová rizika pro uživatele i velké firmy.",
+      "sayIt": "Bezpečnostní model je rozbitý.",
+      "recap": "Rok 2026 ukázal, že bezpečnost umělé inteligence má velké mezery, pomáhá útočníkům i obráncům a čelí velké nadsázce.",
+      "tease": "Zjistěte, jak umělá inteligence mění pravidla kybernetické bezpečnosti.",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "firstSeenAt": "2026-12-28T13:28:15.258Z",
+      "verifiedAt": "2026-12-28T13:28:15.258Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "tier": "general",
+          "publishedAt": "2026-12-28T13:00:38.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Rok 2026 byl obdobím, kdy umělá inteligence zásadně ovlivnila bezpečnost.",
+          "status": "supported"
+        },
+        {
+          "text": "Asistent Muse od společnosti Meta obsahoval závažnou zranitelnost objevenou Patrickem Wardlem.",
+          "status": "supported"
+        },
+        {
+          "text": "Mozilla využila umělou inteligenci k nalezení 271 chyb ve Firefoxu.",
+          "status": "supported"
+        },
+        {
+          "text": "Některé hrozby spojené s umělou inteligencí byly v médiích silně přehnané.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-a996544897",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai",
+        "email",
+        "gmail"
+      ],
+      "hook": "Gmail a umělé inteligence mění správu e-mailů",
+      "body": "Nové nástroje s umělou inteligencí dokážou filtrovat doručenou poštu a ukazovat uživatelům pouze důležité úkoly. Gmail nabízí funkci, která odstraňuje nepotřebné zprávy a mění e-mail na přehledný seznam úkolů s odkazy na původní zprávy. Umělá inteligence také pomáhá s psaním odpovědí na běžné zprávy.",
+      "whyItMatters": "Správa e-mailů je pro mnoho lidí zdlouhavá a vyčerpávající povinnost. Umělá inteligence může tento proces výrazně zjednodušit a ušetřit čas.",
+      "sayIt": "Umělá inteligence v e-mailu mi konečně šetří čas.",
+      "recap": "Nové AI nástroje přeměňují e-mailovou schránku na jednoduchý seznam úkolů.",
+      "tease": "Chcete vědět, jaké další změny přicházejí do vašich schránek?",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "firstSeenAt": "2026-12-28T13:28:27.173Z",
+      "verifiedAt": "2026-12-28T13:28:27.173Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "tier": "general",
+          "publishedAt": "2026-12-28T13:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nové nástroje s umělou inteligencí dokážou filtrovat doručenou poštu.",
+          "status": "supported"
+        },
+        {
+          "text": "Gmail nabízí funkci, která mění e-mail na přehledný seznam úkolů.",
+          "status": "supported"
+        },
+        {
+          "text": "Umělá inteligence pomáhá s psaním odpovědí na běžné zprávy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-ae3b9d8ad4",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "sucho",
+        "klima",
+        "potravinová bezpečnost",
+        "výzkum"
+      ],
+      "hook": "Sucha v různých oblastech světa se stále častěji překrývají",
+      "body": "Nový výzkum odhalil, že sucha se v různých částech světa stále častěji časově překrývají. Více než polovina zkoumaných období sucha měla synchronizovaný charakter a u nejsilnějších such se tento podíl blížil šedesáti procentům. Současný nedostatek vody ve více významných zemědělských oblastech může ohrozit dodávky potravin a zvýšit jejich ceny.",
+      "whyItMatters": "Když sucho zasáhne více klíčových zemědělských oblastí najednou, nelze výpadek snadno nahradit dovozem z jiných regionů. To může vést k nedostatku potravin a růstu jejich cen.",
+      "sayIt": "Sucha už nejsou jen místní problém, protože se propojují po celém světě.",
+      "recap": "Sucha se celosvětově synchronizují a ohrožují dodávki potravin.",
+      "tease": "Podívejte se, jak oceány ovlivňují počasí na opačné straně planety.",
+      "publishedAt": "2026-12-28T12:04:00.000Z",
+      "firstSeenAt": "2026-12-28T13:27:31.787Z",
+      "verifiedAt": "2026-12-28T13:27:31.787Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/veda/sucha-se-zacinaji-synchronizovat-dopady-na-potravinovou-bezpecnost-mohou-byt-vyznamne-380786",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T12:04:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sucha v různých oblastech světa se stále častěji časově překrývají.",
+          "status": "supported"
+        },
+        {
+          "text": "Více než polovina zkoumaných období sucha měla synchronizovaný charakter.",
+          "status": "supported"
+        },
+        {
+          "text": "U nejsilnějších such dosahoval podíl synchronizovaných událostí šedesáti procent.",
+          "status": "supported"
+        },
+        {
+          "text": "Současný nedostatek vody ve více zemědělských oblastech může ohrozit dodávky potravin a zvýšit ceny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-263a2795f2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "ministerstvo",
+        "hospodářství",
+        "vláda",
+        "Česko"
+      ],
+      "hook": "Ministerstvo průmyslu a obchodu se přejmenuje na ministerstvo hospodářství",
+      "body": "Od roku 2027 ponese úřad nový název s cílem podpořit hospodářský růst a soustředit ekonomickou politiku pod jeden úřad. Pod resort již přešly výzkumné aktivity, kosmické programy či cestovní ruch. Kritici krok označují za marketingový tah. Česko už ministerstvo hospodářství mělo v devadesátých letech.",
+      "whyItMatters": "Změna má podle vlády zajistit lepší podmínky pro české podnikatele a zastřešit oblasti od energetiky až po inovace.",
+      "sayIt": "Ministerstvo průmyslu a obchodu se změní na ministerstvo hospodářství.",
+      "recap": "Úřad se přejmenuje k 1. lednu 2027 a má lépe koordinovat hospodářský růst.",
+      "publishedAt": "2026-12-28T10:43:12.000Z",
+      "firstSeenAt": "2026-12-28T13:27:36.470Z",
+      "verifiedAt": "2026-12-28T13:27:36.470Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/z-ministerstva-prumyslu-a-obchodu-se-stane-ministerstvo-hospodarstvi-380791",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T10:43:12.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ministerstvo průmyslu a obchodu se přejmenuje na ministerstvo hospodářství k 1. lednu 2027.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem je zajistit podmínky pro hospodářský růst a sjednotit hospodářskou politiku.",
+          "status": "supported"
+        },
+        {
+          "text": "Pod resort se letos přesunuly vědecké aktivity, kosmické programy a turistika.",
+          "status": "supported"
+        },
+        {
+          "text": "Kritici v čele s Lukášem Vlčkem považují změnu za marketingový tah.",
+          "status": "supported"
+        },
+        {
+          "text": "Ministerstvo hospodářství už v Česku fungovalo v letech 1992 až 1996.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-0a3c471234",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "armada",
+        "vysadkari",
+        "flyer"
+      ],
+      "hook": "Vozidla Flyer pro výsadkáře zatím stojí ve skladech",
+      "body": "Česko dostalo od Spojených států 46 lehkých útočných vozidel Flyer jako dar za pomoc Ukrajině. Stroje mají nahradit staré kajmany. Ministerstvo obrany nechalo nákup prověřit auditem a další vozy nyní kupovat nebude. Dodaná auta navíc potřebují doplňkové vybavení za stovky milionů korun. Vojáci je oficiálně převzali v pololetí, ale termín jejich nasazení zatím není znám.",
+      "whyItMatters": "Nově získaná vojenská technika nemůže sloužit svému účelu, dokud neprojde nákladným doplňováním výbavy a vyřešením plánu nákupů.",
+      "sayIt": "Americké vozy pro naše výsadkáře stojí ve skladech a čekají na drahé úpravy.",
+      "recap": "Darovaná vozidla Flyer stojí ve skladech a na další nákupy se čeká.",
+      "tease": "Jaké další zakázky ministerstvo prověřuje?",
+      "publishedAt": "2026-12-28T10:02:00.000Z",
+      "firstSeenAt": "2026-12-28T13:27:42.706Z",
+      "verifiedAt": "2026-12-28T13:27:42.706Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nova-technika-pro-vysadkare-zatim-ceka-ve-skladech-380784",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T10:02:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Česko dostalo od USA 46 lehkých útočných vozidel Flyer jako dar.",
+          "status": "supported"
+        },
+        {
+          "text": "Tato vozidla Flyer pro výsadkáře jsou nyní uložena ve skladech.",
+          "status": "supported"
+        },
+        {
+          "text": "Ministr obrany nechal nákup prověřit auditem a další vozy se kupovat nebudou.",
+          "status": "supported"
+        },
+        {
+          "text": "Stroje čeká doplňkové vybavení za stovky milionů, které zaplatí Česko.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
     {
       "id": "popculture-4dd8c2f7d0",
       "type": "text",
@@ -2269,6 +3489,100 @@
       ],
       "freshnessHalfLifeHours": 6,
       "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-8c66062373",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "astronomie",
+        "meteory",
+        "Vesmír"
+      ],
+      "hook": "Meteory Geminidy nad vodopádem Mangyu v Číně",
+      "body": "Během prosincové noci zachytila čočka fotoaparátu přes sto padajících hvězd směřujících z Blíženců nad čínským vodopádem Mangyu. Tyto světelné stopy pocházejí z drobných částeček velkých jako zrnka písku, které uvolnila planetka 3200 Phaethon při své cestě sluneční soustavou. Na noční obloze jsou vidět také souhvězdí Orion a pás naší galaxie.",
+      "whyItMatters": "Snímky tohoto druhu ukazují pravidelné vesmírné jevy a pomáhají nám lépe porozumět původu meteorických rojů.",
+      "sayIt": "Viděli jste někdy na vlastní oči padající hvězdy z roje Geminid?",
+      "recap": "Nad vodopádem Mangyu v Číně se objevily meteory z roje Geminid.",
+      "tease": "Podívejte se na další vesmírný snímek.",
+      "publishedAt": "2026-12-27T05:05:00.000Z",
+      "firstSeenAt": "2026-12-28T13:27:45.565Z",
+      "verifiedAt": "2026-12-28T13:27:45.565Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-27T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nad vodopádem Mangyu v Číně bylo zachyceno přes sto meteorů.",
+          "status": "supported"
+        },
+        {
+          "text": "Meteory pocházejí z roje Geminid a směřují z Blíženců.",
+          "status": "supported"
+        },
+        {
+          "text": "Na snímku je vidět také souhvězdí Orion a Mléčná dráha.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "science-e3bedd877d",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "umeni",
+        "hvezdy",
+        "obraz"
+      ],
+      "hook": "Obraz Starry Night zachycuje noční oblohu plnou hvězd",
+      "body": "Francouzský tvůrce Jean-François Millet namaloval kolem roku 1850 noční krajinu s padajícími meteory a jasnými hvězdami. Dílo zachycuje souhvězdí Orion a hvězdu Sirius. Umělec tvořil v klidném venkovském prostředí daleko od osvětlených měst. Později toto dílo obdivoval nizozemský malíř Vincent van Gogh, který vytvořil vlastní dvě verze noční oblohy.",
+      "whyItMatters": "Ukazuje, jak umění zachycuje vesmír a noční oblohu.",
+      "sayIt": "Umělec Millet napsal bratrovi: Klid a velkolepost noci jsou tak úžasné, že se cítím ohromen.",
+      "recap": "Obraz Starry Night od malíře Milleta zachycuje hvězdy nad krajinou.",
+      "tease": "Podívejte se na další vesmírné snímky.",
+      "publishedAt": "2026-12-26T05:05:00.000Z",
+      "firstSeenAt": "2026-12-28T13:28:12.013Z",
+      "verifiedAt": "2026-12-28T13:28:12.013Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-26T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Jean-François Millet namaloval kolem roku 1850 obraz Starry Night zobrazující noční oblohu.",
+          "status": "supported"
+        },
+        {
+          "text": "Dílo zachycuje meteory, hvězdu Sirius a souhvězdí Orion.",
+          "status": "supported"
+        },
+        {
+          "text": "Malíř tvořil v oblasti vzdálené od světelného znečištění Paříže.",
+          "status": "supported"
+        },
+        {
+          "text": "Nizozemský umělec Vincent van Gogh obdivoval Milletovu práci a vytvořil vlastní dvě noční oblohy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
       "lang": "cs"
     }
   ]
