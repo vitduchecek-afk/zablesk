@@ -1,8 +1,405 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:31:38.641Z",
+  "generatedAt": "2026-12-28T20:42:07.763Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-ec5c4789fe",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "chřipka",
+        "zdraví",
+        "epidemie",
+        "nemocnice"
+      ],
+      "hook": "V Česku pokračuje chřipková epidemie a šíří se nemoci",
+      "body": "Českem se dál šíří chřipková epidemie a další respirační nemoci včetně covidu. V nemocnicích ležely téměř dva tisíce pacientů. Odborníci zaznamenali také nárůst případů svrabu, kterých bylo přes třináct a půl tisíce, což je nejvíce za poslední dekádu. Vyskytly se i případy žloutenky typu A a v září propukla epidemie salmonelózy.",
+      "whyItMatters": "Respirační a infekční nemoci zatěžují české nemocnice a urgentní příjmy, přičemž některá zařízení již omezila návštěvy.",
+      "sayIt": "Nezapomínejte na prevenci a včasnou léčbu infekčních onemocnění.",
+      "recap": "V Česku graduje chřipková epidemie a roste počet případů svrabu.",
+      "tease": "Podívejte se na další podrobnosti o aktuální nemocnosti.",
+      "publishedAt": "2026-12-28T19:26:43.000Z",
+      "firstSeenAt": "2026-12-28T20:41:13.696Z",
+      "verifiedAt": "2026-12-28T20:41:13.696Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chripkova-epidemie-pokracuje-siri-se-i-dalsi-respiracni-nemoci-380805",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T19:26:43.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Česku dál pokračuje chřipková epidemie.",
+          "status": "supported"
+        },
+        {
+          "text": "V nemocnicích ležely s respiračními nemocemi skoro dva tisíce pacientů.",
+          "status": "supported"
+        },
+        {
+          "text": "Odborníci zaznamenali přes třináct a půl tisíce případů svrabu.",
+          "status": "supported"
+        },
+        {
+          "text": "V září propukla epidemie salmonelózy v základní škole v Újezdu nad Lesy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-a32aa8e680",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "ekonomika",
+        "obchod"
+      ],
+      "hook": "Útok USA na Kubu nezvedl světové trhy",
+      "body": "Americká armáda zaútočila na Havaně. Světové trhy na to reagovaly klidně, protože ostrov nemá významné suroviny a jeho ekonomický vliv je malý. Do ciziny posílá hlavně tabák, kávu, alkohol a pomeranče. Česko tam dříve vyváželo více, loni byl dovoz v hodnotě sto čtyřiceti milionů korun. Cestovní kanceláře přestaly na ostrov jezdit kvůli nedostatku jídla a paliva.",
+      "whyItMatters": "Ukazuje to, jak ekonomická síla státu ovlivňuje reakci světových trhů na ozbrojené konflikty.",
+      "sayIt": "Americký útok na Kubu neotřásl světovými trhy kvůli slabé ekonomice ostrova.",
+      "recap": "Útok USA na Kubu neovlivnil světové trhy pro slabou ekonomiku.",
+      "tease": "Podívejte se, jaké zboží z Kuby kupujeme nejčastěji.",
+      "publishedAt": "2026-12-28T19:13:00.000Z",
+      "firstSeenAt": "2026-12-28T20:41:22.014Z",
+      "verifiedAt": "2026-12-28T20:41:22.014Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/utok-usa-na-kubu-zatim-nechava-svetove-trhy-pomerne-v-klidu-380802",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T19:13:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Americká armáda podnikla útok v Havaně.",
+          "status": "supported"
+        },
+        {
+          "text": "Světové trhy na útok reagovaly klidně kvůli minimu strategických surovin.",
+          "status": "supported"
+        },
+        {
+          "text": "Kuba vyváží hlavně alkohol, pomeranče, kávu a tabák.",
+          "status": "supported"
+        },
+        {
+          "text": "Česko dovezlo z Kuby zboží za 140 milionů korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Cestovní kanceláře přestaly na Kubu jezdit kvůli chybějícímu zázemí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-fdd5ded4fd",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Iran",
+        "protesty",
+        "Svecharovova cena"
+      ],
+      "hook": "Od íránských protestů uplynul rok",
+      "body": "Před rokiem proběhly v Íránu obří protivládní demonstrace. Bezpečnostní síly zabily nejméně sedm tisíc převážně mladých lidí a desítky tisíc zatkly. Režim drží ve vězení také sestry Taráne a Rómínu Rahímíovy, které jsou finalistkami Sacharovovy ceny. Rómína dostala pětadvacet let vězení a Taráne čelí trestu smrti.",
+      "whyItMatters": "Případ ukazuje na pokračující tvrdé represe vůči mladým lidem a obhájcům lidských práv v Íránu.",
+      "sayIt": "V Íránu vězní finalistky Sacharovovy ceny, jedna čelí trestu smrti.",
+      "recap": "Od protestů v Íránu uplynul rok a režim vězní dvě sestry.",
+      "publishedAt": "2026-12-28T19:07:19.000Z",
+      "firstSeenAt": "2026-12-28T20:41:33.443Z",
+      "verifiedAt": "2026-12-28T20:41:33.443Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/od-potlaceni-protestu-v-iranu-ubehl-rok-rezim-vezni-i-finalistky-sacharovovy-ceny-380798",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T19:07:19.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Od protestů v Íránu uplynul jeden rok.",
+          "status": "supported"
+        },
+        {
+          "text": "Režim vězní sestry Taráne a Rómínu Rahímíovy.",
+          "status": "supported"
+        },
+        {
+          "text": "Rómína dostala pětadvacet let vězení.",
+          "status": "supported"
+        },
+        {
+          "text": "Taráne byla odsouzena k trestu smrti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-bba6a439f6",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "volby",
+        "Srbsko"
+      ],
+      "hook": "Radomir Saičić zvítězil v srbských prezidentských volbách",
+      "body": "Pětašedesátiletý profesor chemie z Bělehradu Radomir Saičić vyhrál srbské prezidentské volby s velkým náskokem. Jako kandidát studentského hnutí získal podle nevládní organizace monitorující volby 83,7 procenta hlasů. Za vítěze ho prohlásilo také samotné studentské hnutí.",
+      "whyItMatters": "Ukazuje to výrazný úspěch studentského hnutí v politice.",
+      "sayIt": "Srbské volby vyhrál profesor chemie Saičić.",
+      "recap": "Profesor chemie Saičić vyhrál srbské prezidentské volby.",
+      "tease": "Zajímá vás, co bude dál?",
+      "publishedAt": "2026-12-28T17:29:00.000Z",
+      "firstSeenAt": "2026-12-28T20:41:37.294Z",
+      "verifiedAt": "2026-12-28T20:41:37.294Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-pondeli-28-prosince-380799",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T17:29:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Radomir Saičić zvítězil v srbských prezidentských volbách.",
+          "status": "supported"
+        },
+        {
+          "text": "Saičić je pětašedesátiletý profesor chemie z Bělehradu.",
+          "status": "supported"
+        },
+        {
+          "text": "Kandidoval za studentské hnutí a získal 83,7 procenta hlasů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-aff42cfb3d",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Finsko",
+        "Rusko",
+        "Putin",
+        "Stubb",
+        "raketa"
+      ],
+      "hook": "Střela sestřelená nad Finskem pocházela z Ruska",
+      "body": "Vladimir Putin potvrdil finskému prezidentu Alexanderu Stubbovi, že raketa zneškodněná nad finským územím byla ruská. Podle šéfa Kremlu šlo o neúmyslné selhání kvůli technické chybě, která zbrani změnila směr letu. Stubb vyzval Moskvu k důkladnému vysvětlení a spolupráci na vyšetřování. Putin se za událost omluvil.",
+      "whyItMatters": "Vniknutí cizí rakety do vzdušného prostoru evropské země vyvolalo silnou diplomatickou kritiku od spojenců.",
+      "sayIt": "Ruský vůdce přiznal odpovědnost a omluvil se za zbloudilou střelu.",
+      "recap": "Rusko přiznalo odpovědnost za raketu nad Finskem a označilo to za technickou chybu.",
+      "tease": "Jaké další dopady bude mít tento incident pro vztahy s NATO?",
+      "publishedAt": "2026-12-28T16:45:15.000Z",
+      "firstSeenAt": "2026-12-28T20:41:53.073Z",
+      "verifiedAt": "2026-12-28T20:41:53.073Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-dle-afp-priznal-ze-strela-zneskodnena-nad-finskem-pochazela-z-ruska-380800",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T16:45:15.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Střela zneškodněná nad Finskem pocházela z Ruska.",
+          "status": "supported"
+        },
+        {
+          "text": "Vladimir Putin to přiznal v telefonickém rozhovoru s finským prezidentem Alexanderem Stubbem.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle Putina se střela odchýlila od dráhy kvůli technické závadě.",
+          "status": "supported"
+        },
+        {
+          "text": "Finský prezident požadoval úplné vysvětlení událostí a spolupráci s finskými úřady.",
+          "status": "supported"
+        },
+        {
+          "text": "Stubb podotkl, že se ruský vůdce za incident omluvil.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-c86399c939",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "bezpečnost",
+        "internet",
+        "rodina",
+        "psychologie"
+      ],
+      "hook": "Estonská policie varuje před online skupinami oslavujícími násilí",
+      "body": "Děti s pocitem vyčlenění mohou přitahovat internetové skupiny, které oslavují násilí. Policie tento jev označuje jako násilný nihilismus. Podle odborníků mohou rodiče pomoci otevřenou komunikací a budováním důvěry, což pomáhá včas rozpoznat změny v chování dítěte.",
+      "whyItMatters": "Pomáhá rodičům pochopit varovné signály a rizika spojená s chováním dětí na internetu.",
+      "sayIt": "Mluvte s dětmi o tom, co sledují na internetu.",
+      "recap": "Online skupiny lákají osamělé děti na násilný obsah.",
+      "tease": "Přečtěte si, jaká je nejlepší prevence.",
+      "publishedAt": "2026-12-28T16:08:39.000Z",
+      "firstSeenAt": "2026-12-28T20:42:03.883Z",
+      "verifiedAt": "2026-12-28T20:42:03.883Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/psycholozka-mlade-muze-k-on-line-skupinam-oslavujicim-nasili-privest-pocit-ze-nikam-nepatri-380796",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T16:08:39.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Estonská policie upozorňuje na internetové skupiny oslavující násilí.",
+          "status": "supported"
+        },
+        {
+          "text": "K těmto skupinám mohou děti přivést pocit, že nikam nepatří.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento jev policie označuje jako násilný nihilismus.",
+          "status": "supported"
+        },
+        {
+          "text": "Prevencí je otevřený rozhovor a budování důvěry mezi rodiči a dětmi.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-1710eb37c6",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "Search",
+        "AI",
+        "předsevzetí"
+      ],
+      "hook": "Nástroj Google Search pomáhá plnit předsevzetí pro rok 2027",
+      "body": "Nové funkce v aplikaci Google Search pomáhají s předsevzetími pro rok 2027. Uživatelé v USA mohou propojit peněženku s vyhledáváním pro lepší správu financí. Sestavení tréninkového plánu, hledání offline aktivit nebo plánování cest usnadňují nové režimy umělé inteligence. Aplikace Google Translate navíc nabízí procvičování cizích jazyků na míru.",
+      "whyItMatters": "Pomáhá to lidem přeměnit novoroční předsevzetí v konkrétní a splnitelné kroky pomocí moderních funkcí.",
+      "sayIt": "Vyhledávání od Googlu mi pomůže splnit předsevzetí na rok 2027.",
+      "recap": "Google Search využívá umělou inteligenci k plnění cílů.",
+      "tease": "Chcete vědět, jak si udržet motivaci po celý rok?",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "firstSeenAt": "2026-12-28T20:41:01.272Z",
+      "verifiedAt": "2026-12-28T20:41:01.272Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "tier": "official",
+          "publishedAt": "2026-12-28T16:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google Search pomáhá plnit předsevzetí pro rok 2027 pomocí nových funkcí.",
+          "status": "supported"
+        },
+        {
+          "text": "Uživatelé v USA mohou propojit Google Wallet s umělou inteligencí ve vyhledávání.",
+          "status": "supported"
+        },
+        {
+          "text": "Aplikace Google Translate umožňuje vytvářet tréninky mluvení a poslechu cizích jazyků.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-7ec8b6acc3",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "Donald Trump",
+        "zahraniční politika"
+      ],
+      "hook": "Donald Trump označil Kubu za přímou hrozbu",
+      "body": "Americký prezident Donald Trump oznámil, že Kuba představovala riziko pro Spojené státy a sloužila jako základna nepřátel. Po americkém úderu na ostrov uvedl, že režim vyvíjel zbraně jako drony či rakety. Americká strana nyní prověří původ těchto zbraní. V případě odvety ze strany Kuby hrozí USA dalším útokem.",
+      "whyItMatters": "Vojenský zásah na Kubě a následná vyjednávání ukazují na zásadní posun v americké zahraniční politice a napětí v regionu.",
+      "sayIt": "Spojené státy zaútočily na Kub kvuli údajným zbraním a hrozbám.",
+      "recap": "Donald Trump obvinil Kubu z ohrožení USA a potvrdil vojenský úder.",
+      "tease": "Jak bude pokračovat vyjednávání mezi USA a kubánským vedením?",
+      "publishedAt": "2026-12-28T15:38:37.000Z",
+      "firstSeenAt": "2026-12-28T20:42:07.763Z",
+      "verifiedAt": "2026-12-28T20:42:07.763Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-tvrdi-ze-kuba-primo-ohrozovala-usa-380797",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T15:38:37.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Donald Trump tvrdil, že Kuba přímo ohrožovala USA a byla základnou pro nepřátele.",
+          "status": "supported"
+        },
+        {
+          "text": "Americký prezident uvedl, že kubánský režim vyvíjel drony, rakety a torpéda.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle Trumpa splnily americké útoky vojenské cíle, ale v případě odvety USA zaútočí znovu.",
+          "status": "supported"
+        },
+        {
+          "text": "Marco Rubio hovořil s kubánským vedením o svobodné budoucnosti Kuby.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-b816598032",
       "type": "text",
