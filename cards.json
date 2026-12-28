@@ -1,8 +1,247 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T22:00:08.492Z",
+  "generatedAt": "2026-12-28T02:05:04.481Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "ai-news-2d462cfc1a",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Mars",
+        "Perseverance",
+        "Claude",
+        "NASA"
+      ],
+      "hook": "Model Claude naplánoval trasu pro vozítko Perseverance na Marsu",
+      "body": "Inženýři v laboratoři JPL využili umělou inteligenci Claude k naplánování čtyřsetmetrové cesty vozítka Perseverance marťanským terénem. Model analyzoval snímky a vytvořil příkazy v programovacím jazyku pro vozítka. Po ověření v simulaci a drobných úpravách lidskými operátory byla trasa úspěšně odeslána na Mars a vozítko ji úspěšně projelo.",
+      "whyItMatters": "Využití umělé inteligence při plánování tras může zkrátit dobu přípravy na polovinu a umožnit efektivnější průzkum vesmíru.",
+      "sayIt": "Umělá inteligence poprvé pomohla naplánovat trasu pro vozítko na Marsu.",
+      "recap": "Umělá inteligence Claude poprvé úspěšně navrhla trasu pro marťanské vozítko Perseverance.",
+      "tease": "Zjistěte, jak AI pomáhá při dobývání vesmíru.",
+      "publishedAt": "2026-12-28T02:03:55.045Z",
+      "firstSeenAt": "2026-12-28T02:03:55.045Z",
+      "verifiedAt": "2026-12-28T02:03:55.045Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/features/claude-on-mars",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Umělá inteligence Claude naplánovala trasu pro vozítko Perseverance na Marsu.",
+          "status": "supported"
+        },
+        {
+          "text": "Trasa měřila přibližně čtyři sta metrů v poli plném kamenů.",
+          "status": "supported"
+        },
+        {
+          "text": "Inženýři z NASA JPL použili Claude k napsání příkazů pro vozítko.",
+          "status": "supported"
+        },
+        {
+          "text": "Trasa byla úspěšně otestována v simulaci a vozítko ji projelo.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento postup má zkrátit dobu plánování tras na polovinu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.9,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-c668095c9e",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Project Deal",
+        "Claude"
+      ],
+      "hook": "Projekt Deal testoval AI agenty při nákupech",
+      "body": "Firma Anthropic vyzkoušela trh, kde zaměstnanci svěřili své nákupy a prodeje umělé inteligenci. Devadesát devět pracovníků dostalo rozpočet a AI zástupci za nich bez lidského zásahu vyjednávali na Slacku. Agenti uzavřeli sto osmdesát šest obchodů v celkové hodnotě přes čtyři tisíce dolarů.",
+      "whyItMatters": "Ukazuje to, jak by v budoucnu mohly umělé inteligence samostatně obstarávat nákupy a vyjednávat za lidi.",
+      "sayIt": "Umělá inteligence za lidi úspěšně nakupovala a prodávala věci.",
+      "recap": "AI agenti úspěšně vyjednávali a uzavírali obchody za zaměstnance firmy.",
+      "tease": "Jak si chytřejší modely vedly lépe než ty slabší?",
+      "publishedAt": "2026-12-28T02:03:48.140Z",
+      "firstSeenAt": "2026-12-28T02:03:48.140Z",
+      "verifiedAt": "2026-12-28T02:03:48.140Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/features/project-deal",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Projekt Deal testoval AI agenty při nákupech.",
+          "status": "supported"
+        },
+        {
+          "text": "Zaměstnanci Anthropic svěřili své nákupy a prodeje umělé inteligenci.",
+          "status": "supported"
+        },
+        {
+          "text": "AI zástupci vyjednávali na Slacku bez lidského zásahu.",
+          "status": "supported"
+        },
+        {
+          "text": "Agenti uzavřeli 186 obchodů v hodnotě přes 4000 dolarů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-e29d8e31dd",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Claude Code"
+      ],
+      "hook": "Anthropic vytvořil nástroj Claude Code",
+      "body": "Tvůrci ze společnosti Anthropic vytvořili program nazvaný Claude Code.",
+      "whyItMatters": "Ukazuje to, jak vznikají nové nástroje pro práci s textem a kódem.",
+      "sayIt": "Anthropic stojí za vývojem programu Claude Code.",
+      "recap": "Claude Code pochází od firmy Anthropic.",
+      "publishedAt": "2026-12-28T02:03:44.413Z",
+      "firstSeenAt": "2026-12-28T02:03:44.413Z",
+      "verifiedAt": "2026-12-28T02:03:44.413Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/features/making-of-claude-code",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Anthropic vytvořil nástroj Claude Code.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-00e8ccf571",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ekonomika",
+        "zaměstnanost",
+        "umělá inteligence",
+        "mzdy"
+      ],
+      "hook": "Anthropic vytvořil model dopadů umělé inteligence na ekonomiku",
+      "body": "Nástroj zkoumá, jak může umělá inteligence ovlivnit pracovní místa, ekonomický růst a nezaměstnanost v USA. Podle scénářů se celkové bohatství zvětší, ale v nejrychlejších variantách mohou lidé pracující s informacemi čelit potížím a nižším výdělkům. Větší část peněz by také mohla směřovat vlastníkům technologií než samotným zaměstnancům.",
+      "whyItMatters": "Pochopení budoucích dopadů technologií na trh práce pomáhá zajistit, aby přínosy z růstu byly spravedlivě rozděleny ve společnosti.",
+      "sayIt": "Umělá inteligence může výrazně proměnit trh práce a rozdělení peněz ve společnosti.",
+      "recap": "Ekonomický model ukazuje možné dopady umělé inteligence na mzdy a zaměstnanost.",
+      "tease": "Podívejte se na další podrobnosti o tom, jak technologie mění svět práce.",
+      "publishedAt": "2026-12-28T02:03:41.649Z",
+      "firstSeenAt": "2026-12-28T02:03:41.649Z",
+      "verifiedAt": "2026-12-28T02:03:41.649Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/institute/econ-scenarios",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Anthropic vytvořil model dopadů umělé inteligence na ekonomiku.",
+          "status": "supported"
+        },
+        {
+          "text": "Nástroj zkoumá vliv technologií na pracovní místa, růst a nezaměstnanost v USA.",
+          "status": "supported"
+        },
+        {
+          "text": "V nejrychlejších scénářích mohou pracovníci s informacemi čelit poklesu mezd.",
+          "status": "supported"
+        },
+        {
+          "text": "Větší podíl zisků může připadnout vlastníkům kapitálu namísto pracujících.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-65dfdba941",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Ebola",
+        "Claude",
+        "zdravotnictví",
+        "AI",
+        "Kongo"
+      ],
+      "hook": "Umelá inteligence pomáhá v Kongu bojovat s virem Ebola",
+      "body": "V Demokratické republice Kongo pomáhá umělá inteligence Claude urychlit tvorbu krizových zpráv o šíření vzácného kmene Eboly. Nástroj dokáže kontrolovat data z prezentací, porovnávat je se staršími záznamy a shrnovat hlášení z jednotlivých oblastí. Příprava přehledů, která dříve trvala celý den, nyní zabere méně než hodinu. Vědci ji využívají také ke genetické analýze viru.",
+      "whyItMatters": "Rychlejší zpracování dat umožňuje úřadům včas zasáhnout, přesněji rozmístit lékárský personál a lépe chránit ohrožené obyvatele.",
+      "sayIt": "Umělá inteligence zkrátila přípravu krizových hlášení o Ebole z celého dne na necelou hodinu.",
+      "recap": "V Keni a Kongu zrychluje umělá inteligence boj s Ebolou.",
+      "tease": "Podívejte se, jaké další nemoci mohou AI nástroje brzy pomoci zastavit.",
+      "publishedAt": "2026-12-28T02:03:38.465Z",
+      "firstSeenAt": "2026-12-28T02:03:38.465Z",
+      "verifiedAt": "2026-12-28T02:03:38.465Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/features/ebola-response",
+          "tier": "official",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Demokratické republice Kongo pomáhá umělá inteligence Claude bojovat s virem Ebola.",
+          "status": "supported"
+        },
+        {
+          "text": "Nástroj pomáhá urychlit tvorbu krizových zpráv kontrolou dat z prezentací a shrnováním hlášení.",
+          "status": "supported"
+        },
+        {
+          "text": "Příprava přehledů, která dříve zabrala celý den, nyní trvá méně než hodinu.",
+          "status": "supported"
+        },
+        {
+          "text": "Vědci využívají nástroj také ke genetické analýze viru.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.85,
+      "lang": "cs"
+    },
     {
       "id": "ai-news-ab58cf1a13",
       "type": "text",
@@ -378,6 +617,154 @@
       ],
       "freshnessHalfLifeHours": 6,
       "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-adf086823f",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Srbsko",
+        "volby",
+        "Radomir Saičić"
+      ],
+      "hook": "Radomir Saičić vyhrál srbské prezidentské volby",
+      "body": "Pětatřicetiletý profesor chemie Radomir Saičić získal v prezidentských volbách v Srbsku podle údajů organizace CRTA 83,7 procenta hlasů. Zvítězil již v prvním kole a jeho výhra byla očekávána, protože nejsilnější opoziční síla volby bojkotovala. Volební účast dosáhla 33,2 procenta.",
+      "whyItMatters": "Volby v Srbsku přinesly změnu v čele státu, když byl zvolen nový prezident Radomir Saičić.",
+      "sayIt": "Radomir Saičić vyhrál srbské prezidentské volby.",
+      "recap": "Radomir Saičić se stal novým srbským prezidentem.",
+      "tease": "Podívejte se na další podrobnosti ze srbské politiky.",
+      "publishedAt": "2026-12-27T20:28:41.000Z",
+      "firstSeenAt": "2026-12-28T02:04:07.337Z",
+      "verifiedAt": "2026-12-28T02:04:07.337Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/studentske-hnuti-prohlasilo-saicice-za-viteze-srbskych-prezidentskych-voleb-380782",
+          "tier": "trusted",
+          "publishedAt": "2026-12-27T20:28:41.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Radomir Saičić vyhrál srbské prezidentské volby.",
+          "status": "supported"
+        },
+        {
+          "text": "Saičić získal 83,7 procenta hlasů.",
+          "status": "supported"
+        },
+        {
+          "text": "Volební účast dosáhla 33,2 procenta.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-ced5d63ec1",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "prevence",
+        "rakovina",
+        "zdraví",
+        "medicína"
+      ],
+      "hook": "Program záchytu rakoviny plic se od ledna rozšíří",
+      "body": "V Česku se od ledna rozšíří program pro včasné odhalení rakoviny plic. Preventivní vyšetření nově podstoupí kuřáci a bývalí kuřáci od padesáti let. Od července mohou lidi na vyšetření posílat lékaři všech odborností. Rakovinou plic ročně onemocní přes šest tisíc lidí a zhruba pět tisíc jí podlehne.",
+      "whyItMatters": "Rozšíření programu umožní dřívější odhalení vážné nemoci u většího počtu rizikových pacientů.",
+      "sayIt": "Prevence rakoviny plic se rozšiřuje pro kuřáky od padesáti let.",
+      "recap": "Česko rozšiřuje prevenci rakoviny plic pro kuřáky.",
+      "publishedAt": "2026-12-27T19:14:37.000Z",
+      "firstSeenAt": "2026-12-28T02:04:59.929Z",
+      "verifiedAt": "2026-12-28T02:04:59.929Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prevence-rakoviny-plic-se-od-ledna-rozsiri-380777",
+          "tier": "trusted",
+          "publishedAt": "2026-12-27T19:14:37.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Česku se od ledna rozšíří program časného záchytu rakoviny plic.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyšetření mohou nově podstoupit kuřáci a bývalí kuřáci od padesáti let.",
+          "status": "supported"
+        },
+        {
+          "text": "Od července mohou na screening posílat lékaři všech odborností.",
+          "status": "supported"
+        },
+        {
+          "text": "Rakovinou plic v Česku ročně onemocní přes šest tisíc lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Zhruba pět tisíc lidí nemoci podlehne.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-5dded245b2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "bydlení",
+        "Česko",
+        "hypotéky",
+        "ekonomika"
+      ],
+      "hook": "Dostupnost vlastního bydlení v Česku je nejhorší v Evropě",
+      "body": "Česko má jedno z nejméně dostupných bydlení v Evropě kvůli vysokým cenám nemovitostí a rostoucím úrokům u hypoték. Pořízení bytu v Praze vyžaduje skoro sedmnáct ročních platů. Mladí lidé vidí situaci skepticky a zhruba dvě třetiny obyvatel považují vlastní bydlení za nedosažitelné. Lidé proto často kupují menší byty nebo se stěhují dál od práce.",
+      "whyItMatters": "Ukazuje, jak těžké je pro běžné lidi získat vlastní domov.",
+      "sayIt": "Dostupnost vlastního bydlení v Česku patří k nejhorším v Evropě.",
+      "recap": "Vlastní bydlení v Česku je kvůli drahým hypotékám hůře dostupné.",
+      "tease": "Podívejte se na ceny v regionech.",
+      "publishedAt": "2026-12-27T19:08:54.000Z",
+      "firstSeenAt": "2026-12-28T02:05:04.481Z",
+      "verifiedAt": "2026-12-28T02:05:04.481Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/bydlet-ve-vlastnim-si-v-tuzemsku-muze-dovolit-cim-dal-mene-lidi-380774",
+          "tier": "trusted",
+          "publishedAt": "2026-12-27T19:08:54.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Česko má jedno z nejméně dostupných bydlení v Evropě.",
+          "status": "supported"
+        },
+        {
+          "text": "Za nedostupné považují vlastní bydlení asi dvě třetiny Čechů.",
+          "status": "supported"
+        },
+        {
+          "text": "Na byt v Praze je potřeba skoro sedmnáct hrubých ročních mezd.",
+          "status": "supported"
+        },
+        {
+          "text": "Lidé kvůli situaci snižují nároky na velikost bytu a lokalitu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
