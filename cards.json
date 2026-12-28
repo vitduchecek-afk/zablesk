@@ -1,8 +1,387 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T02:05:04.481Z",
+  "generatedAt": "2026-12-28T10:08:20.471Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-4dd8c2f7d0",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Volkswagen",
+        "automobilový průmysl",
+        "Německo",
+        "ekonomika"
+      ],
+      "hook": "Koncern Volkswagen se potýká s velkou krizí",
+      "body": "Problémy automobilky Volkswagen těžce dopadají na menší dodavatele v Německu. Továrna Schlote ve Wernigerode vyrábějící převodovky končí v lednu provoz a propustí 150 lidí. V Harzgerode přišla slévárna koupená čínskou společností o know-how a město ztratilo šest set pracovních míst i miliony eur na daních.",
+      "whyItMatters": "Krize velkých automobilek ohrožuje živobytí lidí a ekonomiku celých regionů.",
+      "sayIt": "Potíže Volkswagenu ničí malé firmy.",
+      "recap": "Problémy Volkswagenu vedou k zavírání továren a propouštění subdodavatelů.",
+      "tease": "Co bude s lidmi, kteří ztratili práci?",
+      "publishedAt": "2026-12-28T08:48:41.000Z",
+      "firstSeenAt": "2026-12-28T09:53:59.293Z",
+      "verifiedAt": "2026-12-28T09:53:59.293Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/ekonomika/na-potize-volkswagenu-doplaceji-i-navazane-mensi-firmy-380783",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T08:48:41.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Továrna Schlote ve Wernigerode končí v lednu provoz a propustí 150 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "V Harzgerode přišla slévárna koupená čínskou společností o know-how a město ztratilo šest set pracovních míst.",
+          "status": "supported"
+        },
+        {
+          "text": "Problémy Volkswagenu dopadají na menší dodavatelské firmy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-2ce2d49e34",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Leverkusen",
+        "neštěstí",
+        "výbuch",
+        "záchranáři"
+      ],
+      "hook": "Čtyřpatrový dům v německém Leverkusenu se zřítil",
+      "body": "V německém Leverkusenu se brzy ráno zřítil obytný dům. Podle úřadů na místě explodovalo neznámé zařízení a trosky zasáhly okolí do vzdálenosti sta metrů. Záchranáři vyprostili jednoho mrtvého a několik lidí se podařilo zachránit, po dalších se stále pátrá.",
+      "whyItMatters": "Tato tragédie ukazuje, jak nebezpečné a ničivé mohou být náhlé exploze v obytných oblastech, které ohrožují lidské životy a vyžadují okamžitý zásah záchranářů.",
+      "sayIt": "V Leverkusenu se zřítil dům po výbuchu.",
+      "recap": "V Leverkusenu explodoval a zřítil se dům.",
+      "publishedAt": "2026-12-28T07:21:52.000Z",
+      "firstSeenAt": "2026-12-28T09:54:38.608Z",
+      "verifiedAt": "2026-12-28T09:54:38.608Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-nemeckem-leverkusenu-se-zritil-dum-pohresuje-se-jedenact-lidi-380789",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T07:21:52.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V německém Leverkusenu se zřítil čtyřpatrový obytný dům.",
+          "status": "supported"
+        },
+        {
+          "text": "Záchranáři na místě našli jednoho mrtvého člověka.",
+          "status": "supported"
+        },
+        {
+          "text": "Ministr vnitra potvrdil, že na místě došlo k výbuchu.",
+          "status": "supported"
+        },
+        {
+          "text": "Trosky domu byly rozmetány až do vzdálenosti sto metrů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-8a53cfde89",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Záporoží",
+        "Ukrajina",
+        "útok"
+      ],
+      "hook": "Úder na Záporoží zabil nejméně tři lidi",
+      "body": "Při nočním útoku na Záporoží na jihu Ukrajiny zemřeli nejméně tři lidé. Nálet zničil dům, poškodil další budovy a způsobil požár, který záchranáři uhasili. Město leží blízko fronty a čelí častým útokům, kvůli nimž vypadává proud.",
+      "whyItMatters": "Ukazuje to na pokračující nebezpečí pro civilisty v oblastech blízko frontové linie na Ukrajině.",
+      "sayIt": "Při nedávném útoku na Záporoží zemřeli tři lidé.",
+      "recap": "Tři mrtví po útoku na Záporoží.",
+      "tease": "Podívej se na další podrobnosti.",
+      "publishedAt": "2026-12-28T07:07:15.000Z",
+      "firstSeenAt": "2026-12-28T09:56:37.173Z",
+      "verifiedAt": "2026-12-28T09:56:37.173Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusky-uder-na-zaporozi-si-vyzadal-minimalne-tri-obeti-uvedly-urady-380788",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T07:07:15.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při nočním útoku na Záporoží na jihu Ukrajiny zemřeli nejméně tři lidé.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok zničil jeden dům, poškodil další a vyvolal požár.",
+          "status": "supported"
+        },
+        {
+          "text": "Město leží blízko ruských pozic a čelí častým výpadkům proudu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-18e3b834de",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "počasí",
+        "ČHMÚ",
+        "zima"
+      ],
+      "hook": "Konec roku přinese teplo, od Nového roku se ochladí",
+      "body": "Závěr roku provádí zatažená obloha, déšť v nížinách a sněžení na horách. Teploty se drží vysoko. Po Novém roce se začne postupně ochlazovat a noční teploty klesnou pod bod mrazu.",
+      "whyItMatters": "Změna počasí ovlivní silvestrovské oslavy a dopravní situaci v prvních dnech nového roku.",
+      "sayIt": "Koncem roku bude teplo a pršet, po Novém roce přituhne.",
+      "recap": "Teplý závěr roku vystřídá novoroční ochlazení a mrazy.",
+      "publishedAt": "2026-12-28T06:35:55.000Z",
+      "firstSeenAt": "2026-12-28T09:57:30.970Z",
+      "verifiedAt": "2026-12-28T09:57:30.970Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/pocasi/posledni-dny-roku-budou-pomerne-teple-od-noveho-roku-se-ochladi-380787",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T06:35:55.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Konec roku přinese poměrně vysoké teploty a zataženou oblohu.",
+          "status": "supported"
+        },
+        {
+          "text": "V nížinách bude pršet a na horách sněžit.",
+          "status": "supported"
+        },
+        {
+          "text": "Od Nového roku se postupně ochladí a noční teploty klesnou pod nulu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-e0badfdeed",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "hazard",
+        "nelegalni-trh",
+        "online-hry",
+        "cesko"
+      ],
+      "hook": "Nelegální on-line hazardní trh v Česku výrazně roste",
+      "body": "Část hráčů v tuzemsku přechází k nelegálním poskytovatelům her a často ani nerozeznají, že hrají v ilegálním prostředí. Vytvořit kopii legální stránky je velmi snadné a registrace u nelegálních provozovatelů bývá jednodušší než u těch legálních. Podle odhadů hraje u nelegálních provozovatelů až osm set tisíc lidí.",
+      "whyItMatters": "Lidé mohou v nelegálním prostředí přijít o své peníze, protože tyto herny jim odmítají vyplatit výhry.",
+      "sayIt": "Pozor na nelegální herny, často nevyplácí výhry.",
+      "recap": "Ilegální on-line hazard láká statisíce Čechů, kteří jej často nerozeznají od legálních stránek.",
+      "tease": "Jaké kroky pomohou zastavit šíření nelegálního hazardu?",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "firstSeenAt": "2026-12-28T09:59:48.663Z",
+      "verifiedAt": "2026-12-28T09:59:48.663Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ani-nevedi-ze-jsou-v-nelegalnim-prostredi-v-on-line-hazardu-roste-problem-s-cernym-trhem-380687",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T06:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Část hráčů v Česku přechází k nelegálním provozovatelům hazardních her.",
+          "status": "supported"
+        },
+        {
+          "text": "Hráči často nedokážou identifikovat, že hrají v ilegálním prostředí.",
+          "status": "supported"
+        },
+        {
+          "text": "Vytvoření kopie legální stránky je v současnosti velmi snadné.",
+          "status": "supported"
+        },
+        {
+          "text": "U nelegálních provozovatelů hraje až osm set tisíc Čechů.",
+          "status": "supported"
+        },
+        {
+          "text": "Nelegální prostředí nese riziko, že lidem nebudou vyplaceny výhry.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-20d5c85819",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "šampaňské",
+        "víno",
+        "byznys",
+        "klimatické změny"
+      ],
+      "hook": "Šampaňské z Francie trápí menší odbyt a konkurence",
+      "body": "Prodej francouzského šampaňského klesl za tři roky o šedesát milionů lahví. Tvůrci tohoto nápoje čelí potížím, mezi které patří nestabilita v zahraničí podpořená americkým prezidentem Donaldem Trumpem a větší konkurence na jihu Anglie způsobená proměnou klimatu. Ve sklepích pod ulicí Avenue de Champagne ve francouzském Épernay leží zhruba dvě stě milionů lahví.",
+      "whyItMatters": "Tradiční výrobci šampaňského omezují své plány na růst a zaměřují se raději na to, co už mají.",
+      "sayIt": "Prodeje šampaňského klesly o desítky milionů lahví kvůli vnějším vlivům.",
+      "recap": "Prodej šampaňského klesá kvůli počasí, politice i konkurenci.",
+      "tease": "Podívejte se na další zajímavosti.",
+      "publishedAt": "2026-12-28T05:30:00.000Z",
+      "firstSeenAt": "2026-12-28T10:00:20.571Z",
+      "verifiedAt": "2026-12-28T10:00:20.571Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/odbyt-sampanskeho-vazne-ohrozuji-ho-klimaticke-zmeny-i-konkurence-380778",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T05:30:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Celosvětový odbyt šampaňského klesl za pouhé tři roky o šedesát milionů lahví.",
+          "status": "supported"
+        },
+        {
+          "text": "Výrobce ohrožuje konkurence na jihu Anglie spojená s klimatickými změnami.",
+          "status": "supported"
+        },
+        {
+          "text": "Situaci ovlivňuje nejistota v USA a politika prezidenta Donalda Trumpa.",
+          "status": "supported"
+        },
+        {
+          "text": "Ve sklepích pod ulicí Avenue de Champagne v Épernay je uloženo asi dvě stě milionů lahví.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "science-d884a8a05f",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Měsíc",
+        "optické jevy",
+        "Manitoba"
+      ],
+      "hook": "Moon Corona, Halo, and Arcs over Manitoba ukázal optické jevy",
+      "body": "Během chladného zimního rána v kanadském Manitobě vznikly na obloze barevné prstence, kruhy a světelné skvrny kolem Měsíce. Tento úkaz způsobilo ohýbání a lákání světla skrze padající ledové krystaly a kapky vody.",
+      "whyItMatters": "Ukazuje, jak světlo interaguje s atmosférou.",
+      "sayIt": "Vědci zachytili vzácné optické úkazy kolem Měsíce v Kanadě.",
+      "recap": "Optické úkazy kolem Měsíce v Manitobě vytvořily ledové krystaly.",
+      "tease": "Podívejte se na další vesmírné snímky.",
+      "publishedAt": "2026-12-28T05:05:00.000Z",
+      "firstSeenAt": "2026-12-28T10:05:06.571Z",
+      "verifiedAt": "2026-12-28T10:05:06.571Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Moon Corona, Halo, and Arcs over Manitoba zachytil optické jevy.",
+          "status": "supported"
+        },
+        {
+          "text": "Úkaz vznikl v Manitobě v Kanadě.",
+          "status": "supported"
+        },
+        {
+          "text": "Světlo se lámalo a ohýbalo přes ledové krystaly.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "science-908b428773",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "Satellites",
+        "Geology",
+        "Rivers"
+      ],
+      "hook": "Údolí řeky Bear River připomíná číslo čtyři",
+      "body": "Údolí řeky Bear River na hranici Utahu a Wyomingu vytváří ostré zákruty ve tvaru číslice čtyři. Satelit Landsat 9 zachytil toto území v září 2026. Sopky v minulosti změnil tok řeky, která se nyní stala nejdelší nepřetržitě tekoucí řekou v Severní Americe bez ústí do oceánu.",
+      "whyItMatters": "Ukazuje, jak geologické síly a sopečná činnost dokážou zásadně přeměnit trasu velkých vodních toků.",
+      "sayIt": "Satelity dokážou zachytit zajímavé přírodní tvary na zemském povrchu.",
+      "recap": "Údolí řeky Bear River tvoří tvar čtyřky kvůli sopečné činnosti.",
+      "tease": "Podívejte se na další zajímavé satelitní snímky.",
+      "publishedAt": "2026-12-28T05:01:00.000Z",
+      "firstSeenAt": "2026-12-28T10:08:20.471Z",
+      "verifiedAt": "2026-12-28T10:08:20.471Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T05:01:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Údolí řeky Bear River připomíná číslo čtyři.",
+          "status": "supported"
+        },
+        {
+          "text": "Sopečné erupce odklonily tok řeky před zhruba 55 tisíci lety.",
+          "status": "supported"
+        },
+        {
+          "text": "Bear River je nejdelší nepřetržitě tekoucí řeka v Severní Americe bez ústí do oceánu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
     {
       "id": "ai-news-2d462cfc1a",
       "type": "text",
