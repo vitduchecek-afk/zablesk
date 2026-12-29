@@ -1,8 +1,355 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T12:58:33.502Z",
+  "generatedAt": "2026-12-29T19:04:41.410Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-6f1a723843",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "zdravotnictvi",
+        "lekari",
+        "stipendia"
+      ],
+      "hook": "Krajská zdravotní láká mediky na stipendium dvě stě tisíc",
+      "body": "Krajská zdravotní nabízí studentům posledního ročníku medicíny stipendium až dvě stě tisíc korun. Podmínkou je tříletý závazek pracovat v nemocnicích v Ústeckém kraji, kde dlouhodobě schází až sto lékařů. Peníze mají pomoci obsadit hlavně interní, plicní, psychiatrická a neurologická oddělení.",
+      "whyItMatters": "Program pomáhá řešit nedostatek lékařů v nemocnicích a zajišťuje dostupnost zdravotní péče pro pacienty v regionu.",
+      "sayIt": "Krajská zdravotní dává medikům v posledním ročníku dvě stě tisíc za slib, že budou tři roky pracovat v jejích nemocnicích.",
+      "recap": "Nemocnice v Ústeckém kraji nabízejí medikům stipendium za závazek práce.",
+      "tease": "Jaké další výhody region studentům nabízí?",
+      "publishedAt": "2026-12-29T18:03:55.000Z",
+      "firstSeenAt": "2026-12-29T19:04:00.251Z",
+      "verifiedAt": "2026-12-29T19:04:00.251Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/ustecky-kraj/nemocnicim-v-usteckem-kraji-chybeji-lekari-krajska-zdravotni-je-zkousi-ziskat-pres-stipendium-380819",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T18:03:55.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Krajská zdravotní nabízí studentům šestého ročníku medicíny stipendium až dvě stě tisíc korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Podmínkou pro získání stipendia je závazek pracovat alespoň tři roky v nemocnicích společnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "V regionu dlouhodobě chybí až sto lékařů a až dvě stě sester.",
+          "status": "supported"
+        },
+        {
+          "text": "Společnost chce penězi podpořit zejména interní, plicní, psychiatrická a neurologická oddělení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-4cfa6d4d62",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "kyberbezpečnost",
+        "Řecko",
+        "útoky"
+      ],
+      "hook": "Řecko čelilo během vánočních svátků sérii kyberútoků",
+      "body": "Během několika dnů zaznamenalo Řecko čtyři útoky na soukromý i veřejný sektor. Zasaženy byly informační systémy zemědělské organizace ELGO-DIMITRA, digitální banka Snappi či supermarkety. Útočníci využívali desetitisíce napadených počítačů a ministr upozornil, že situaci zhoršuje umělá inteligence, která urychluje hledání chyb v zabezpečení.",
+      "whyItMatters": "Útoky ohrožují citlivá data občanů, fungování státních institucí i obchody a ukazují, jak je moderní infrastruktura zranitelná.",
+      "sayIt": "Řecko zasáhla vlna kyberútoků během vánočních svátků.",
+      "recap": "Vánoční kyberútoky v Řecku zasáhly úřady, banku i obchody.",
+      "tease": "Podívej se, jak se bránit podezřelým zprávám.",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "firstSeenAt": "2026-12-29T19:04:03.922Z",
+      "verifiedAt": "2026-12-29T19:04:03.922Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/recko-behem-vanocnich-svatku-celilo-serii-kyberutoku-380818",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T18:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Řecko čelilo během vánočních svátků sérii kyberútoků.",
+          "status": "supported"
+        },
+        {
+          "text": "Země zaznamenala čtyři útoky na soukromý i veřejný sektor během jediného týdne.",
+          "status": "supported"
+        },
+        {
+          "text": "Terčem byla mimo jiné zemědělská organizace ELGO-DIMITRA a digitální banka Snappi.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočníci používali desítky tisíc takzvaných zombie počítačů.",
+          "status": "supported"
+        },
+        {
+          "text": "Umělá inteligence urychluje odhalování slabin ve starších i nových systémech.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-10bcac41e3",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "dinosauři",
+        "věda",
+        "historie"
+      ],
+      "hook": "Dinosaurus Triceratops byl obávaným protivníkem pro dravce",
+      "body": "Švýcarští odborníci podrobně popsali obří exemplář rohatého dinosaura rodu Triceratops. Nové zjištění ukazuje, že tento tvor disponoval úctyhodnými vlastnostmi. Díky tomu mohl představovat velmi těžkého soupeře i pro největší dravé dinosaury své doby.",
+      "whyItMatters": "Pomáhá to lépe pochopit sílu a vztahy mezi pravěkými zvířaty.",
+      "sayIt": "Vědci popsali obřího triceratopse.",
+      "recap": "Vědci zkoumali obřího triceratopse.",
+      "tease": "Přečtěte si o dalších zajímavostech z historie.",
+      "publishedAt": "2026-12-29T17:29:00.000Z",
+      "firstSeenAt": "2026-12-29T19:04:07.678Z",
+      "verifiedAt": "2026-12-29T19:04:07.678Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-utery-29-prosince-380820",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T17:29:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Švýcarští vědci detailně popsali velký exemplář dinosaura triceratopse.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento tvor byl obávaným protivníkem i pro ty největší druhohorní predátory.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-ed2cdef3ae",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "Havana",
+        "Lidská práva",
+        "Političtí vězni"
+      ],
+      "hook": "Americký útok v Havaně vyvolal represe na Kubě",
+      "body": "Po americkém zásahu v havanském přístavu pozatýkal kubánský režim disidenty a tvrdí, že stát je ve válečném stavu. Mezi zadrženými je Manuel Cuesta. Opozičním představitelům jako Berta Solerová a Ángel Moya policie zakázala opustit domovy a odpojila jim internet. Zpřísnily se také podmínky v mnoha věznicích.",
+      "whyItMatters": "Vojenský zásah v cizí zemi může vést k tomu, že místní nedemokratická vláda ještě více omezí svobody svých občanů a zvýší tlak na kritiky režimu.",
+      "sayIt": "Americký útok na Kubu vedl k vlně zatýkání odpůrců režimu.",
+      "recap": "Vláda na Kubě využila útok USA k zatýkání kritiků.",
+      "tease": "Podívejte se na další souvislosti.",
+      "publishedAt": "2026-12-29T17:00:00.000Z",
+      "firstSeenAt": "2026-12-29T19:04:11.717Z",
+      "verifiedAt": "2026-12-29T19:04:11.717Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/kubansky-rezim-utok-usa-vyuzil-k-dalsim-represim-pise-server-diario-de-cuba-380826",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T17:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Kubánský režim využil pondělní americký útok na přístav v Havaně k zatýkání disidentů.",
+          "status": "supported"
+        },
+        {
+          "text": "Režim při výsleších tvrdí, že země je ve válečném stavu.",
+          "status": "supported"
+        },
+        {
+          "text": "Byl zadržen třiašedesátiletý Manuel Cuesta.",
+          "status": "supported"
+        },
+        {
+          "text": "Opoziční aktivisté Berta Solerová a Ángel Moya nesměli opustit domov a přišli o internet.",
+          "status": "supported"
+        },
+        {
+          "text": "V kubánských věznicích byly nahlášeny represe včetně zákazu návštěv a telefonátů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "science-82294b212b",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "hvězdy",
+        "NASA",
+        "astronomie"
+      ],
+      "hook": "Mlhovina Orion A ukazuje zrod nových hvězd",
+      "body": "Snímek z prosince 2026 zachycuje obří oblak plynu a prachu známý jako Orion A. Observatoře Chandra a XMM-Newton odhalily mladé hvězdy, které do okolí vysílají rentgenové záření a silné větry. Vesmírný dalekohled Jamese Webba pak detailně zobrazil strukturu plynu, jenž slouží jako základní materiál pro vznik dalších hvězd.",
+      "whyItMatters": "Pozorování tohoto komplexu umožňuje vědcům lépe pochopit procesy, při kterých se v mezihvězdném prostoru formují nové hvězdné systémy.",
+      "sayIt": "Vesmírné dalekohledy nám odhalily fascinující detaily o tom, jak se v oblacích plynu rodí hvězdy.",
+      "recap": "Nové snímky mlhoviny Orion A ukazují mladé hvězdy a plyn, ze kterého vznikají další generace hvězd.",
+      "publishedAt": "2026-12-29T15:23:02.000Z",
+      "firstSeenAt": "2026-12-29T19:04:41.410Z",
+      "verifiedAt": "2026-12-29T19:04:41.410Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T15:23:02.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Orion A je obří mračno mezihvězdného plynu a prachu.",
+          "status": "supported"
+        },
+        {
+          "text": "Snímek byl zveřejněn 16. prosince 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Mladé hvězdy v mlhovině vysílají rentgenové záření a silné větry.",
+          "status": "supported"
+        },
+        {
+          "text": "Dalekohled Jamese Webba zachytil strukturu plynu jako materiál pro budoucí hvězdy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-0a64d9598d",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "Gemini",
+        "AI",
+        "2026"
+      ],
+      "hook": "Google shrnul své hlavní novinky roku 2026",
+      "body": "Google v roce 2026 představil desítky novinek včetně nových modelů umělé inteligence jako Gemini 3.5 či řady 3.8. Firma také vydala otevřené modely Gemma 4, notebook Googlebook pro umělou inteligenci, telefony Pixel 11 a nové nástroje pro mapy, vyhledávání i kancelářské aplikace.",
+      "whyItMatters": "Ukazuje to, jak rychle se umělá inteligence a nové technologie integrují do každodenních zařízení a služeb, které lidé běžně používají.",
+      "sayIt": "Google během roku 2026 vydal celkem šedesát hlavních oznámení o nových produktech a modelech.",
+      "recap": "Rok 2026 přinesl v Googlu nové modely Gemini, hardware a funkce do aplikací.",
+      "tease": "Co přesně přinesly modely Gemini?",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "firstSeenAt": "2026-12-29T19:03:49.483Z",
+      "verifiedAt": "2026-12-29T19:03:49.483Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "tier": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google v roce 2026 představil nové modely umělé inteligence Gemini.",
+          "status": "supported"
+        },
+        {
+          "text": "Firma uvedla na trh také otevřené modely Gemma 4.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi novinkami byl notebook Googlebook navržený pro umělou inteligenci.",
+          "status": "supported"
+        },
+        {
+          "text": "V průběhu roku se objevila řada Pixel 11.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-5b47fd9501",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Umělá inteligence",
+        "Prosinec 2026"
+      ],
+      "hook": "Google představil nové modely Gemini Helium a Titanium",
+      "body": "Google v prosinci představil nové modely Gemini Helium a Titanium. Helium nabízí vysokou inteligenci s menší spotřebou tokenů a Titanium slouží k odhalování kybernetických zranitelností. Mezi další novinky patří nástroj pro editaci obrázků Nano Banana 3 a hudební model Lyria 4.",
+      "whyItMatters": "Tyto nové modely zlevňují provoz a zvyšují zabezpečení umělé inteligence při každodenním používání.",
+      "sayIt": "Google vydal v prosinci nové modely umělé inteligence.",
+      "recap": "Nové modely od Google přinášejí lepší zabezpečení a efektivitu.",
+      "tease": "Podívejte se na další pokroky v oblasti umělé inteligence.",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "firstSeenAt": "2026-12-29T19:03:56.469Z",
+      "verifiedAt": "2026-12-29T19:03:56.469Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "tier": "official",
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Google představil nové modely Gemini Helium a Titanium.",
+          "status": "supported"
+        },
+        {
+          "text": "Model Helium snižuje spotřebu výstupních tokenů.",
+          "status": "supported"
+        },
+        {
+          "text": "Model Titanium je zaměřen na kybernetickou bezpečnost.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi novinky patří také Nano Banana 3 a Lyria 4.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-787256ad87",
       "type": "text",
