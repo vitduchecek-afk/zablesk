@@ -1,8 +1,925 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T11:46:32.992Z",
+  "generatedAt": "2026-12-29T12:58:33.502Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "history-787256ad87",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "válka",
+        "loď"
+      ],
+      "hook": "Loď HMS Java padla v boji",
+      "body": "Americká loď USS Constitution zajala britské plavidlo HMS Java během tříhodinového střetu u pobřeží Brazílie. Tento ozbrojený střet začali Američané proti Británii a jejím spojencům. Mír dohodnutý v prosinci 1814 vstoupil v platnost v únoru 1815.",
+      "whyItMatters": "Ukazuje to podobu námořních konfliktů v devatenáctém století.",
+      "sayIt": "Věděli jste, že USS Constitution zajala HMS Java za pouhé tři hodiny?",
+      "recap": "HMS Java byla zajata lodí USS Constitution.",
+      "tease": "Chcete vědět víc o mírové smlouvě?",
+      "publishedAt": "2026-12-29T12:55:27.548Z",
+      "firstSeenAt": "2026-12-29T12:55:27.548Z",
+      "verifiedAt": "2026-12-29T12:55:27.548Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/War_of_1812",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Britská loď HMS Java byla zajata americkou lodí USS Constitution.",
+          "status": "supported"
+        },
+        {
+          "text": "Střet trval tři hodiny a odehrál se u břehů Brazílie.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt mezi Spojenými státy a Velkou Británií začal v červnu 1812.",
+          "status": "supported"
+        },
+        {
+          "text": "Mírová smlouva byla ratifikována v únoru 1815.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-0dd55ac5ea",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Texas",
+        "USA",
+        "historie"
+      ],
+      "hook": "Republika Texas se stala americkým státem",
+      "body": "Někdejší samostatný stát v Severní Americe existoval v letech 1836 až 1846. Sousedil s Mexikem, Spojenými státy a dalšími územími. V roce 1845 jej připojily Spojené státy americké jako svůj dvacátý osmý stát.",
+      "whyItMatters": "Tato událost ukončila existenci samostatného státu a rozšířila Spojené státy o nové území.",
+      "sayIt": "Věděli jste, že Texas byl dříve samostatnou republikou?",
+      "recap": "Texas byl samostatným státem, než ho v roce 1845 přijaly USA.",
+      "publishedAt": "2026-12-29T12:55:25.154Z",
+      "firstSeenAt": "2026-12-29T12:55:25.154Z",
+      "verifiedAt": "2026-12-29T12:55:25.154Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_Texas",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Republika Texas byla připojena k USA v roce 1845.",
+          "status": "supported"
+        },
+        {
+          "text": "Texas se stal 28. státem USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Jako suverénní země fungoval Texas od roku 1836 do roku 1846.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e9940bffef",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "lodě",
+        "vojenské námořnictvo"
+      ],
+      "hook": "HMS Warrior vznikla jako reakce na francouzskou loď Gloire",
+      "body": "Britské královské námořnictvo vyslalo na moře válečné plavidlo HMS Warrior s pancéřovaným železným trupem. Stalo se tak kvůli francouzskému obrněnému plavidlu Gloire. Francouzské námořnictvo patří k nejsilnějším na světě, působí po celé planetě a vlastní vlajkovou loď Charles de Gaulle poháněnou jadernou energií.",
+      "whyItMatters": "Soutěž o silnější válečné lodě vedla k zásadním změnám v technologii stavby plavidel.",
+      "sayIt": "Britové museli reagovat na francouzskou válečnou loď.",
+      "recap": "HMS Warrior reagovala na francouzskou Gloire.",
+      "tease": "Chcete vědět víc o jaderných plavidlech?",
+      "publishedAt": "2026-12-29T12:55:17.043Z",
+      "firstSeenAt": "2026-12-29T12:55:17.043Z",
+      "verifiedAt": "2026-12-29T12:55:17.043Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/French_Navy",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1860 britské námořnictvo spustilo HMS Warrior jako odpověď na francouzskou loď Gloire.",
+          "status": "supported"
+        },
+        {
+          "text": "HMS Warrior byla první válečná loď s pancéřovaným železným trupem na světě.",
+          "status": "supported"
+        },
+        {
+          "text": "Francouzské námořnictvo disponuje jadernou letadlovou lodí Charles de Gaulle.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-699b948027",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "nehoda",
+        "vlak"
+      ],
+      "hook": "Most Ashtabula River railroad disaster zničil vlak v Ohaiu",
+      "body": "V roce 1876 se nad řekou v americkém státě Ohio zřítil železniční most, když po něm jela vlaková souprava. Většina vagónů spadla do zamrzlé vody a začala hořet od topidel a lamp. Hasiči odmítli ohně lhát, takže lidé museli zachraňovat zraněné sami. O život přišlo devadesát dva lidí.",
+      "whyItMatters": "Šlo o nejhorší vlakové neštěstí v americké historii devatenáctého století.",
+      "sayIt": "Při havárii mostu v Ohaiu shořela většina cestujících ve vracích.",
+      "recap": "Zřícení mostu v Ohaiu roku 1876 způsobilo obrovskou vlakovou tragédii.",
+      "tease": "Zjistěte více o této historické katastrofě.",
+      "publishedAt": "2026-12-29T12:55:08.157Z",
+      "firstSeenAt": "2026-12-29T12:55:08.157Z",
+      "verifiedAt": "2026-12-29T12:55:08.157Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Most přes řeku Ashtabula v Ohaiu se zřítil v roce 1876.",
+          "status": "supported"
+        },
+        {
+          "text": "Při neštěstí zemřelo devadesát dva lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Vagóny začaly hořet od topidel a lamp.",
+          "status": "supported"
+        },
+        {
+          "text": "Hasiči odmítli plameny uhasit.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-210baa2562",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Siouxové",
+        "USA",
+        "konflikty"
+      ],
+      "hook": "Sioux Wars začaly v roce 1854",
+      "body": "Americká armáda a kmeny Siouxů spolu bojovaly ve druhé polovici devatenáctého století. První velký střet se odehrál u pevnosti Laramie, kde Siouxové usmrcili jednatřicet vojáků. Konflikty vyvrcholily masakrem u Wounded Knee, kde vojenští příslušníci zabili až tři sta příslušníků kmene včetně žen a dětí.",
+      "whyItMatters": "Ukazuje to historii násilných konfliktů mezi americkou armádou a domorodým obyvatelstvem.",
+      "sayIt": "Války se Siouxů trvaly druhou polovinu 19. století.",
+      "recap": "Série konfliktů mezi USA a Siouxy skončila masakrem u Wounded Knee.",
+      "tease": "Jaké další střety se odehrály v americké historii?",
+      "publishedAt": "2026-12-29T12:55:02.277Z",
+      "firstSeenAt": "2026-12-29T12:55:02.277Z",
+      "verifiedAt": "2026-12-29T12:55:02.277Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Sioux_Wars",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sioux Wars byly sérií konfliktů mezi Spojenými státy a Siouxy.",
+          "status": "supported"
+        },
+        {
+          "text": "První konflikt vypukl roku 1854 u pevnosti Laramie.",
+          "status": "supported"
+        },
+        {
+          "text": "Při masakru u Wounded Knee armáda zabila až 300 Lakotů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-f1c0e41f75",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "film",
+        "historie",
+        "Hollywood"
+      ],
+      "hook": "Cecil B. DeMille natočil první film",
+      "body": "Americký tvůrce Cecil B. DeMille zahájil v roce 1913 natáčení vůbec prvního celovečerního filmu v Hollywoodu s názvem The Squaw Man. Během své kariéry od roku 1914 do roku 1958 vytvořil celkem sedm desítek snímků. Patří mezi ně němé i zvukové filmy různých žánrů, které se vyznačovaly velkolepým měřítkem a divadelním podáním.",
+      "whyItMatters": "Cecil B. DeMille zásadně ovlivnil podobu americké kinematografie jako její zakladatelská osobnost a finančně nejúspěšnější režizér a producent.",
+      "sayIt": "Cecil B. DeMille natočil první hollywoodský celovečerní film v roce 1913.",
+      "recap": "Režisér Cecil B. DeMille vytvořil sedm desítek velkolepých filmů.",
+      "tease": "Chcete vědět, jaké žánry točil?",
+      "publishedAt": "2026-12-29T12:54:45.820Z",
+      "firstSeenAt": "2026-12-29T12:54:45.820Z",
+      "verifiedAt": "2026-12-29T12:54:45.820Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Cecil B. DeMille zahájil natáčení prvního hollywoodského celovečerního filmu The Squaw Man v roce 1913.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi lety 1914 a 1958 vytvořil 70 celovečerních filmů.",
+          "status": "supported"
+        },
+        {
+          "text": "Je považován za zakladatelskou osobnost amerického filmu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c637d6095e",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "1aw",
+        "historie",
+        "francie"
+      ],
+      "hook": "Roku 1915 daroval francouzský parlament britské válečné hroby",
+      "body": "Během první světové války, v níž bojovaly koalice Spojenců a Centrálních mocností, schválil francouzský parlament zákon. Ten věnoval půdu obsazenou britskými válečnými hroby jako svobodný dar francouzského lidu. Tento globální konflikt patří k nejtragičtějším v dějinách a vyžádal si miliony obětí.",
+      "whyItMatters": "Ukazuje to tehdejší mezinárodní vztahy a péči o padlé vojáky během velkého globálního konfliktu.",
+      "sayIt": "Francie darovala Britech půdu pro válečné hroby.",
+      "recap": "Roku 1915 darovala Francie půdu pro britské válečné hroby.",
+      "publishedAt": "2026-12-29T12:54:37.591Z",
+      "firstSeenAt": "2026-12-29T12:54:37.591Z",
+      "verifiedAt": "2026-12-29T12:54:37.591Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/World_War_I",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1915 schválil francouzský parlament zákon o britských válečných hrobech.",
+          "status": "supported"
+        },
+        {
+          "text": "Půda byla darována jako svobodný dar francouzského lidu.",
+          "status": "supported"
+        },
+        {
+          "text": "První světová válka byla globálním konfliktem mezi Spojenci a Centrálními mocnostmi.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-b22c8af5a5",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Cina",
+        "vojenska tazeni"
+      ],
+      "hook": "Northern Expedition sjednotila Čínu pod Kuomintangem",
+      "body": "Vojenská akce národní armády skončila roku 1928 ovládnutím celé Číny. Tažení proti regionálním vládcům vedl velitel Čankajšek s cílem zacelit rozštěpení státu po dřívější revoluci. Operace proběhla ve dvou fázích, přičemž tu první provázely vnitřní politické spory a vyloučení komunistů, kvůli nimž velitel dočasně odešel do exilu.",
+      "whyItMatters": "Tato kampaň zásadně změnila politickou mapu Číny a vedla k jejímu sjednocení pod novou vládou.",
+      "sayIt": "Věděl jsi, že sjednocení Číny v roce 1928 provázely ostré vnitřní spory a exil velitele?",
+      "recap": "Vojenská tažení z let 1926 až 1928 sjednotila Čínu pod vedením Kuomintangu.",
+      "publishedAt": "2026-12-29T12:54:31.517Z",
+      "firstSeenAt": "2026-12-29T12:54:31.517Z",
+      "verifiedAt": "2026-12-29T12:54:31.517Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Northern_Expedition",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Northern Expedition skončila roku 1928 úplnou kontrolou nad Čínou.",
+          "status": "supported"
+        },
+        {
+          "text": "Akci vedla národní armáda Kuomintangu proti regionálním vládcům.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem bylo sjednotit rozdrobenou Čínu po revoluci z roku 1911.",
+          "status": "supported"
+        },
+        {
+          "text": "Velitelem tažení byl Čankajšek.",
+          "status": "supported"
+        },
+        {
+          "text": "První fázi provázely politické rozštěpení a odchod Čankajška do exilu v roce 1927.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-1b3e3ba058",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "fyzika",
+        "nobelova-cena",
+        "nanotechnologie"
+      ],
+      "hook": "Richard Feynman předpověděl nanotechnologie již v roce 1959",
+      "body": "Americký fyzik Richard Feynman přednesl v roce 1959 projev, kterým předjal obor nanotechnologií. V roce 1965 obdržel Nobelovu cenu za fyziku za přínos v oblasti kvantové elektrodynamiky. Vytvořil také obrázkový systém pro popis chování částic, dnes známý jako Feynmanovy diagramy.",
+      "whyItMatters": "Jeho myšlenky a diagramy zásadně ovlivnily moderní fyziku a daly vzniknout novým vědním oborům.",
+      "sayIt": "Richard Feynman získal Nobelovu cenu za fyziku a předpověděl nanotechnologie.",
+      "recap": "Fyzik Feynman získal Nobelovu cenu a vymyslel diagramy pro popis částic.",
+      "tease": "Chcete vědět víc o jeho dalších objevech?",
+      "publishedAt": "2026-12-29T12:54:24.319Z",
+      "firstSeenAt": "2026-12-29T12:54:24.319Z",
+      "verifiedAt": "2026-12-29T12:54:24.319Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Richard Feynman přednesl projev předjímající nanotechnologie v roce 1959.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1965 získal Nobelovu cenu za fyziku.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyvinul systém obrázků pro popis částic neboli Feynmanovy diagramy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-6a2b709d8c",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "terorismus",
+        "New York",
+        "atentát"
+      ],
+      "hook": "Při výbuchu na letišti LaGuardia zemřelo jedenáct lidí",
+      "body": "Koncem roku 1975 explodovala nálož u výdeje zavazadel společnosti TWA v New Yorku. Incident si vyžádal jedenáct obětí na životech a desítky těžce zraněných lidí. Pachatelé nebyli dopadeni. Vyšetřovatelé zvažovali chorvatské odpůrce Jugoslávie nebo jugoslávské agenty, čin se však dosud nepodařilo objasnit.",
+      "whyItMatters": "Útok ukazuje na vlnu politického násilí v USA během sedmdesátých let.",
+      "sayIt": "Výbuch na letišti LaGuardia dodnes zůstává bez jasného vysvětlení.",
+      "recap": "Atentát na letišti LaGuardia z roku 1975 zůstává neobjasněný.",
+      "publishedAt": "2026-12-29T12:54:15.592Z",
+      "firstSeenAt": "2026-12-29T12:54:15.592Z",
+      "verifiedAt": "2026-12-29T12:54:15.592Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Koncem roku 1975 explodovala nálož u výdeje zavazadel na letišti LaGuardia v New Yorku.",
+          "status": "supported"
+        },
+        {
+          "text": "Výbuch usmrtil jedenáct lidí a zranil sedmdesát čtyři dalších.",
+          "status": "supported"
+        },
+        {
+          "text": "Zločin zůstává neobjasněný a pachatelé nebyli odhaleni.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi vyšetřovacími verzemi byli odpůrci Jugoslávie nebo jugoslávští agenti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-1568fa0d85",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "letectví",
+        "nehoda",
+        "Jeju Air"
+      ],
+      "hook": "Let Jeju Air 2216 havaroval po srážce s ptáky",
+      "body": "Letoun Boeing 737-800 společnosti Jeju Air směřující z Bangkoku do Jižní Koreje narazil 29. prosince 2024 do hejna ptáků. Motory ztratily tah a podvozek se při přistání nevysunul. Stroj přistál na břiše, vyjel z dráhy a narazil do betonové konstrukce. Nehru nepřežilo 175 cestujících a čtyři členové posádky.",
+      "whyItMatters": "Ukazuje to, jak nebezpečné mohou být srážky ptáků s letadly během přistávání.",
+      "sayIt": "Let Jeju Air 2216 havaroval po střetu s ptáky a přistání bez podvozku.",
+      "recap": "Při havárii letu Jeju Air 2216 zahynulo 179 lidí.",
+      "publishedAt": "2026-12-29T12:54:07.811Z",
+      "firstSeenAt": "2026-12-29T12:54:07.811Z",
+      "verifiedAt": "2026-12-29T12:54:07.811Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Let Jeju Air 2216 havaroval na letišti v Muane.",
+          "status": "supported"
+        },
+        {
+          "text": "Příčinou byla srážka s hejnem ptáků, která způsobila ztrátu tahu motorů.",
+          "status": "supported"
+        },
+        {
+          "text": "Při druhém pokusu o přistání se nevysunul podvozek.",
+          "status": "supported"
+        },
+        {
+          "text": "Stroj přistál na břiše, přejel dráhu a narazil do betonové konstrukce.",
+          "status": "supported"
+        },
+        {
+          "text": "Nehodu nepřežilo 175 cestujících a čtyři členové posádky.",
+          "status": "supported"
+        },
+        {
+          "text": "Dva členové posádky v zadní části letadla přežili se zraněními.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-373bf40672",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "nehoda",
+        "usa",
+        "doprava"
+      ],
+      "hook": "U Ashtabuly se zřítil vlakový most",
+      "body": "V roce 1876 se u amerického města Ashtabula v Ohiu zhroutil most pod vlakem. Neštěstí si vyžádalo přibližně 92 mrtvých a desítky zraněných. Toto místo na břehu Erijského jezera sloužilo jako důležitý uhelný přístav. Během druhé světové války odsud odcházely lodní konvoje s vojenským materiálem. Pamětní deska v přístavu připomíná vysoké ztráty na životech při těchto přepravách.",
+      "whyItMatters": "Ukazuje to, jak selhání dopravní infrastruktury v minulosti vedlo k obrovským ztrátám na životech.",
+      "sayIt": "Věděl jsi, že v roce 1876 spadl u americké Ashtabuly most pod vlakem?",
+      "recap": "Pád mostu v Ashtabule roku 1876 způsobil smrt desítek lidí.",
+      "tease": "Co dalšího se tehdy v dopravě stalo?",
+      "publishedAt": "2026-12-29T12:53:55.925Z",
+      "firstSeenAt": "2026-12-29T12:53:55.925Z",
+      "verifiedAt": "2026-12-29T12:53:55.925Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Ashtabula",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1876 se u Ashtabuly v Ohiu zřítil pod vlakem most.",
+          "status": "supported"
+        },
+        {
+          "text": "Při neštěstí zemřelo asi 92 lidí a 64 jich utrpělo zranění.",
+          "status": "supported"
+        },
+        {
+          "text": "Ashtabula je uhelný přístav u Erijského jezera v USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Za druhé světové války odtud odjížděly konvoje se zásobami vojenského materiálu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-2f3f782160",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "James Joyce",
+        "literatura",
+        "historie"
+      ],
+      "hook": "Román Portrét umělce v jinošských letech vyšel roku 1916",
+      "body": "Irský spisovatel a básník James Augustine Aloysius Joyce sepsal román Portrét umělce v jinošských letech, který byl vydán v roce 1916. Své tvorbou se řadí mezi významné osobnosti moderní literatury.",
+      "whyItMatters": "Ukazuje důležitou postavu a dílo moderní literatury.",
+      "sayIt": "Věděl jsi, že kniha Portrét umělce v jinošských letech vyšla roku 1916?",
+      "recap": "Roku 1916 vyšlo Joyceovo literární dílo Portrét umělce v jinošských letech.",
+      "tease": "Chceš vědět víc o autorovi?",
+      "publishedAt": "2026-12-29T12:53:48.599Z",
+      "firstSeenAt": "2026-12-29T12:53:48.599Z",
+      "verifiedAt": "2026-12-29T12:53:48.599Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/James_Joyce",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Román Portrét umělce v jinošských letech vyšel roku 1916.",
+          "status": "supported"
+        },
+        {
+          "text": "James Augustine Aloysius Joyce byl irský, anglicky píšící romanopisec a básník.",
+          "status": "supported"
+        },
+        {
+          "text": "Autor patří mezi klíčové představitele modernistické literatury.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.27,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-4910daca32",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "druha-svetova-valka",
+        "operace-anthropoid"
+      ],
+      "hook": "Operace Anthropoid vysadila Gabčíka a Kubiše",
+      "body": "V roce 1941 byli Jozef Gabčík a Jan Kubiš vysazeni na území protektorátu v rámci operace Anthropoid. Druhá světová válka probíhala v letech 1939 až 1945 a zapojila se do ní většina států světa. Tento celosvětový boj si vyžádal přes 72 milionů životů.",
+      "whyItMatters": "Ukazuje to významnou událost z období největšího válečného konfliktu v dějinách.",
+      "sayIt": "V roce 1941 přistáli v protektorátu Gabčík s Kubišem.",
+      "recap": "Operace Anthropoid přivedla parašutisty do protektorátu roku 1941.",
+      "publishedAt": "2026-12-29T12:53:41.575Z",
+      "firstSeenAt": "2026-12-29T12:53:41.575Z",
+      "verifiedAt": "2026-12-29T12:53:41.575Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Druh%C3%A1_sv%C4%9Btov%C3%A1_v%C3%A1lka",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1941 byli Jozef Gabčík a Jan Kubiš vysazeni na území protektorátu.",
+          "status": "supported"
+        },
+        {
+          "text": "Operace Anthropoid byla součástí druhé světové války.",
+          "status": "supported"
+        },
+        {
+          "text": "Válka probíhala v letech 1939 až 1945 a zúčastnila se jí většina států.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt měl přes 72 milionů obětí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-56559dbbb3",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Blaník",
+        "CHKO",
+        "příroda"
+      ],
+      "hook": "CHKO Blaník byla vyhlášena jako nejmenší v Česku",
+      "body": "Tato chráněná oblast vznikla na začátku roku 1982 ve Středočeském kraji jižně od Vlašimi. Rozkládá se na ploše čtyřiceti čtverečních kilometrů a jde o nejmenší takové území v zemi. Úřad správy sídlí v Louňovicích pod Blaníkem a Dům přírody leží u Krasovic. Výškově se území odvíjí od toku Blanice až po vrchol Velkého Blaníku.",
+      "whyItMatters": "Ukazuje zajímavost o nejmenší chráněné krajinné oblasti v republice a jejích základních geografických údajích.",
+      "sayIt": "Věděli jste, že Blaník skrývá nejmenší chráněnou krajinnou oblast v Česku?",
+      "recap": "Nejmenší česká CHKO Blaník měří 40 kilometrů čtverečních.",
+      "publishedAt": "2026-12-29T12:53:29.879Z",
+      "firstSeenAt": "2026-12-29T12:53:29.879Z",
+      "verifiedAt": "2026-12-29T12:53:29.879Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Chr%C3%A1n%C4%9Bn%C3%A1_krajinn%C3%A1_oblast_Blan%C3%ADk",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "CHKO Blaník byla vyhlášena na začátku roku 1982.",
+          "status": "supported"
+        },
+        {
+          "text": "Jedná se o nejmenší chráněnou krajinnou oblast v České republice.",
+          "status": "supported"
+        },
+        {
+          "text": "Rozloha území činí 40 km².",
+          "status": "supported"
+        },
+        {
+          "text": "Správa sídlí v Louňovicích pod Blaníkem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-a2bc492ed1",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Oslo",
+        "historie",
+        "Norsko",
+        "dohoda"
+      ],
+      "hook": "V Oslu podepsali dohodu o konci války",
+      "body": "Norské hlavní město Oslo hostilo v roce 1996 podpis dokumentu, který ukončil občanský konflikt v Guatemale. Město leží v jihovýchodní části země u fjordu a představuje největší norské sídlo. V roce 2023 žilo v samotném městě přes sedm set tisíc lidí a celá širší oblast čítala více než milion obyvatel.",
+      "whyItMatters": "Tato událost ukazuje význam hlavního města Norska na mezinárodní diplomatické scéně.",
+      "sayIt": "Věděli jste, že v Oslu byla ukončena guatemalská válka?",
+      "recap": "Oslo bylo v roce 1996 místem podpisu mírové dohody.",
+      "publishedAt": "2026-12-29T12:53:19.309Z",
+      "firstSeenAt": "2026-12-29T12:53:19.309Z",
+      "verifiedAt": "2026-12-29T12:53:19.309Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Oslo",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Oslu byla v roce 1996 podepsána dohoda ukončující guatemalskou občanskou válku.",
+          "status": "supported"
+        },
+        {
+          "text": "Oslo je hlavní město Norska ležící u Oslofjordu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "popculture-9b9ba8e376",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Záporoží",
+        "Ukrajina",
+        "Rusko",
+        "útoky"
+      ],
+      "hook": "Rusové zabíjeli a ničili domy v Záporoží",
+      "body": "Při úterních útokech v Záporoží zahynuli tři lidé a několik dalších utrpělo zranění. Ruské údery zasáhly obytnou čtvrť, firemní areál, čerpací stanici a studentskou kolej, kde zničily dvě patra. Útoky poničily také domy a auta v Dněpropetrovské oblasti a způsobily výpadky elektřiny v devíti oblastech.",
+      "whyItMatters": "Útoky na civilní cíle a infrastrukturu dál zhoršují situaci obyvatel na Ukrajině.",
+      "sayIt": "Rusko v úterý útočilo na Záporoží a další oblasti, zemřeli lidé.",
+      "recap": "Úterní ruské útoky na Ukrajině si vyžádaly oběti a poničily domy i infrastrukturu.",
+      "tease": "Přečtěte si podrobnosti o chystaných příměřích.",
+      "publishedAt": "2026-12-29T12:22:59.000Z",
+      "firstSeenAt": "2026-12-29T12:52:13.886Z",
+      "verifiedAt": "2026-12-29T12:52:13.886Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-zabijeli-v-zaporozi-v-dnepropetrovske-oblasti-ponicili-domy-380813",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T12:22:59.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při úterních útocích v Záporoží zahynuli tři lidé.",
+          "status": "supported"
+        },
+        {
+          "text": "Útoky poničily studentskou kolej, domy a další objekty.",
+          "status": "supported"
+        },
+        {
+          "text": "Bez elektřiny se ocitlo devět ukrajinských oblastí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-308fcb4e45",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "A24",
+        "Google",
+        "AI",
+        "film"
+      ],
+      "hook": "Společnost A24 uzavřela výzkumné partnerství s Googlem kvůli nástrojům umělé inteligence",
+      "body": "Filmová studia a nezávislé společnosti přinesly v roce 2026 širokou škálu žánrů. Společnost A24, známá svými autorskými snímky, si vysloužila kritiku fanoušků kvůli spolupráci s Google DeepMind na vývoji filmařských nástrojů založených na umělé inteligenci.",
+      "whyItMatters": "Rozhodnutí úspěšného nezávislého studia spolupracovat s technologickým gigantem na vývoji umělé inteligence ukazuje, jak se moderní technologie promítají do tradiční tvorby filmů.",
+      "sayIt": "Studio A24 spolupracuje s Googlem na umělé inteligenci pro filmy.",
+      "recap": "Nezávislé studio A24 čelí kritice kvůli partnerství s Googlem v oblasti AI.",
+      "tease": "Co dalšího přinesl filmový rok 2026?",
+      "publishedAt": "2026-12-29T12:00:15.000Z",
+      "firstSeenAt": "2026-12-29T12:52:50.042Z",
+      "verifiedAt": "2026-12-29T12:52:50.042Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "tier": "general",
+          "publishedAt": "2026-12-29T12:00:15.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost A24 uzavřela partnerství s Googlem.",
+          "status": "supported"
+        },
+        {
+          "text": "Partnerství se týká využití DeepMind k vývoji nástrojů pro filmařinu.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento krok vyvolal nevoli mezi fanoušky studia.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-cd103dbeb6",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Sony",
+        "PlayStation",
+        "AI",
+        "soukromí"
+      ],
+      "hook": "Nové pravidla PlayStationu umožňují využít osobní data pro umělou inteligenci",
+      "body": "Společnost Sony upravila podmínky ochrany soukromí u herní sítě PlayStation tak, že může využívat osobní údaje uživatelů k trénování umělé inteligence. Změna platí od září, ale uživatelé dostali upozornění až v prosinci. Mezi využitelná data spadají zprávy, záznamy her, hovory s podporou či chybová hlášení. Hráči nemají možnost tento sběr dat pro umělou inteligenci vypnout.",
+      "whyItMatters": "Hráči přicházejí o kontrolu nad svými soukromými daty, která mohou sloužit k vývoji umělé inteligence bez možnosti vyjádřit nesouhlas.",
+      "sayIt": "Sony začala využívat data z PlayStationu pro trénování umělé inteligence.",
+      "recap": "Nová pravidla PlayStationu umožňují trénovat umělou inteligenci na datech hráčů bez možnosti odmítnutí.",
+      "tease": "Zjistěte, jaká konkrétní data Sony sbírá.",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "firstSeenAt": "2026-12-29T12:53:01.419Z",
+      "verifiedAt": "2026-12-29T12:53:01.419Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "tier": "general",
+          "publishedAt": "2026-12-29T11:37:46.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Sony upravila podmínky ochrany soukromí u PlayStationu pro trénování umělé inteligence.",
+          "status": "supported"
+        },
+        {
+          "text": "Nová pravidla vstoupila v platnost koncem září.",
+          "status": "supported"
+        },
+        {
+          "text": "Uživatelé obdrželi e-mailové upozornění s téměř tříměsíčním zpožděním.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi dotčená data patří textové i hlasové zprávy, herní záznamy či hovory s podporou.",
+          "status": "supported"
+        },
+        {
+          "text": "Uživatelé nemají k dispozici žádnou možnost, jak trénování umělé inteligence ze svých dat zakázat.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-d3e97183c2",
       "type": "text",
@@ -53,25 +970,74 @@
       "lang": "cs"
     },
     {
+      "id": "ai-news-711573dcb6",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "soukromí",
+        "bezpečnost"
+      ],
+      "hook": "Anthropic odstranila modul Umber Finch skenující zařízení",
+      "body": "Společnost Anthropic odstranila z aplikace Claude Desktop utajovaný modul Umber Finch. Tento nástroj bez jasného upozornění shromažďoval data o počítačích uživatelů. Objevila ho kritika, která funkci označovala jako špehovací software. Podle vyjádření firmy šlo o test proti podvodům, jenž probíhal od poloviny prosince na menšině bezplatných i placených účtů. Anthropic test ukončil, kód smazal a ujišťuje, že sebraná data likviduje.",
+      "whyItMatters": "Ukazuje to, jak citlivá je důvěra uživatelů při nahlížení softwaru do jejich soukromých zařízení.",
+      "sayIt": "Anthropic smazal nástroj skenující počítače uživatelů.",
+      "recap": "Modul Umber Finch tajně skenoval počítače, firma ho po vlně kritiky odstranila.",
+      "tease": "Podívej se na další kauzy kolem zabezpečení dat v umělé inteligenci.",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "firstSeenAt": "2026-12-29T12:53:10.420Z",
+      "verifiedAt": "2026-12-29T12:53:10.420Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "tier": "general",
+          "publishedAt": "2026-12-29T11:11:29.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic odstranila z aplikace Claude Desktop modul Umber Finch.",
+          "status": "supported"
+        },
+        {
+          "text": "Modul tajně shromažďoval informace o počítačích uživatelů.",
+          "status": "supported"
+        },
+        {
+          "text": "Firma uvedla, že šlo o test prevence podvodů spuštěný v prosinci.",
+          "status": "supported"
+        },
+        {
+          "text": "Anthropic kód odstranil a přislíbil smazání shromážděných údajů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "popculture-2e396dc6f6",
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "politika",
-        "USA",
         "Kuba",
+        "USA",
         "Donald Trump",
-        "mezinárodní vztahy"
+        "politika"
       ],
-      "hook": "Donald Trump zaútočil na Kubu kvůli údajné hrozbě dronů",
-      "body": "Prezident Trump zdůvodnil útok na Kubu rostoucími schopnostmi tamních dronů a raket, které měly ohrožovat USA. Podle amerických médií však pro toto tvrzení nepředložil přesvědčivé důkazy. Odborníci i členové jeho vlastní administrativy pochybují, že by kubánský arzenál mohl reálně zasáhnout území Spojených států, a útok vnímají spíše jako politickou záminku.",
-      "whyItMatters": "Zpochybnění oficiálních důvodů pro vojenský útok vyvolává otázky o dodržování mezinárodního práva a stabilitě vztahů na západní polokouli.",
-      "sayIt": "Prezident Trump ospravedlňuje útok na Kubu hrozbou, pro kterou chybí jasné důkazy.",
-      "recap": "Útok na Kubu vyvolal pochybnosti o jeho skutečném účelu a ohrozil mezinárodní pravidla.",
-      "tease": "Jaké další politické kroky mohou následovat po tomto kontroverzním rozhodnutí?",
+      "hook": "USA zaútočily na Kubu po selhání tajných jednání",
+      "body": "Spojené státy podnikly útok na Kubu poté, co Havana odmítla přenechat kontrolu nad částmi své ekonomiky a majetkem. Prezident Donald Trump bombardování odůvodnil tvrzením, že ostrov vyvíjí nebezpečné zbraně. Podle médií a představitelů administrativy však chybí důkazy a obranný rozpočet Kuby se rovná ceně jedné stíhačky F-35.",
+      "whyItMatters": "Útok na Kubu vyvolává otázky ohledně dodržování mezinárodního práva a odhaluje sporné kroky americké administrativy motivované politickým oslabením prezidenta.",
+      "sayIt": "Podle médií chybí důkazy o tom, že by Kuba představovala reálnou hrozbu.",
+      "recap": "USA zaútočily na Kubu po krachu tajných ekonomických dohod.",
+      "tease": "Přečtěte si, jaké pozadí měly americké útoky v Havaně.",
       "publishedAt": "2026-12-29T10:31:48.000Z",
       "firstSeenAt": "2026-12-29T11:34:09.080Z",
-      "verifiedAt": "2026-12-29T11:34:09.080Z",
+      "verifiedAt": "2026-12-29T12:58:29.649Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -83,24 +1049,24 @@
       ],
       "claims": [
         {
-          "text": "Donald Trump nařídil útok na Kubu.",
+          "text": "USA zaútočily na Kubu poté, co Havana odmítla požadavky na kontrolu ekonomiky.",
           "status": "supported"
         },
         {
-          "text": "Prezident tvrdil, že Kuba vyvíjí nebezpečné drony a rakety.",
+          "text": "Prezident Donald Trump bombardování zdůvodnil vývojem zbraní hrozících USA.",
           "status": "supported"
         },
         {
-          "text": "Americká média považují důkazy pro toto tvrzení za nedostatečné.",
+          "text": "Americká média a představitelé uvádějí, že pro hrozbu chybí přesvědčivé důkazy.",
           "status": "supported"
         },
         {
-          "text": "Členové Trumpovy administrativy zpochybňují, že Kuba představuje vojenskou hrozbu.",
+          "text": "Obranný rozpočet Kuby odpovídá ceně jedné americké stíhačky F-35.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.8,
+      "wowScore": 0.85,
       "lang": "cs"
     },
     {
@@ -365,6 +1331,154 @@
       "lang": "cs"
     },
     {
+      "id": "popculture-3668fb0174",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "youtuberka",
+        "Mohelnice",
+        "internet"
+      ],
+      "hook": "Vilma Charlotte Zbranková točí videa o Mohelnici",
+      "body": "Devadesátiletá Vilma Charlotte Zbranková z Mohelnice začala točit videa na YouTube rok před svými devadesátými narozeninami. Na svém kanálu již zveřejnila dvaadvacet dílů, ve kterých divákům představuje historii svého města a bere je na výlety do okolí. Navštěvuje parky, zajímavé akce a potkává se s významnými lidmi. Na tvorbě videí spolupracuje se svým vnukem.",
+      "whyItMatters": "Ukazuje, že tvořit videoobsah pro internet mohou i lidé v pokročilém věku a inspirovat tak ostatní.",
+      "sayIt": "Slyšeli jste o devadesátileté youtuberce z Mohelnice?",
+      "recap": "Vilma Zbranková natáčí videa o Mohelnici a jejím okolí.",
+      "tease": "Chcete vědět, kam se vydá v dalším díle?",
+      "publishedAt": "2026-12-29T06:30:00.000Z",
+      "firstSeenAt": "2026-12-29T12:52:26.504Z",
+      "verifiedAt": "2026-12-29T12:52:26.504Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/devadesatileta-youtuberka-provazi-mohelnici-a-okolim-380804",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T06:30:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vilma Charlotte Zbranková z Mohelnice natočila první video na YouTube rok před svými devadesátými narozeninami.",
+          "status": "supported"
+        },
+        {
+          "text": "Na svém kanálu má již dvaadvacet vydaných dílů.",
+          "status": "supported"
+        },
+        {
+          "text": "Ve videích mluví o historii města a ukazuje výlety po okolí.",
+          "status": "supported"
+        },
+        {
+          "text": "Na natáčení spolupracuje se svým vnukem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-a942954375",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Uran",
+        "vesmír",
+        "astronomie"
+      ],
+      "hook": "Vesmírný dalekohled Jamese Webba zachytil planetu Uran",
+      "body": "Snímek ukazuje planetu Uran obklopenou svislými prstenci a devíti z jejích celkem dvaceti devíti měsíců. Většina těchto měsíců nese jména postav ze děl Williama Shakespeara a Alexandera Popea. Pohyb měsíců a planet se řídí třemi Keplerovými zákony, které popisují stálé oběžné dráhy.",
+      "whyItMatters": "Snímky dalekohledu pomáhají lidem lépe poznat uspořádání objektů v naší sluneční soustavě.",
+      "sayIt": "Vědci vyfotografovali Uran a jeho měsíce.",
+      "recap": "Vesmírný dalekohled vyfotografoval Uran, jeho prstence a devět měsíců.",
+      "tease": "Podívejte se na další vesmírné snímky.",
+      "publishedAt": "2026-12-29T05:05:00.000Z",
+      "firstSeenAt": "2026-12-29T12:52:32.817Z",
+      "verifiedAt": "2026-12-29T12:52:32.817Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vesmírný dalekohled Jamese Webba vyfotografoval Uran, jeho prstence a devět měsíců.",
+          "status": "supported"
+        },
+        {
+          "text": "Uran má celkem dvacet devět měsíců.",
+          "status": "supported"
+        },
+        {
+          "text": "Měsíce Uranu jsou pojmenovány po postavách Shakespeara a Alexandera Popea.",
+          "status": "supported"
+        },
+        {
+          "text": "Pohyb měsíců a planet se řídí Keplerovými zákony.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "science-2936d55641",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "Island",
+        "sopka",
+        "satelit"
+      ],
+      "hook": "Láva v oblasti Holuhraun vytvořila tvar trojky",
+      "body": "Okraj islandského ledovce Vatnajökull obtéká ztuhlou lávu ze sopky, která chrlila materiál v letech 2014 a 2015. Satelitní snímek ukazuje toto místo v podobě číslice tři jako součást speciálního silvestrovského odpočítávání. Nová skála z bazaltu zaujímá plochu osmdesáti pěti čtverečních kilometrů a dosahuje hloubky až čtrnáct metrů.",
+      "whyItMatters": "Ukazuje, jak přírodní jevy na Zemi vytvářejí nečekané útvary zachytitelné z vesmíru.",
+      "sayIt": "Satelit zachytil na Islandu lávové pole ve tvaru čísla tři.",
+      "recap": "Láva vytvořila na Islandu tvar trojky.",
+      "tease": "Podívejte se na další čísla z vesmíru.",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "firstSeenAt": "2026-12-29T12:52:37.651Z",
+      "verifiedAt": "2026-12-29T12:52:37.651Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Okraj islandského ledovce Vatnajökull obtéká ztuhlou lávu z erupcí v letech 2014 a 2015.",
+          "status": "supported"
+        },
+        {
+          "text": "Satelitní snímek ukazuje tuto oblast v podobě číslice tři.",
+          "status": "supported"
+        },
+        {
+          "text": "Lávové pole má rozlohu osmdesát pět čtverečních kilometrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Průměrná tloušťka pole se pohybuje od deseti do čtrnácti metrů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
       "id": "tech-02098b1a61",
       "type": "text",
       "topic": "tech",
@@ -618,18 +1732,19 @@
       "tags": [
         "Kuba",
         "USA",
-        "ekonomika",
-        "obchod"
+        "Ekonomika",
+        "Trhy",
+        "Cestování"
       ],
-      "hook": "Útok USA na Kubu nezvedl světové trhy",
-      "body": "Americká armáda zaútočila na Havaně. Světové trhy na to reagovaly klidně, protože ostrov nemá významné suroviny a jeho ekonomický vliv je malý. Do ciziny posílá hlavně tabák, kávu, alkohol a pomeranče. Česko tam dříve vyváželo více, loni byl dovoz v hodnotě sto čtyřiceti milionů korun. Cestovní kanceláře přestaly na ostrov jezdit kvůli nedostatku jídla a paliva.",
-      "whyItMatters": "Ukazuje to, jak ekonomická síla státu ovlivňuje reakci světových trhů na ozbrojené konflikty.",
-      "sayIt": "Americký útok na Kubu neotřásl světovými trhy kvůli slabé ekonomice ostrova.",
-      "recap": "Útok USA na Kubu neovlivnil světové trhy pro slabou ekonomiku.",
-      "tease": "Podívejte se, jaké zboží z Kuby kupujeme nejčastěji.",
+      "hook": "Útok USA na Kubu nezpůsobil otřesy na světových trzích",
+      "body": "Noční americký útok v Havaně neměl velký dopad na globální trhy, protože kubánská ekonomika má malý význam. Americké akcie mírně klesly a cena ropy šla dolů. Kuba nabízí hlavně alkohol, kávu, tabák a pomeranče. Země se nachází v hospodářské a energetické krizi, a proto z ní české cestovní kanceláře stáhly zájezdy.",
+      "whyItMatters": "Ukazuje to, jak události v politice ovlivňují nebo neovlivňují světové finance a cestovní ruch.",
+      "sayIt": "Světové trhy zůstaly po útoku v klidu, protože Kuba má malý ekonomický význam.",
+      "recap": "Útok USA na Kubu neotřásl světovými trhy kvůli malé ekonomické síle země.",
+      "tease": "Podívejte se, jaké zboží z Kuby ještě kupujeme.",
       "publishedAt": "2026-12-28T19:13:00.000Z",
       "firstSeenAt": "2026-12-28T20:41:22.014Z",
-      "verifiedAt": "2026-12-28T20:41:22.014Z",
+      "verifiedAt": "2026-12-29T12:57:20.149Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -641,28 +1756,28 @@
       ],
       "claims": [
         {
-          "text": "Americká armáda podnikla útok v Havaně.",
+          "text": "Útok USA na Kubu nezpůsobil otřesy na světových trzích.",
           "status": "supported"
         },
         {
-          "text": "Světové trhy na útok reagovaly klidně kvůli minimu strategických surovin.",
+          "text": "Ekonomický význam Kuby je z globálního hlediska malý.",
           "status": "supported"
         },
         {
-          "text": "Kuba vyváží hlavně alkohol, pomeranče, kávu a tabák.",
+          "text": "Americké akcie mírně oslabily a cena ropy klesla.",
           "status": "supported"
         },
         {
-          "text": "Česko dovezlo z Kuby zboží za 140 milionů korun.",
+          "text": "Kuba vyváží hlavně alkohol, kávu, tabák a pomeranče.",
           "status": "supported"
         },
         {
-          "text": "Cestovní kanceláře přestaly na Kubu jezdit kvůli chybějícímu zázemí.",
+          "text": "České cestovní kanceláře přestaly na Kubu vozit lidi kvůli krizi v zemi.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.3,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
@@ -916,17 +2031,17 @@
         "Kuba",
         "USA",
         "Donald Trump",
-        "zahraniční politika"
+        "politika"
       ],
-      "hook": "Donald Trump označil Kubu za přímou hrozbu",
-      "body": "Americký prezident Donald Trump oznámil, že Kuba představovala riziko pro Spojené státy a sloužila jako základna nepřátel. Po americkém úderu na ostrov uvedl, že režim vyvíjel zbraně jako drony či rakety. Americká strana nyní prověří původ těchto zbraní. V případě odvety ze strany Kuby hrozí USA dalším útokem.",
-      "whyItMatters": "Vojenský zásah na Kubě a následná vyjednávání ukazují na zásadní posun v americké zahraniční politice a napětí v regionu.",
-      "sayIt": "Spojené státy zaútočily na Kub kvuli údajným zbraním a hrozbám.",
-      "recap": "Donald Trump obvinil Kubu z ohrožení USA a potvrdil vojenský úder.",
-      "tease": "Jak bude pokračovat vyjednávání mezi USA a kubánským vedením?",
+      "hook": "Kuba představovala přímé ohrožení USA, tvrdí Donald Trump",
+      "body": "Americký prezident Donald Trump prohlásil, že Kuba byla základnou pro nepřátele a vyvíjela zbraně jako rakety a drony. Po vojenském úderu na ostrovní stát uvedl, že cíle byly splněny. Kubánský prezident Miguel Díaz-Canel odmítl jednat pod nátlakem a prohlásil, že se Kuba nevzdá.",
+      "whyItMatters": "Vojenský zásah na Kubě a následná politická jednání ovlivňují mezinárodní vztahy a stabilitu v regionu.",
+      "sayIt": "Podle Donalda Trumpa ohrožovala Kuba Spojené státy.",
+      "recap": "Americké útoky na Kubu vyvolaly napětí a protesty tamního režimu.",
+      "tease": "Zjistěte, jak reagují další státy.",
       "publishedAt": "2026-12-28T15:38:37.000Z",
       "firstSeenAt": "2026-12-28T20:42:07.763Z",
-      "verifiedAt": "2026-12-28T20:42:07.763Z",
+      "verifiedAt": "2026-12-29T12:57:34.907Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -938,19 +2053,15 @@
       ],
       "claims": [
         {
-          "text": "Donald Trump tvrdil, že Kuba přímo ohrožovala USA a byla základnou pro nepřátele.",
+          "text": "Donald Trump tvrdí, že Kuba představovala přímé ohrožení Spojených států.",
           "status": "supported"
         },
         {
-          "text": "Americký prezident uvedl, že kubánský režim vyvíjel drony, rakety a torpéda.",
+          "text": "Kubánský režim podle Trumpa vyvíjel drony, rakety a torpéda.",
           "status": "supported"
         },
         {
-          "text": "Podle Trumpa splnily americké útoky vojenské cíle, ale v případě odvety USA zaútočí znovu.",
-          "status": "supported"
-        },
-        {
-          "text": "Marco Rubio hovořil s kubánským vedením o svobodné budoucnosti Kuby.",
+          "text": "Kubánský prezident Miguel Díaz-Canel odmítl vést dialog vynucený nátlakem.",
           "status": "supported"
         }
       ],
@@ -1062,19 +2173,18 @@
       "tags": [
         "Kuba",
         "USA",
-        "Donald Trump",
         "OSN",
-        "mezinárodní právo"
+        "Donald Trump"
       ],
       "hook": "Spojené státy zaútočily na Kubu",
-      "body": "Spojené státy provedly vojenský úder na Kubu, což vyvolalo rozsáhlé mezinárodní reakce. Podle amerického prezidenta Donalda Trumpa byl cílem dronový a raketový program v havanském přístavu. Šéf OSN i řada států útok odsoudili jako porušení mezinárodního práva, zatímco někteří jihoameričtí lídři akci podpořili. Kuba po úderu přerušila diplomatické vztahy s USA.",
-      "whyItMatters": "Vojenský úder na sousední stát bez předchozího schválení Kongresu a v rozporu s mezinárodním právem vyvolává obavy z další eskalace napětí ve světě.",
-      "sayIt": "USA zaútočily na Kubu bez souhlasu Kongresu a OSN.",
-      "recap": "Úder USA na Kubu rozdělil světovou veřejnost a vyvolal obavy z porušení mezinárodního práva.",
-      "tease": "Jak na americký útok reagují světoví lídři?",
+      "body": "Spojené státy provedly vojenský úder na Kubu. Americký prezident Donald Trump uvedl, že cílem bylo zničit zařízení na výrobu dronů v havanském přístavu. Útok vyvolal ostré reakce ve světě. Generální tajemník OSN António Guterres a několik států jej označili za porušení mezinárodního práva, zatímco jiní představitelé akci podpořili.",
+      "whyItMatters": "Vojenský úder na Kubu vyvolává obavy z mezinárodního konfliktu a rozděluje světové lídry v názoru na dodržování práva.",
+      "sayIt": "Spojené státy zaútočily na Kubu, což vyvolalo mezinárodní kritiku.",
+      "recap": "USA zaútočily na Kubu a vyvolaly tím vlnu mezinárodní kritiky.",
+      "tease": "Jak na útok reagovala OSN?",
       "publishedAt": "2026-12-28T14:41:10.000Z",
       "firstSeenAt": "2026-12-29T03:17:56.113Z",
-      "verifiedAt": "2026-12-29T03:17:56.113Z",
+      "verifiedAt": "2026-12-29T12:57:57.666Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -1090,24 +2200,16 @@
           "status": "supported"
         },
         {
-          "text": "Cílem byl dronový a raketový program v havanském přístavu.",
+          "text": "Donald Trump uvedl, že cílem bylo zničit zařízení na výrobu dronů.",
           "status": "supported"
         },
         {
-          "text": "OSN označila útok za porušení mezinárodního práva.",
-          "status": "supported"
-        },
-        {
-          "text": "Kuba přerušila diplomatické vztahy s USA.",
-          "status": "supported"
-        },
-        {
-          "text": "Někteří jihoameričtí prezidenti akci podpořili.",
+          "text": "António Guterres označil útok za porušení mezinárodního práva.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.9,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -1117,18 +2219,18 @@
       "tags": [
         "Praha",
         "policie",
-        "kriminalita",
-        "útoky"
+        "napadení",
+        "kriminalita"
       ],
-      "hook": "Pětice cizinců v Praze brutálně napadala lidi",
-      "body": "Policie stíhá pět mladých cizinců, kteří v centru Prahy bezdůvodně napadali náhodné lidi pro zábavu. Útočníci ve věku sedmnáct až jednadvacet let bili oběti pěstmi a kopali je do hlavy i na zemi. Někteří měli chrániče zubů a útoky si natáčeli na telefon. Skupina skončila ve vazbě a hrozí jim až dvanáct let vězení.",
-      "whyItMatters": "Případ ukazuje na extrémní násilí páchané bezdůvodně pro zábavu a policie prověřuje možnost dalších desítek podobných útoků.",
-      "sayIt": "Slyšels, že v Praze chytili skupinu mladíků, co pro zábavu brutálně mlátili lidi na ulici?",
-      "recap": "Pět mladých cizinců v Praze bezdůvodně napadalo lidi a natáčelo si to.",
-      "tease": "Jak policie odhalila toto brutální násilí?",
+      "hook": "Pětice cizinců v Praze brutálně napadala náhodné lidi",
+      "body": "Policie stíhá pět mladých cizinců za útoky na náhodné lidi v centru Prahy. Skupina ve věku sedmnáct až jednadvacet let bezdůvodně mlátila a kopala své oběti pro zábavu, přičemž některé útoky natáčela na mobil. Útočníci skončili ve vazbě a hrozí jim až dvanáct let vězení za výtržnictví a pokus o těžké ublížení na zdraví.",
+      "whyItMatters": "Případ ukazuje na extrémní bezdůvodné násilí v ulicích, kde pachatelé útočili pro zábavu.",
+      "sayIt": "Policie stíhá pět cizinců za bezdůvodné útoky na náhodné lidi v Praze.",
+      "recap": "Pět cizinců čelí stíhání za brutální útoky v Praze.",
+      "tease": "Kolik dalších podobných útoků policie odhalí?",
       "publishedAt": "2026-12-28T13:32:38.000Z",
       "firstSeenAt": "2026-12-29T03:18:05.344Z",
-      "verifiedAt": "2026-12-29T03:18:05.344Z",
+      "verifiedAt": "2026-12-29T12:58:08.287Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -1140,19 +2242,23 @@
       ],
       "claims": [
         {
-          "text": "Policie stíhá pět cizinců za brutální útoky v Praze.",
+          "text": "Policie začala stíhat pět cizinců za útoky v centru Prahy.",
           "status": "supported"
         },
         {
-          "text": "Útočníci ve věku 17 až 21 let napadali lidi bezdůvodně pro zábavu.",
+          "text": "Skupina napadala náhodně vybrané lidi bez předchozího konfliktu.",
           "status": "supported"
         },
         {
-          "text": "Podezřelí při útocích používali chrániče zubů a natáčeli si je na telefon.",
+          "text": "Podezřelí jsou muži ve věku od 17 do 21 let.",
           "status": "supported"
         },
         {
-          "text": "Skupina skončila ve vazbě a hrozí jim až dvanáct let vězení.",
+          "text": "Útočníci skončili ve vazbě a hrozí jim až dvanáctileté vězení.",
+          "status": "supported"
+        },
+        {
+          "text": "Někteří z útočníků měli při napadení nasazené chrániče zubů a akce si nahrávali.",
           "status": "supported"
         }
       ],
@@ -2134,56 +3240,6 @@
       "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
     },
     {
-      "id": "tech-c312559509",
-      "type": "text",
-      "topic": "tech",
-      "tags": [
-        "AI",
-        "bezpečnost",
-        "kyberbezpečnost",
-        "2026"
-      ],
-      "hook": "Rok 2026 ukázal bezpečnostní slabiny umělé inteligence",
-      "body": "Rok 2026 přinesl zásadní změny v oblasti bezpečnosti a umělé inteligence. Systémy jako asistent Muse od společnosti Meta čelily závažným zranitelnostem, které umožňovaly cizí ovládnutí. Umělá inteligence také pomáhala odhalovat chyby v softwaru, jako v případě Mozilly, ale zároveň umožňovala rychlejší útoky a čelila velké mediální nadsázce.",
-      "whyItMatters": "Ukazuje to, že bezpečnostní systémy umělé inteligence mají vážné trhliny a jejich rychlé nasazování přináší nová rizika pro uživatele i velké firmy.",
-      "sayIt": "Bezpečnostní model je rozbitý.",
-      "recap": "Rok 2026 ukázal, že bezpečnost umělé inteligence má velké mezery, pomáhá útočníkům i obráncům a čelí velké nadsázce.",
-      "tease": "Zjistěte, jak umělá inteligence mění pravidla kybernetické bezpečnosti.",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "firstSeenAt": "2026-12-28T13:28:15.258Z",
-      "verifiedAt": "2026-12-28T13:28:15.258Z",
-      "verification": "UNVERIFIED",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "tier": "general",
-          "publishedAt": "2026-12-28T13:00:38.000Z"
-        }
-      ],
-      "claims": [
-        {
-          "text": "Rok 2026 byl obdobím, kdy umělá inteligence zásadně ovlivnila bezpečnost.",
-          "status": "supported"
-        },
-        {
-          "text": "Asistent Muse od společnosti Meta obsahoval závažnou zranitelnost objevenou Patrickem Wardlem.",
-          "status": "supported"
-        },
-        {
-          "text": "Mozilla využila umělou inteligenci k nalezení 271 chyb ve Firefoxu.",
-          "status": "supported"
-        },
-        {
-          "text": "Některé hrozby spojené s umělou inteligencí byly v médiích silně přehnané.",
-          "status": "supported"
-        }
-      ],
-      "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
-      "lang": "cs"
-    },
-    {
       "id": "ai-news-a996544897",
       "type": "text",
       "topic": "ai-news",
@@ -2285,17 +3341,17 @@
       "tags": [
         "ministerstvo",
         "hospodářství",
-        "vláda",
-        "Česko"
+        "vláda"
       ],
       "hook": "Ministerstvo průmyslu a obchodu se přejmenuje na ministerstvo hospodářství",
-      "body": "Od roku 2027 ponese úřad nový název s cílem podpořit hospodářský růst a soustředit ekonomickou politiku pod jeden úřad. Pod resort již přešly výzkumné aktivity, kosmické programy či cestovní ruch. Kritici krok označují za marketingový tah. Česko už ministerstvo hospodářství mělo v devadesátých letech.",
-      "whyItMatters": "Změna má podle vlády zajistit lepší podmínky pro české podnikatele a zastřešit oblasti od energetiky až po inovace.",
+      "body": "Úřad se od ledna 2027 oficiálně přejmenuje na ministerstvo hospodářství, což má podpořit ekonomický růst a soustředit hospodářskou politiku pod jedno vedení. Ministr Karel Havlíček odmítá, že by šlo o drahý marketing, a poukazuje na nové agendy, jako je věda nebo cestovní ruch. Opozice naopak změnu kritizuje jako pouhou výměnu cedulek.",
+      "whyItMatters": "Změna názvu a zaměření úřadu má přinést lepší koordinaci české ekonomiky od energetiky až po inovace, i když se objevují pochybnosti o reálném dopadu.",
       "sayIt": "Ministerstvo průmyslu a obchodu se změní na ministerstvo hospodářství.",
-      "recap": "Úřad se přejmenuje k 1. lednu 2027 a má lépe koordinovat hospodářský růst.",
+      "recap": "Úřad se v roce 2027 přejmenuje na ministerstvo hospodářství kvůli podpoře růstu.",
+      "tease": "Podívejte se, jaké další změny resort čekají.",
       "publishedAt": "2026-12-28T10:43:12.000Z",
       "firstSeenAt": "2026-12-28T13:27:36.470Z",
-      "verifiedAt": "2026-12-28T13:27:36.470Z",
+      "verifiedAt": "2026-12-29T12:56:54.576Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2307,19 +3363,23 @@
       ],
       "claims": [
         {
-          "text": "Ministerstvo průmyslu a obchodu se přejmenuje na ministerstvo hospodářství k 1. lednu 2027.",
+          "text": "Z ministerstva průmyslu a obchodu se stane ministerstvo hospodářství.",
           "status": "supported"
         },
         {
-          "text": "Cílem je zajistit podmínky pro hospodářský růst a sjednotit hospodářskou politiku.",
+          "text": "Změna začne platit 1. ledna 2027.",
           "status": "supported"
         },
         {
-          "text": "Pod resort se letos přesunuly vědecké aktivity, kosmické programy a turistika.",
+          "text": "Ministr Karel Havlíček uvedl, že cílem je zajistit podmínky pro hospodářský růst.",
           "status": "supported"
         },
         {
-          "text": "Kritici v čele s Lukášem Vlčkem považují změnu za marketingový tah.",
+          "text": "Pod resort se letos přesunuly výzkumné aktivity či turistické programy.",
+          "status": "supported"
+        },
+        {
+          "text": "Bývalý ministr Lukáš Vlček označil krok za marketingový tah a výměnu cedulek.",
           "status": "supported"
         },
         {
@@ -2433,17 +3493,18 @@
       "tags": [
         "Leverkusen",
         "neštěstí",
-        "výbuch",
-        "záchranáři"
+        "záchranáři",
+        "Německo"
       ],
-      "hook": "Čtyřpatrový dům v německém Leverkusenu se zřítil",
-      "body": "V německém Leverkusenu se brzy ráno zřítil obytný dům. Podle úřadů na místě explodovalo neznámé zařízení a trosky zasáhly okolí do vzdálenosti sta metrů. Záchranáři vyprostili jednoho mrtvého a několik lidí se podařilo zachránit, po dalších se stále pátrá.",
-      "whyItMatters": "Tato tragédie ukazuje, jak nebezpečné a ničivé mohou být náhlé exploze v obytných oblastech, které ohrožují lidské životy a vyžadují okamžitý zásah záchranářů.",
-      "sayIt": "V Leverkusenu se zřítil dům po výbuchu.",
-      "recap": "V Leverkusenu explodoval a zřítil se dům.",
+      "hook": "V německém Leverkusenu se zřítil čtyřpatrový dům",
+      "body": "V německém Leverkusenu se po ranním výbuchu zřítil čtyřpatrový bytový dům. Neštěstí si vyžádalo nejméně dva lidé mrtvé a několik zraněných, přičemž záchranáři stále pátrají po pohřešovaných osobách v sutinách. Silná exploze odmrštila trosky až do vzdálenosti sta metrů.",
+      "whyItMatters": "Tato událost ukazuje na tragické následky náhlých explozí v obytných oblastech a mobilizuje rozsáhlé záchranné složky.",
+      "sayIt": "V německém Leverkusenu se zřítil čtyřpatrový dům po silné explozi.",
+      "recap": "Výbuch a zřícení domu v Leverkusenu si vyžádaly oběti.",
+      "tease": "Pátrání v troskách domu stále pokračuje.",
       "publishedAt": "2026-12-28T07:21:52.000Z",
       "firstSeenAt": "2026-12-28T09:54:38.608Z",
-      "verifiedAt": "2026-12-28T09:54:38.608Z",
+      "verifiedAt": "2026-12-29T12:56:32.566Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2455,24 +3516,28 @@
       ],
       "claims": [
         {
-          "text": "V německém Leverkusenu se zřítil čtyřpatrový obytný dům.",
+          "text": "V německém Leverkusenu se zřítil čtyřpatrový bytový dům.",
           "status": "supported"
         },
         {
-          "text": "Záchranáři na místě našli jednoho mrtvého člověka.",
+          "text": "Neštěstí si vyžádalo nejméně dva lidé mrtvé.",
           "status": "supported"
         },
         {
-          "text": "Ministr vnitra potvrdil, že na místě došlo k výbuchu.",
+          "text": "Čtyři lidé utrpěli zranění.",
           "status": "supported"
         },
         {
-          "text": "Trosky domu byly rozmetány až do vzdálenosti sto metrů.",
+          "text": "Výbuch odmrštil trosky až do vzdálenosti sta metrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Záchranáři prohledávají trosky a pátrají po pohřešovaných.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.5,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -2481,18 +3546,20 @@
       "topic": "popculture",
       "tags": [
         "Záporoží",
+        "Rusko",
         "Ukrajina",
-        "útok"
+        "útok",
+        "oběti"
       ],
-      "hook": "Úder na Záporoží zabil nejméně tři lidi",
-      "body": "Při nočním útoku na Záporoží na jihu Ukrajiny zemřeli nejméně tři lidé. Nálet zničil dům, poškodil další budovy a způsobil požár, který záchranáři uhasili. Město leží blízko fronty a čelí častým útokům, kvůli nimž vypadává proud.",
-      "whyItMatters": "Ukazuje to na pokračující nebezpečí pro civilisty v oblastech blízko frontové linie na Ukrajině.",
-      "sayIt": "Při nedávném útoku na Záporoží zemřeli tři lidé.",
-      "recap": "Tři mrtví po útoku na Záporoží.",
-      "tease": "Podívej se na další podrobnosti.",
+      "hook": "Ruský úder na Záporoží zabil nejméně tři lidi",
+      "body": "Při nočním útoku na Záporoží zemřeli nejméně tři lidé a zřítil se dům. Další oběť hlásí Žytomyrská oblast. Útoky zasáhly také Kyjev nebo Oděskou oblast, kde bez elektřiny zůstaly tisíce domácností. Obě strany se přitom dohodly na několika termínech příměří.",
+      "whyItMatters": "Ukazuje to na pokračující útoky na civilní cíle a infrastrukturu během konfliktu.",
+      "sayIt": "V Záporoží zemřeli po ruském útoku tři lidé.",
+      "recap": "Útok na Záporoží si vyžádal nejméně tři lidské životy.",
+      "tease": "Chcete vědět víc o domluvených příměřích?",
       "publishedAt": "2026-12-28T07:07:15.000Z",
       "firstSeenAt": "2026-12-28T09:56:37.173Z",
-      "verifiedAt": "2026-12-28T09:56:37.173Z",
+      "verifiedAt": "2026-12-29T12:56:46.847Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2504,20 +3571,24 @@
       ],
       "claims": [
         {
-          "text": "Při nočním útoku na Záporoží na jihu Ukrajiny zemřeli nejméně tři lidé.",
+          "text": "Při ruském úderu na Záporoží zahynuli nejméně tři lidé.",
           "status": "supported"
         },
         {
-          "text": "Útok zničil jeden dům, poškodil další a vyvolal požár.",
+          "text": "Čtvrtá osoba zemřela při útoku v Žytomyrské oblasti.",
           "status": "supported"
         },
         {
-          "text": "Město leží blízko ruských pozic a čelí častým výpadkům proudu.",
+          "text": "V Oděské oblasti poškodily útoky energetické zařízení a o elektřinu přišly tisíce domácností.",
+          "status": "supported"
+        },
+        {
+          "text": "Strany se domluvily na několika termínech příměří.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.3,
       "lang": "cs"
     },
     {
@@ -3385,14 +4456,14 @@
         "Radomir Saičić"
       ],
       "hook": "Radomir Saičić vyhrál srbské prezidentské volby",
-      "body": "Pětatřicetiletý profesor chemie Radomir Saičić získal v prezidentských volbách v Srbsku podle údajů organizace CRTA 83,7 procenta hlasů. Zvítězil již v prvním kole a jeho výhra byla očekávána, protože nejsilnější opoziční síla volby bojkotovala. Volební účast dosáhla 33,2 procenta.",
-      "whyItMatters": "Volby v Srbsku přinesly změnu v čele státu, když byl zvolen nový prezident Radomir Saičić.",
-      "sayIt": "Radomir Saičić vyhrál srbské prezidentské volby.",
-      "recap": "Radomir Saičić se stal novým srbským prezidentem.",
-      "tease": "Podívejte se na další podrobnosti ze srbské politiky.",
+      "body": "Pětašedesátiletý profesor chemie Radomir Saičić zvítězil v srbských prezidentských volbách se ziskem přes osmdesát procent hlasů. Porazil ministra vnitra Ivicu Dačiče a podnikatele Bogoljuba Kariče. Volební účast dosáhla necelých třiatřiceti procent. Vítězství podpořilo studentské hnutí, které dříve ukončilo režim předchozího prezidenta. Saičić patří ke konzervativním politikům, odmítá protiruské sankce a sousedním zemím nabízí dialog.",
+      "whyItMatters": "Volba nového srbského prezidenta ukazuje proměnu politické scény po nástupu studentského hnutí a ovlivní budoucí vztahy země s Evropskou unií i okolními státy.",
+      "sayIt": "Radomir Saičić se stal novým srbským prezidentem.",
+      "recap": "Srbským prezidentem se stal Radomir Saičić.",
+      "tease": "Přečtěte si, jaké má nový prezident plány v zahraniční politice.",
       "publishedAt": "2026-12-27T20:28:41.000Z",
       "firstSeenAt": "2026-12-28T02:04:07.337Z",
-      "verifiedAt": "2026-12-28T02:04:07.337Z",
+      "verifiedAt": "2026-12-29T12:56:04.954Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3404,20 +4475,32 @@
       ],
       "claims": [
         {
-          "text": "Radomir Saičić vyhrál srbské prezidentské volby.",
+          "text": "Radomir Saičić zvítězil v srbských prezidentských volbách.",
           "status": "supported"
         },
         {
-          "text": "Saičić získal 83,7 procenta hlasů.",
+          "text": "Získal 83,7 procenta hlasů.",
+          "status": "supported"
+        },
+        {
+          "text": "Saičić je 65letý profesor chemie z Bělehradu.",
+          "status": "supported"
+        },
+        {
+          "text": "Ve volbách porazil Ivicu Dačiče a Bogoljuba Kariče.",
           "status": "supported"
         },
         {
           "text": "Volební účast dosáhla 33,2 procenta.",
           "status": "supported"
+        },
+        {
+          "text": "Saičić patří ke konzervativním představitelům.",
+          "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.5,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
