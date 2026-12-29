@@ -1,8 +1,369 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T03:18:38.258Z",
+  "generatedAt": "2026-12-29T11:46:32.992Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-d3e97183c2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Praha",
+        "Žižkovská věž",
+        "laser"
+      ],
+      "hook": "Laser na žižkovské věži v Praze svítí zeleně",
+      "body": "Provozovatel žižkovské věže spustil laserový paprsek v nové zelené barvě namísto dřívější modré. Lidé si dříve stěžovali na rušivé světlo v bytech a vznikla petice za jeho vypnutí. Firma nyní jedná o úpravě intenzity světla a zařízení za špatného počasí ručně vypíná. Odborníci přesto upozorňují na negativní dopady na přírodu.",
+      "whyItMatters": "Ukazuje to, jak se provozovatelé velkých atrakcí snaží reagovat na stížnosti sousedů kvůli rušivému světlu.",
+      "sayIt": "Slyšels, že ten laser na žižkovské věži teď svítí zeleně?",
+      "recap": "Žižkovská věž rozsvítila zelený laser po stížnostech na předchozí modrý.",
+      "tease": "Podívej se na další zajímavé novinky z domova.",
+      "publishedAt": "2026-12-29T11:12:35.000Z",
+      "firstSeenAt": "2026-12-29T11:32:05.433Z",
+      "verifiedAt": "2026-12-29T11:32:05.433Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/hlavni-mesto-praha/misto-modre-zelena-kritizovany-laser-na-prazske-zizkovske-vezi-opet-zacal-svitit-380812",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T11:12:35.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Laser na žižkovské věži v Praze svítí zeleně.",
+          "status": "supported"
+        },
+        {
+          "text": "Provozovatel Oreathea změnil barvu z původní modré na zelenou.",
+          "status": "supported"
+        },
+        {
+          "text": "Obyvatelé si stěžovali na světelný smog a rušení spánku.",
+          "status": "supported"
+        },
+        {
+          "text": "Proti laseru vznikla petice podepsaná tisíci lidmi.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-2e396dc6f6",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "politika",
+        "USA",
+        "Kuba",
+        "Donald Trump",
+        "mezinárodní vztahy"
+      ],
+      "hook": "Donald Trump zaútočil na Kubu kvůli údajné hrozbě dronů",
+      "body": "Prezident Trump zdůvodnil útok na Kubu rostoucími schopnostmi tamních dronů a raket, které měly ohrožovat USA. Podle amerických médií však pro toto tvrzení nepředložil přesvědčivé důkazy. Odborníci i členové jeho vlastní administrativy pochybují, že by kubánský arzenál mohl reálně zasáhnout území Spojených států, a útok vnímají spíše jako politickou záminku.",
+      "whyItMatters": "Zpochybnění oficiálních důvodů pro vojenský útok vyvolává otázky o dodržování mezinárodního práva a stabilitě vztahů na západní polokouli.",
+      "sayIt": "Prezident Trump ospravedlňuje útok na Kubu hrozbou, pro kterou chybí jasné důkazy.",
+      "recap": "Útok na Kubu vyvolal pochybnosti o jeho skutečném účelu a ohrozil mezinárodní pravidla.",
+      "tease": "Jaké další politické kroky mohou následovat po tomto kontroverzním rozhodnutí?",
+      "publishedAt": "2026-12-29T10:31:48.000Z",
+      "firstSeenAt": "2026-12-29T11:34:09.080Z",
+      "verifiedAt": "2026-12-29T11:34:09.080Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/trumpovo-zduvodneni-utoku-na-kubu-neni-presvedcive-pisi-americka-media-380811",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T10:31:48.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Donald Trump nařídil útok na Kubu.",
+          "status": "supported"
+        },
+        {
+          "text": "Prezident tvrdil, že Kuba vyvíjí nebezpečné drony a rakety.",
+          "status": "supported"
+        },
+        {
+          "text": "Americká média považují důkazy pro toto tvrzení za nedostatečné.",
+          "status": "supported"
+        },
+        {
+          "text": "Členové Trumpovy administrativy zpochybňují, že Kuba představuje vojenskou hrozbu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-8c1f186a6d",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "dinosauři",
+        "paleontologie",
+        "triceratops",
+        "tyrannosaurus"
+      ],
+      "hook": "Triceratops Willard vážil až třináct tun",
+      "body": "Švýcarští paleontologové detailně prozkoumali obřího triceratopse přezdívaného Willard. Měřil přes osm metrů a vážil až třináct tun, tedy jako dva sloni afričtí. Podle digitální rekonstrukce kostry bylo zvíře stavěné spíše na sílu a stabilitu než na rychlost. Pro dravce včetně druhu Tyrannosaurus rex tak dospělý triceratops představoval velmi nebezpečného protivníka.",
+      "whyItMatters": "Nová zjištění mění pohled na populárního býložravce a ukazují, že v soubojích pravěkých monster nebyl snadnou kořistí.",
+      "sayIt": "Triceratops Willard vážil třináct tun a byl nebezpečným soupeřem i pro tyranosaura.",
+      "recap": "Triceratops Willard měřil přes osm metrů, vážil třináct tun a byl hrozbou i pro tyranosaura.",
+      "publishedAt": "2026-12-29T10:07:09.000Z",
+      "firstSeenAt": "2026-12-29T11:35:49.995Z",
+      "verifiedAt": "2026-12-29T11:35:49.995Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/veda/triceratops-byl-mozna-i-pro-t-rexe-prilis-velkym-soustem-naznacuje-studie-380807",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T10:07:09.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vědci ve Švýcarsku prozkoumali kostru triceratopse s přezdívkou Willard.",
+          "status": "supported"
+        },
+        {
+          "text": "Triceratops Willard měřil přes osm metrů na délku.",
+          "status": "supported"
+        },
+        {
+          "text": "Hmotnost tohoto triceratopse vědci odhadují až na třináct tun.",
+          "status": "supported"
+        },
+        {
+          "text": "Stavba těla Willarda byla zaměřená na stabilitu a sílu, nikoli na rychlost.",
+          "status": "supported"
+        },
+        {
+          "text": "Dospělý triceratops této velikosti představoval nebezpečného soupeře i pro tyranosaura.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.75,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-6c2ae83fb5",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "historie",
+        "politika"
+      ],
+      "hook": "Kubánci se podle Markéty Křížové tlaku USA nepodřídí",
+      "body": "Podle historičky Markéty Křížové je nepravděpodobné, že by Kubánci podlehli americkému tlaku. Většina obyvatel jiný než revoluční režim nezažila a chybí sjednocená opozice. Spojené státy po revoluci v roce 1959 neuspěly s invazí v Zátoce sviní. Dnes ostrov podle Křížové čelí hrozbě hladomoru i obrovské kojenecké úmrtnosti a americká ekonomická blokáda zemi drtí.",
+      "whyItMatters": "Vztahy mezi Kubou a Spojenými státy ovlivňují životy milionů ostrovanů i mezinárodní politiku v regionu.",
+      "sayIt": "Kubánci mají odpor k USA hluboce zakořeněný a nynější blokáda ostrov uvrhla na pokraj katastrofy.",
+      "recap": "Kuba podle historičky Křížové neustoupí USA, ačkoliv kvůli blokádě čelí humanitární krizi a nedostatku.",
+      "tease": "Proč se Kubánci zřejmě nevzdají americkému nátlaku?",
+      "publishedAt": "2026-12-29T10:01:00.000Z",
+      "firstSeenAt": "2026-12-29T11:38:44.040Z",
+      "verifiedAt": "2026-12-29T11:38:44.040Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/sance-ze-se-kubanci-podridi-usa-je-dost-mala-mini-historicka-380810",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T10:01:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Podle historičky Markéty Křížové je pravděpodobnost podřízení Kubánců Spojeným státům velmi malá.",
+          "status": "supported"
+        },
+        {
+          "text": "Vztahy mezi Kubou a USA se zásadně změnily po kubánské revoluci v roce 1959.",
+          "status": "supported"
+        },
+        {
+          "text": "Na Kubě neexistuje sjednocená opozice, která by mohla převzít moc.",
+          "status": "supported"
+        },
+        {
+          "text": "Invaze v Zátoce sviní v roce 1961 skončila fiaskem a posílila Castrovu kontrolu nad Kubou.",
+          "status": "supported"
+        },
+        {
+          "text": "Kuba se podle Markéty Křížové kvůli americké blokádě nachází na prahu humanitární katastrofy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.65,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-8776da9de3",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Dukovany",
+        "Vysočina",
+        "obchvaty",
+        "doprava"
+      ],
+      "hook": "Silniční obchvaty na Vysočině musí být hotové do roku 2030",
+      "body": "Na Vysočině vzniká několik silničních obchvatů kvůli stavbě nových bloků Jaderné elektrárny Dukovany. Po dokončení tudy budou jezdit nákladní vozy s velkými díly. Například obchvat Slavětic vyjde na 226 milionů a hotový bude za deset měsíců. Nejdražší bude obchvat Třebíče za téměř pět miliard korun, kde se plánuje také tunel.",
+      "whyItMatters": "Nové silnice pomohou zvládnout nápor těžké dopravy před stavbou v elektrárně.",
+      "sayIt": "Všechny obchvaty na Vysočině musí stát do roku 2030.",
+      "recap": "Silnice na Vysočině se staví kvůli nadrozměrným nákladům pro Dukovany.",
+      "tease": "Kolik miliard stojí největší obchvat?",
+      "publishedAt": "2026-12-29T09:03:08.000Z",
+      "firstSeenAt": "2026-12-29T11:43:39.246Z",
+      "verifiedAt": "2026-12-29T11:43:39.246Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/kraj-vysocina/obchvaty-na-vysocine-kvuli-dukovanum-musi-byt-hotove-do-par-let-380801",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T09:03:08.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Silniční obchvaty na Vysočině musí být hotové do roku 2030.",
+          "status": "supported"
+        },
+        {
+          "text": "Stavby souvisejí se zahájením stavby nových bloků Jaderné elektrárny Dukovany.",
+          "status": "supported"
+        },
+        {
+          "text": "Obchvat Slavětic bude stát 226 milionů korun bez DPH a potrvá deset měsíců.",
+          "status": "supported"
+        },
+        {
+          "text": "Nejnákladnější obchvat Třebíče bude stát téměř pět miliard korun.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-eb274f1d4b",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "drony",
+        "Kuba",
+        "USA",
+        "Havana"
+      ],
+      "hook": "Kubánské drony z amerických fotek nevypadají moc sofistikovaně",
+      "body": "Spojené státy zveřejnily snímky kubánských dronů po útoku na Havanu. Odborníci uvedli, že tato malá zařízení nepůsobí pokročile a jejich dolet stačí maximálně na sto kilometrů. Do USA tak samy nedoletí, ale v rukou armády mohou představovat nebezpečí.",
+      "whyItMatters": "Ukazuje to, že i jednoduché bezpilotní stroje mohou v konfliktech sloužit jako nebezpečné zbraně.",
+      "sayIt": "Kubánské drony z USA mají malý dolet.",
+      "recap": "Odborníci považují ukázané kubánské bezpilotní prostředky za málo pokročilé.",
+      "tease": "Přečtěte si, co dalšího experti zjistili o těchto strojích.",
+      "publishedAt": "2026-12-29T08:40:16.000Z",
+      "firstSeenAt": "2026-12-29T11:44:24.629Z",
+      "verifiedAt": "2026-12-29T11:44:24.629Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/kubanske-drony-ukazane-usa-nevypadaji-moc-sofistikovane-mini-experti-380809",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T08:40:16.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spojené státy ukázaly fotografie kubánských dronů.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle expertů nevypadají tyto drony moc sofistikovaně.",
+          "status": "supported"
+        },
+        {
+          "text": "Drony mají dolet maximálně sto kilometrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Nejkratší vzdálenost mezi Kubou a USA je 145 kilometrů.",
+          "status": "supported"
+        },
+        {
+          "text": "I jednoduchý dron se může stát ničivou zbraní.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-f18a6b67d3",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "ptáci",
+        "Estonsko",
+        "příroda",
+        "zahrada"
+      ],
+      "hook": "Zimní přikrmování ptáků v Estonsku roste",
+      "body": "Estonsko zažívá rozmach v přikrmování ptáků během chladných měsíců. Podle prodejců se odbyt krmiva za deset let znásobil a závisí hlavně na mrazu a sněhu. Lidé zkouší novinky jako sušené červy, ale základem zůstává slunečnice a lůj. Pozorovatelé ptactva si vedou záznamy a snaží se chránit místní druhy.",
+      "whyItMatters": "Péče o ptactvo v zimě pomáhá zahradníkům, protože opeřenci v létě hubí škůdce na pozemcích.",
+      "sayIt": "Sledujete zimní ptactvo na zahradě?",
+      "recap": "V Estonsku stoupá obliba zimního krmení ptáků a prodeje krmiva.",
+      "tease": "Zjistěte, jaké nové druhy krmiva se objevují na estonském trhu.",
+      "publishedAt": "2026-12-29T07:00:00.000Z",
+      "firstSeenAt": "2026-12-29T11:46:32.992Z",
+      "verifiedAt": "2026-12-29T11:46:32.992Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/zimni-prikrmovani-ptaku-je-v-estonsku-cim-dal-beznejsi-380795",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T07:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Přikrmování ptáků na zahradě je mezi Estonci stále oblíbenější.",
+          "status": "supported"
+        },
+        {
+          "text": "Společnosti Baltic Agro se prodej krmiva za posledních deset let zvýšil na desetinásobek.",
+          "status": "supported"
+        },
+        {
+          "text": "Novým trendem na trhu jsou sušení mouční červi.",
+          "status": "supported"
+        },
+        {
+          "text": "Kivistikovi zaznamenali letos už téměř sedmdesát druhů ptáků.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
     {
       "id": "tech-02098b1a61",
       "type": "text",
