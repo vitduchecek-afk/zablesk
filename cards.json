@@ -1,8 +1,205 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T20:42:07.763Z",
+  "generatedAt": "2026-12-29T03:18:38.258Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "tech-02098b1a61",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Claude",
+        "bezpečnost",
+        "soukromí"
+      ],
+      "hook": "Claude Desktop odstranil test proti podvodům",
+      "body": "Tvůrci aplikace Claude Desktop ukončili a odstranili bezpečnostní test zaměřený na odhalování podvodných účtů. Test probíhal v prosinci na méně než deseti procentech osobních účtů a nezjišťoval obsah chatů ani dokumentů. Veškerá sesbíraná data jsou mazána a uživatelé si mohou aplikaci aktualizovat pro odstranění zbývajícího kódu.",
+      "whyItMatters": "Ukazuje, jak firmy reagují na obavy uživatelů ohledně soukromí a sběru dat.",
+      "sayIt": "Claude odstranil test proti podvodům a maže sesbíraná data.",
+      "recap": "Aplikace Claude Desktop odstranila bezpečnostní test a maže sesbíraná data.",
+      "tease": "Podívejte se na další novinky ze světa technologií.",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "firstSeenAt": "2026-12-29T03:18:23.472Z",
+      "verifiedAt": "2026-12-29T03:18:23.472Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "tier": "general",
+          "publishedAt": "2026-12-29T01:18:53.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Claude Desktop odstranil nedávný test proti podvodům.",
+          "status": "supported"
+        },
+        {
+          "text": "Test běžel na méně než deseti procentech osobních účtů v prosinci.",
+          "status": "supported"
+        },
+        {
+          "text": "Nástroj nečetl konverzace ani dokumenty uživatelů.",
+          "status": "supported"
+        },
+        {
+          "text": "Všechna data sesbíraná během testu jsou mazána.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-cdf327fc9e",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Polymarket",
+        "Kuba",
+        "predikční trhy",
+        "kryptoměny"
+      ],
+      "hook": "Nové účty na Polymarketu ztrojnásobily sázky před útokem na Kubu",
+      "body": "Před oznámením útoku amerických sil blízko Havany vyskočil podíl zcela nových účtů nakupujících možnost ANO na Polymarketu na 32,5 procenta. Během klidné nedělní noci tito nováčci vložili přes šest tisíc dolarů, zatímco běžní obchodníci spíše ustupovali. Údaje z blockchainu a veřejných můstků však neprokázaly jednoznačného vlastníka ani totožnost sázejících.",
+      "whyItMatters": "Ukazuje to, jak lze v reálném čase sledovat nezvyklou aktivitu na predikčních trzích před významnými geopolitickými událostmi.",
+      "sayIt": "Před útokem na Kubu prudce vzrostl počet nových účtů sázejících na tuto událost.",
+      "recap": "Nové účty na Polymarketu neobvykle posílily před útokem na Kubu.",
+      "tease": "Podívejte se na další zajímavosti ze světa technologií a dat.",
+      "publishedAt": "2026-12-28T22:35:04.000Z",
+      "firstSeenAt": "2026-12-29T03:18:32.097Z",
+      "verifiedAt": "2026-12-29T03:18:32.097Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
+          "tier": "general",
+          "publishedAt": "2026-12-28T22:35:04.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nové účty na Polymarketu ztrojnásobily sázky před útokem na Kubu.",
+          "status": "supported"
+        },
+        {
+          "text": "Podíl nových účtů nakupujících ANO vzrostl na 32,5 procenta.",
+          "status": "supported"
+        },
+        {
+          "text": "Nováčci vložili přes šest tisíc dolarů během klidné nedělní noci.",
+          "status": "supported"
+        },
+        {
+          "text": "Data neprokázala propojení do jedné ruky ani totožnost sázejících.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-1d959f6487",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "energetika",
+        "uhli",
+        "usa"
+      ],
+      "hook": "Využití uhlí v USA kleslo o šest procent",
+      "body": "Zpráva úřadu pro energetické informace ukazuje, že spotřeba elektřiny v USA vzrostla o tři procenta. Ačkoliv vláda slibovala podporu uhlí, jeho podíl klesl na patnáct procent. Růst poptávky pokryly hlavně solární zdroje, zemní plyn a větrná energie.",
+      "whyItMatters": "Ukazuje to, jak se reálný energetický trh vyvíjí navzdory politickým snahám o záchranu konkrétního odvětví.",
+      "sayIt": "Využití uhlí v USA navzdory vládním snahám kleslo.",
+      "recap": "Uhlí v USA klesá, zatímco solární energie a plyn rostou.",
+      "publishedAt": "2026-12-28T21:06:04.000Z",
+      "firstSeenAt": "2026-12-29T03:18:38.258Z",
+      "verifiedAt": "2026-12-29T03:18:38.258Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "tier": "general",
+          "publishedAt": "2026-12-28T21:06:04.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spotřeba elektřiny v USA vzrostla o tři procenta.",
+          "status": "supported"
+        },
+        {
+          "text": "Využití uhlí kleslo o více než šest procent.",
+          "status": "supported"
+        },
+        {
+          "text": "Uhlí nyní tvoří patnáct procent celkové výroby elektřiny.",
+          "status": "supported"
+        },
+        {
+          "text": "Solární energie a zemní plyn výrazně rostly.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "science-2cc2989901",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Artemis Accords",
+        "NASA",
+        "Měsíc",
+        "vesmír"
+      ],
+      "hook": "Artemis Accords získaly do konce roku 2026 celkem 79 členů",
+      "body": "Do programu Artemis Accords pro bezpečný a mírový průzkum vesmíru se do konce roku 2026 zapojilo 79 států. Kazachstán se stal členem v prosinci. Partneři spolupracují na sdílení vědeckých dat, technických standardech a úklidu vesmírného odpadu kolem Měsíce. Čtyři malé družice od partnerských zemí odstartovaly na palubě mise Artemis II.",
+      "whyItMatters": "Dohoda spojuje většinu zemí, které se účastní vesmírného výzkumu, a nastavuje pravidla pro spolupráci na Měsíci.",
+      "sayIt": "Kolik států už podepsalo dohodu Artemis Accords pro výzkum vesmíru?",
+      "recap": "Dohoda Artemis Accords sdružuje 79 států spolupracujících na průzkumu Měsíce.",
+      "tease": "Chcete vědět, jaké další státy se připojí?",
+      "publishedAt": "2026-12-28T20:58:44.000Z",
+      "firstSeenAt": "2026-12-29T03:17:19.541Z",
+      "verifiedAt": "2026-12-29T03:17:19.541Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T20:58:44.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Artemis Accords dosáhly do konce roku 2026 počtu 79 členských států.",
+          "status": "supported"
+        },
+        {
+          "text": "Kazachstán podepsal dohodu v prosinci 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Čtyři malé družice ze zemí signatářů letěly při misi Artemis II.",
+          "status": "supported"
+        },
+        {
+          "text": "Partneři řeší sdílení dat, technické standardy a úklid odpadu kolem Měsíce.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "popculture-ec5c4789fe",
       "type": "text",
@@ -393,6 +590,208 @@
         },
         {
           "text": "Marco Rubio hovořil s kubánským vedením o svobodné budoucnosti Kuby.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-cef15e19a6",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "satelity",
+        "vesmírný výzkum"
+      ],
+      "hook": "CSDA Program prověřuje data z komerčních družic",
+      "body": "Program CSDA od NASA posuzuje data od komerčních dodavatelů, aby rozšířil sledování planety. Odborníci testují přístupnost, kvalitu materiálů i přesnost měření. Spolupráce s Evropskou vesmírnou agenturou zajišťuje jednotná pravidla pro ověřování satelitních záběrů a měření.",
+      "whyItMatters": "Díky přísnému testování mohou vědci bez obav využívat komerční družicová data pro výzkum Země.",
+      "sayIt": "Jak NASA prověřuje data z komerčních satelitů?",
+      "recap": "Program CSDA testuje komerční družicová data pomocí přísných postupů s Evropskou vesmírnou agenturou.",
+      "tease": "Chcete vědět, jaké typy dat program zkoumá?",
+      "publishedAt": "2026-12-28T15:25:51.000Z",
+      "firstSeenAt": "2026-12-29T03:17:31.232Z",
+      "verifiedAt": "2026-12-29T03:17:31.232Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T15:25:51.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Program CSDA posuzuje data od komerčních dodavatelů.",
+          "status": "supported"
+        },
+        {
+          "text": "Odborníci testují přístupnost, kvalitu materiálů i přesnost měření.",
+          "status": "supported"
+        },
+        {
+          "text": "Spolupráce s Evropskou vesmírnou agenturou zajišťuje jednotná pravidla pro ověřování.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "science-8d750b2669",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "hvězdy",
+        "teleskop"
+      ],
+      "hook": "Vesmírný teleskop Jamese Webba zachytil hvězdokupu NGC 602",
+      "body": "Hvězdokupa NGC 602 se nachází v galaxii Malý Magellanův oblak. Vědci zjistili, že tato oblast začala tvořit nové hvězdy před osmi miliony let. Tehdy do sebe narazily dvě vrstvy plynného vodíku. První stálice zde se rozsvítily před čtyřmi až pěti miliony let a další vlna nově vzniklých hvězd následovala před dvěma miliony let.",
+      "whyItMatters": "Snímek ukazuje detaily o tom, jak se v dalekém vesmíru rodí nové stálice.",
+      "sayIt": "Vědci zjistili, jak vznikaly hvězdy v oblasti NGC 602.",
+      "recap": "Teleskop Jamese Webba ukázal zrod hvězd v NGC 602.",
+      "publishedAt": "2026-12-28T15:13:01.000Z",
+      "firstSeenAt": "2026-12-29T03:17:39.010Z",
+      "verifiedAt": "2026-12-29T03:17:39.010Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T15:13:01.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vesmírný teleskop Jamese Webba zachytil hvězdokupu NGC 602.",
+          "status": "supported"
+        },
+        {
+          "text": "Hvězdokupa leží v Malém Magellanově oblaku.",
+          "status": "supported"
+        },
+        {
+          "text": "Tvorba hvězd začala před osmi miliony let po nárazu dvou vrstev vodíku.",
+          "status": "supported"
+        },
+        {
+          "text": "První hvězdy se rozsvítily před 4 až 5 miliony let.",
+          "status": "supported"
+        },
+        {
+          "text": "Další vlna nových hvězd vznikla před dvěma miliony let.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-b395545f11",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "Donald Trump",
+        "OSN",
+        "mezinárodní právo"
+      ],
+      "hook": "Spojené státy zaútočily na Kubu",
+      "body": "Spojené státy provedly vojenský úder na Kubu, což vyvolalo rozsáhlé mezinárodní reakce. Podle amerického prezidenta Donalda Trumpa byl cílem dronový a raketový program v havanském přístavu. Šéf OSN i řada států útok odsoudili jako porušení mezinárodního práva, zatímco někteří jihoameričtí lídři akci podpořili. Kuba po úderu přerušila diplomatické vztahy s USA.",
+      "whyItMatters": "Vojenský úder na sousední stát bez předchozího schválení Kongresu a v rozporu s mezinárodním právem vyvolává obavy z další eskalace napětí ve světě.",
+      "sayIt": "USA zaútočily na Kubu bez souhlasu Kongresu a OSN.",
+      "recap": "Úder USA na Kubu rozdělil světovou veřejnost a vyvolal obavy z porušení mezinárodního práva.",
+      "tease": "Jak na americký útok reagují světoví lídři?",
+      "publishedAt": "2026-12-28T14:41:10.000Z",
+      "firstSeenAt": "2026-12-29T03:17:56.113Z",
+      "verifiedAt": "2026-12-29T03:17:56.113Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/politici-reaguji-na-uder-usa-na-kubu-podle-schumera-trump-utok-nekonzultoval-s-kongresem-380794",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T14:41:10.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spojené státy provedly vojenský úder na Kubu.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem byl dronový a raketový program v havanském přístavu.",
+          "status": "supported"
+        },
+        {
+          "text": "OSN označila útok za porušení mezinárodního práva.",
+          "status": "supported"
+        },
+        {
+          "text": "Kuba přerušila diplomatické vztahy s USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Někteří jihoameričtí prezidenti akci podpořili.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.9,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-49c67ee567",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Praha",
+        "policie",
+        "kriminalita",
+        "útoky"
+      ],
+      "hook": "Pětice cizinců v Praze brutálně napadala lidi",
+      "body": "Policie stíhá pět mladých cizinců, kteří v centru Prahy bezdůvodně napadali náhodné lidi pro zábavu. Útočníci ve věku sedmnáct až jednadvacet let bili oběti pěstmi a kopali je do hlavy i na zemi. Někteří měli chrániče zubů a útoky si natáčeli na telefon. Skupina skončila ve vazbě a hrozí jim až dvanáct let vězení.",
+      "whyItMatters": "Případ ukazuje na extrémní násilí páchané bezdůvodně pro zábavu a policie prověřuje možnost dalších desítek podobných útoků.",
+      "sayIt": "Slyšels, že v Praze chytili skupinu mladíků, co pro zábavu brutálně mlátili lidi na ulici?",
+      "recap": "Pět mladých cizinců v Praze bezdůvodně napadalo lidi a natáčelo si to.",
+      "tease": "Jak policie odhalila toto brutální násilí?",
+      "publishedAt": "2026-12-28T13:32:38.000Z",
+      "firstSeenAt": "2026-12-29T03:18:05.344Z",
+      "verifiedAt": "2026-12-29T03:18:05.344Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/hlavni-mesto-praha/skupina-v-praze-ktera-podle-policie-brutalne-napadala-nahodne-lidi-skoncila-ve-vazbe-380793",
+          "tier": "trusted",
+          "publishedAt": "2026-12-28T13:32:38.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Policie stíhá pět cizinců za brutální útoky v Praze.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočníci ve věku 17 až 21 let napadali lidi bezdůvodně pro zábavu.",
+          "status": "supported"
+        },
+        {
+          "text": "Podezřelí při útocích používali chrániče zubů a natáčeli si je na telefon.",
+          "status": "supported"
+        },
+        {
+          "text": "Skupina skončila ve vazbě a hrozí jim až dvanáct let vězení.",
           "status": "supported"
         }
       ],
