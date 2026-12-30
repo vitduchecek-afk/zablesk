@@ -1,8 +1,314 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:18:51.213Z",
+  "generatedAt": "2026-12-30T15:31:18.983Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-5f0dde218d",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "špionáž",
+        "soud",
+        "Čína"
+      ],
+      "hook": "Jang I-ming napadl verdikt soudu",
+      "body": "Čínský občan obviněný ze špionáže podal odvolání proti rozhodnutí pražského městského soudu. Přestože jej soud zprostil viny, muž nesouhlasí s verdiktem a případ tak míří k dalšímu řešení. Jedná se o vůbec prvního člověka stíhaného v Česku za práci pro cizí moc. Obžalovaný dříve působil pod novinářskou akreditací a vinu odmítá.",
+      "whyItMatters": "Jde o historicky první případ tohoto typu v České republice, kde je řešena problematika práce pro cizí zpravodajské služby.",
+      "sayIt": "Muž obviněný ze špionáže se odvolal proti vlastnímu zproštění viny.",
+      "recap": "Jang I-ming se odvolal proti rozhodnutí soudu.",
+      "publishedAt": "2026-12-30T15:19:02.000Z",
+      "firstSeenAt": "2026-12-30T15:30:01.784Z",
+      "verifiedAt": "2026-12-30T15:30:01.784Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cinsky-obcan-ktereho-soud-zprostil-obzaloby-ze-spionaze-se-proti-verdiktu-odvolal-380844",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T15:19:02.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Jang I-ming se odvolal proti rozsudku.",
+          "status": "supported"
+        },
+        {
+          "text": "Pražský městský soud muže dříve zprostil obžaloby ze špionáže.",
+          "status": "supported"
+        },
+        {
+          "text": "Jang I-ming je prvním člověkem stíhaným v Česku za neoprávněnou činnost pro cizí moc.",
+          "status": "supported"
+        },
+        {
+          "text": "Obžalovaný vinu odmítá a v Česku se vydával za novináře.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-cbb9f8e25f",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Google",
+        "Gemini",
+        "FBI",
+        "kyberbezpečnost"
+      ],
+      "hook": "FBI vyšetřuje krádež kódu modelů Gemini od Google",
+      "body": "Hackeři napadli cloudové testovací prostředí a získali kopie kódu modelů Gemini 4 Hydrogen a Gemini 4 Carbon. Útok se stal o vánočních svátcích. Útočník využil přihlašovací údaje zaměstnance Googlu. Bezpečnostní týmy přístup zablokovaly a podle firmy nedošlo k úniku uživatelských dat ani k pozměnění modelů.",
+      "whyItMatters": "Ukazuje to na zranitelnost moderních systémů umělé inteligence a riziko krádeží klíčových technologií, což řeší i Federální úřad pro vyšetřování.",
+      "sayIt": "Fbi vyšetřuje kybernetický útok na Google, při kterém byly ukradeny kódy modelů Gemini.",
+      "recap": "FBI prověřuje krádež kódu modelů Gemini 4 Hydrogen a Carbon z Googlu.",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "firstSeenAt": "2026-12-30T15:30:45.203Z",
+      "verifiedAt": "2026-12-30T15:30:45.203Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "tier": "general",
+          "publishedAt": "2026-12-30T14:28:47.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "FBI vyšetřuje kybernetický útok proti Googlu.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok umožnil hackerům ukrást kód ze dvou modelů Gemini.",
+          "status": "supported"
+        },
+        {
+          "text": "Napadeny byly modely Gemini 4 Hydrogen a Gemini 4 Carbon.",
+          "status": "supported"
+        },
+        {
+          "text": "Incident se stal 24. a 25. prosince.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočník pronikl do testovacího prostředí pomocí přihlašovacích údajů zaměstnance.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle Googlu nedošlo k úniku zákaznických dat ani k zásahu do modelů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-df73696938",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "kyberbezpečnost",
+        "banky",
+        "Evropa",
+        "umělá inteligence"
+      ],
+      "hook": "Banky v Evropě omezují služby kvůli kyberútokům",
+      "body": "Několik evropských finančních ústavů omezilo on-line služby kvůli nárůstu kybernetických útoků, které hackeři provádějí snáze s pomocí umělé inteligence. Problémy hlásí Belgie, Nizozemsko, Francie, Německo a Malta. Útoky zasáhly i české banky a společnosti, přičemž v J&T Bance hackeři odčerpali peníze z účtů klientů a způsobili škodu asi 32 milionů korun.",
+      "whyItMatters": "Rozsáhlá vlna kybernetických útoků v Evropě ohrožuje provoz bank a bezpečnost klientských dat, což nutí instituce k preventivním odstávkám systémů.",
+      "sayIt": "Evropské banky omezují kvůli kyberhrozbám služby a čelí útokům usnadněným umělou inteligencí.",
+      "recap": "Evropské banky čelí vlně kyberútoků a omezují on-line služby.",
+      "tease": "Podívejte se, jaké další instituce musely kvůli útokům posílit svou obranu.",
+      "publishedAt": "2026-12-30T14:24:36.000Z",
+      "firstSeenAt": "2026-12-30T15:30:16.478Z",
+      "verifiedAt": "2026-12-30T15:30:16.478Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T14:24:36.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby.",
+          "status": "supported"
+        },
+        {
+          "text": "Kybernetické útoky usnadňuje dostupné využívání umělé inteligence.",
+          "status": "supported"
+        },
+        {
+          "text": "Francie čelí bezprecedentní vlně kybernetických útoků.",
+          "status": "supported"
+        },
+        {
+          "text": "Německá Hanseatic Bank zaznamenala narušení kybernetické bezpečnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "On-line služby Bank of Valletta zůstávají třetím dnem nedostupné.",
+          "status": "supported"
+        },
+        {
+          "text": "S kybernetickými útoky se v uplynulých dnech potýkaly i banky v České republice.",
+          "status": "supported"
+        },
+        {
+          "text": "Při útoku na J&T Banku hackeři odčerpali část prostředků a vznikla škoda asi 32 milionů korun.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-6d0d7a2854",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "politika",
+        "podcast"
+      ],
+      "hook": "Ivan Pilip komentuje situaci po útoku v Havaně",
+      "body": "Podle bývalého ministra Ivana Pilipa ukazuje reakce Donalda Trumpa na útok v Havaně spíše na návrat k doktríně sfér vlivu. Kuba zřejmě na situaci neodpoví odvetou a na ostrově chybí silná opozice, jakou má Venezuela.",
+      "whyItMatters": "Pomáhá to pochopit aktuální mezinárodní vztahy a pohled odborníků na dění na Kubě.",
+      "sayIt": "Podle Ivana Pilipa jde spíše o návrat k doktríně sfér vlivu.",
+      "recap": "Ivan Pilip rozebral reakci USA na události na Kubě.",
+      "publishedAt": "2026-12-30T13:20:00.000Z",
+      "firstSeenAt": "2026-12-30T15:30:29.758Z",
+      "verifiedAt": "2026-12-30T15:30:29.758Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/ani-po-68-letech-nikdo-neprisel-na-to-jak-kubansky-rezim-zmenit-zvenci-rika-pilip-380839",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T13:20:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ivan Pilip hovoří o návratu k doktríně sfér vlivu.",
+          "status": "supported"
+        },
+        {
+          "text": "Kuba pravděpodobně neodpoví odvetou.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-14b2d58091",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Nvidia",
+        "cloud",
+        "finance"
+      ],
+      "hook": "Neoclouds face tough times as Nvidia financing tightens",
+      "body": "Nvidia has backed many cloud providers that buy its chips and rent out computing power. However, rising interest rates, strict loans, and political investigations are making it harder for these companies to fund new data centers. Because Nvidia now faces closer oversight and new compliance rules, its casual financial bailouts and informal deals may come to an end.",
+      "whyItMatters": "Financial trouble for cloud providers could slow down the development of advanced artificial intelligence models and disrupt the entire industry.",
+      "sayIt": "Nvidia-backed cloud companies might struggle to survive if lenders stop funding their data centers.",
+      "recap": "Nvidia-backed cloud providers face financial pressure as loans become harder to get.",
+      "tease": "Will the artificial intelligence bubble burst next?",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "firstSeenAt": "2026-12-30T15:31:01.847Z",
+      "verifiedAt": "2026-12-30T15:31:01.847Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "tier": "general",
+          "publishedAt": "2026-12-30T13:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nvidia has invested in various cloud providers that buy its chips and rent out computing power.",
+          "status": "supported"
+        },
+        {
+          "text": "Rising interest rates and strict loans are making it harder for these companies to fund data centers.",
+          "status": "supported"
+        },
+        {
+          "text": "New compliance rules and political scrutiny mean Nvidia may stop bailing out these providers.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-8789aba9fe",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Paraguay",
+        "záplavy",
+        "klima",
+        "El Niño"
+      ],
+      "hook": "Řeka Paraguay v Asunciónu překonala historické maximum",
+      "body": "Stát Paraguay vyhlásil stav klimatické katastrofy kvůli silným bouřím a záplavám. Do záchranných prací a evakuací se zapojila armáda. O život přišly desítky lidí a desetitisíce obyvatel musely opustit své domovy. Rozvodněná řeka překonala dosavadní rekord z roku 1983 a meteorologové varují před dalšími srážkami. Situaci zhoršuje klimatický jev.",
+      "whyItMatters": "Záplavy a extrémní počasí způsobené přírodními jevy ohrožují lidské životy a nutí celé regiony k nouzovým opatřením.",
+      "sayIt": "V Paraguayi museli kvůli masivním záplavám vyhlásit stav katastrofy.",
+      "recap": "Paraguay čelí rekordním záplavám a armáda pomáhá s evakuacemi.",
+      "tease": "Podívejte se, jaké další dopady má současné extrémní počasí ve světě.",
+      "publishedAt": "2026-12-30T12:31:01.000Z",
+      "firstSeenAt": "2026-12-30T15:30:41.231Z",
+      "verifiedAt": "2026-12-30T15:30:41.231Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/paraguay-bojuje-s-rekordnimi-zaplavami-el-nino-hrozi-dalsimi-privalovymi-desti-380840",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T12:31:01.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Paraguay vyhlásila stav klimatické katastrofy kvůli záplavám a bouřím.",
+          "status": "supported"
+        },
+        {
+          "text": "Armáda byla nasazena k evakuacím a záchranným pracím.",
+          "status": "supported"
+        },
+        {
+          "text": "Zemřely desítky lidí a desítky tisíc obyvatel opustily domovy.",
+          "status": "supported"
+        },
+        {
+          "text": "Řeka Paraguay v Asunciónu překonala historické maximum z roku 1983.",
+          "status": "supported"
+        },
+        {
+          "text": "Meteorologové varují před dalším deštěm.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-6f18e9240c",
       "type": "text",
@@ -970,6 +1276,56 @@
       "wowScore": 0.72,
       "lang": "cs",
       "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tech-e0942cf71a",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "kalshi",
+        "hazard",
+        "soudy",
+        "usa"
+      ],
+      "hook": "Soudy odmítly tvrzení Kalshi, že sázky na sport nejsou hazard",
+      "body": "Provozovatelé predikčních trhů jako Kalshi čelí v USA vlně soudních proher. Tvrdí, že jejich sportovní kontrakty jsou finanční deriváty, nikoliv hazardní hry. Federální odvolací soudy ve Virginii, Ohiu a Nevadě ale rozhodly, že se jedná o klasické sázení na sport. Státy tak mohou na svém území tyto sázky zakázat a vymáhat dodržování svých zákonů.",
+      "whyItMatters": "Soudní spory mohou zcela změnit fungování platforem pro predikce a sázky v USA.",
+      "sayIt": "Soudy potvrdily, že sázky na sport zůstávají hazardem bez ohledu na jiný název.",
+      "recap": "Soudy rozhodly, že sportovní kontrakty na Kalshi jsou nelegálním hazardem.",
+      "tease": "Podívejte se na další zajímavé novinky ze světa technologií.",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "firstSeenAt": "2026-12-30T15:31:18.982Z",
+      "verifiedAt": "2026-12-30T15:31:18.982Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "tier": "general",
+          "publishedAt": "2026-12-30T12:00:04.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Provozovatelé predikčních trhů jako Kalshi čelí v USA vlně soudních proher.",
+          "status": "supported"
+        },
+        {
+          "text": "Kalshi tvrdilo, že jeho sportovní kontrakty jsou finanční deriváty, nikoliv hazardní hry.",
+          "status": "supported"
+        },
+        {
+          "text": "Federální odvolací soudy rozhodly, že sportovní sázky na Kalshi jsou klasickým hazardem.",
+          "status": "supported"
+        },
+        {
+          "text": "Jednotlivé státy USA tak mohou na svém území tyto sázky zakázat.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
     },
     {
       "id": "ai-news-8914a7e818",
