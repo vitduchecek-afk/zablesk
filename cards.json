@@ -1,8 +1,392 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T00:42:41.414Z",
+  "generatedAt": "2026-12-30T07:30:50.553Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-d49e549051",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "pocasi",
+        "klima",
+        "el-nino"
+      ],
+      "hook": "Rok 2026 přinesl extrémní vedra, záplavy a požáry",
+      "body": "Rok 2026 patří mezi nejteplejší v historii měření kvůli veder, záplav a požárů. Nejrychleji se otepluje Evropa, kde letos zemřelo o padesát tisíc lidí víc. Na počasí měl vliv také klimatický jev El Niño, který je nejsilnější od roku 1950 a vyvolává sucha a záplavy. Tento jev má zeslábnout v březnu.",
+      "whyItMatters": "Ukazuje, jak klimatické jevy a extrémní počasí globálně ovlivňují lidské životy a zdraví.",
+      "sayIt": "Rok 2026 se řadí k nejteplejším v historii měření.",
+      "recap": "Rok 2026 poznamenala extrémní vedra a nejsilnější jev El Niño.",
+      "tease": "Co způsobilo další výkyvy počasí?",
+      "publishedAt": "2026-12-30T07:00:00.000Z",
+      "firstSeenAt": "2026-12-30T07:24:39.241Z",
+      "verifiedAt": "2026-12-30T07:24:39.241Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/rok-2026-se-zapise-mezi-nejteplejsi-v-historii-prispel-k-tomu-i-vrchol-jevu-el-nino-380822",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T07:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Rok 2026 patří mezi nejteplejší v historii měření.",
+          "status": "supported"
+        },
+        {
+          "text": "V Evropě letos zemřelo o padesát tisíc lidí víc.",
+          "status": "supported"
+        },
+        {
+          "text": "Klimatický jev El Niño je nejsilnější od roku 1950.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-41f92323a5",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "vzdělání",
+        "práce",
+        "ekonomika"
+      ],
+      "hook": "Absolventi vysokých škol čelí poklesu životní úrovně",
+      "body": "Stále více absolventů pociťuje zhoršující se životní úroveň a ekonomickou nejistotu. Počet vysokoškoláků roste rychleji než nabídka dobře placených míst. Mnoho lidí tak pracuje na pozicích, které titul nevyžadují. Tuto situaci navíc komplikuje rozvoj umělé inteligence, která mění podoby nástupních pozic.",
+      "whyItMatters": "Mladí vzdělaní lidé se kvůli horšícímu se uplatnění stávají novou politickou silou požadující změny.",
+      "sayIt": "Samotný diplom už nezaručuje automatický finanční úspěch.",
+      "recap": "Hodnota vysokoškolského diplomu klesá kvůli nadprodukci absolventů a změnám na trhu práce.",
+      "tease": "Podívejte se, jaké obory mají největší potíže.",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "firstSeenAt": "2026-12-30T07:29:31.823Z",
+      "verifiedAt": "2026-12-30T07:29:31.823Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/upadek-vyznamu-vysokoskolskeho-diplomu-absolventy-trapi-pokles-zivotni-urovne-380824",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T06:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Stále více absolventů pociťuje zhoršující se životní úroveň.",
+          "status": "supported"
+        },
+        {
+          "text": "Počet vysokoškolsky vzdělaných zaměstnanců rostl rychleji než nabídka dobře placených míst.",
+          "status": "supported"
+        },
+        {
+          "text": "Mnoho vysokoškoláků pracuje na pozicích, které titul nevyžadují.",
+          "status": "supported"
+        },
+        {
+          "text": "Rozvoj umělé inteligence mění nástupní pozice pro absolventy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-7d737b4a96",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "astronomie",
+        "meteory"
+      ],
+      "hook": "Geminids zanechaly světelné stopy nad jižní Čínou",
+      "body": "Snímek zachycuje meteorický roj zvaný Geminids nad jižní Čínou. Tyto světelné pruhy vznikají, když Země prochází prachem z asteroidu zvaného 3200 Phaethon. Rychle letící částečky narážejí do atmosféry, kde se zahřívají a krátce září. Na obloze je vidět také mlhovina Carina a Mléčná dráha.",
+      "whyItMatters": "Ukazuje, jak zemská dráha kříží dráhy asteroidů a vytváří úkazy na obloze.",
+      "sayIt": "Viděli jste někdy meteorický roj na obloze?",
+      "recap": "Geminids září na obloze díky prachu z asteroidu 3200 Phaethon.",
+      "tease": "Co dalšího nás čeká na noční obloze?",
+      "publishedAt": "2026-12-30T05:05:00.000Z",
+      "firstSeenAt": "2026-12-30T07:29:48.508Z",
+      "verifiedAt": "2026-12-30T07:29:48.508Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Snímek zachycuje roj Geminids nad jižní Čínou.",
+          "status": "supported"
+        },
+        {
+          "text": "Roj souvisí s asteroidem 3200 Phaethon.",
+          "status": "supported"
+        },
+        {
+          "text": "Částečky narážejí do atmosféry a září.",
+          "status": "supported"
+        },
+        {
+          "text": "Na obloze je vidět mlhovina Carina a Mléčná dráha.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-bc813d5f7a",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "umele-inteligence",
+        "rozhodovani",
+        "vedecke-studie"
+      ],
+      "hook": "Nová umělá inteligence určuje rozhodovací metodu i její parametry",
+      "body": "Vědci vyvinuli umělou inteligenci, která z odpovědí lidí dokáže najednou určit vhodný rozhodovací postup a jeho nastavení. Systém se předem učí na umělých datech a na základě odpovědí odhaduje pravděpodobnost pro šest různých metod. Po deseti otázkách trefí správnou metodu ve více než polovině případů.",
+      "whyItMatters": "Tento postup pomáhá lépe pochopit lidské preference, aniž by bylo nutné předem určovat pevný postup rozhodování.",
+      "sayIt": "Umělá inteligence už umí sama odhadnout, jaký rozhodovací postup člověk vlastně používá.",
+      "recap": "Nová síť zjišťuje rozhodovací metody z lidských odpovědí.",
+      "tease": "Podívejte se, jak se počítače učí chápat lidské volby.",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "firstSeenAt": "2026-12-30T07:30:50.552Z",
+      "verifiedAt": "2026-12-30T07:30:50.552Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.45468",
+          "tier": "general",
+          "publishedAt": "2026-12-30T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Umělá inteligence určuje rozhodovací metodu a její parametry z odpovědí.",
+          "status": "supported"
+        },
+        {
+          "text": "Síť byla trénovaná na simulovaných lidech.",
+          "status": "supported"
+        },
+        {
+          "text": "Po deseti odpovědích určila správnou metodu u 56 procent simulovaných lidí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-feb43ff52e",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "úrady",
+        "vláda",
+        "platy",
+        "státní správa"
+      ],
+      "hook": "Státní správa propustí úředníky, ale platy narostou",
+      "body": "Od ledna se na ministerstvech, Úřadu vlády a v institucích sníží počet pracovních míst o 634. Přestože pracovníků ubude, výdaje na jejich odměny vzrostou o pět miliard korun. Některé úřady, například Finanční správa kvůli spuštění EET 2.0, naopak nové lidi přijmou.",
+      "whyItMatters": "Ukazuje to, jak vláda postupuje při omezování počtu zaměstnanců ve státních úřadech.",
+      "sayIt": "Počet úředníků sice klesá, ale na jejich platy půjde víc peněz.",
+      "recap": "Stát omezí místa úředníků, peníze na platy však vzrostou.",
+      "tease": "Podívejte se na podrobnosti o změnách v úřadech.",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "firstSeenAt": "2026-12-30T07:29:58.716Z",
+      "verifiedAt": "2026-12-30T07:29:58.716Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pocet-statnich-uredniku-pristi-rok-klesne-na-jejich-platy-ale-pujde-vice-penez-nez-letos-380828",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Od ledna bude na ministerstvech, Úřadu vlády a v institucích o 634 míst méně.",
+          "status": "supported"
+        },
+        {
+          "text": "Výdaje na platy úředníků příští rok vzrostou o pět miliard korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Finanční správu posílí kvůli zavedení EET 2.0 dvě stovky zaměstnanců.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "science-09b185d182",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "Jezero Skadar",
+        "Vesmírná stanice",
+        "Příroda"
+      ],
+      "hook": "Jezero Skadar vytvořilo sedimenty tvar číslice dva",
+      "body": "Na Balkánském poloostrově leží největší vodní plocha regionu, která zaujala kosmonauty na palubě vesmírné stanice. Víření tmavých a světlých usazenin uvnitř vytvarovalo obrys číslice dva. Voda do nádrže přitéká z hor skrze řeky a přináší rozbředlý materiál. Části tohoto vodního tělesa leží hlouběji než hladina moře. Okolní státy zřídily na ochranu ohrožených druhů národní park a rezervaci.",
+      "whyItMatters": "Snímky z vesmíru pomáhají vědcům zkoumat přírodní jevy a zároveň upozorňují na nutnost chránit zranitelné ekosystémy.",
+      "sayIt": "Věděli jste, že sedimenty v jezeře Skadar mohou vytvořit tvar čísla dva?",
+      "recap": "Sedimenty v jezeře Skadar vytvořily tvar čísla dva.",
+      "tease": "Podívejte se na další přírodní číslice z vesmíru.",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "firstSeenAt": "2026-12-30T07:30:12.316Z",
+      "verifiedAt": "2026-12-30T07:30:12.316Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sedimenty v jezeře Skadar vytvořily tvar číslice dva.",
+          "status": "supported"
+        },
+        {
+          "text": "Jezero Skadar je největší jezero na Balkánském poloostrově.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento úkaz vyfotografovala posádka na palubě vesmírné stanice.",
+          "status": "supported"
+        },
+        {
+          "text": "Části dna jezera zasahují pod úroveň mořské hladiny.",
+          "status": "supported"
+        },
+        {
+          "text": "Okolní země chránezjí oblasti jezera jako park a rezervaci kvůli ohroženým druhům.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-022251139d",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "Marco Rubio"
+      ],
+      "hook": "Ministr Rubio jednal s vnukem Raúla Castra",
+      "body": "Americký ministr zahraničí Marco Rubio mluvil s vnukem bývalého kubánského vůdce Raúla Castra. Podle listu The New York Times šlo o stručný rozhovor, v němž Rubio varoval před dalšími vojenskými akcemi, pokud nenastane diplomatický posun. Prezident Donald Trump hovory označil za velmi dobré.",
+      "whyItMatters": "Ukazuje to na tajné diplomatické kontakty mezi USA a Kubou po nedávném vojenském útoku.",
+      "sayIt": "Marco Rubio si prý volal s Castrovým vnukem kvůli dohodě.",
+      "recap": "Rubio podle médií jednal s kubánským vyslancem Castrem.",
+      "tease": "Podívejte se na další detaily o napjatých vztazích mezi oběma zeměmi.",
+      "publishedAt": "2026-12-30T04:37:58.000Z",
+      "firstSeenAt": "2026-12-30T07:30:36.783Z",
+      "verifiedAt": "2026-12-30T07:30:36.783Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/rubio-podle-trumpa-jednal-s-predstaviteli-kuby-podle-nyt-s-castrovym-vnukem-380832",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T04:37:58.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Americký ministr zahraničí Marco Rubio hovořil s Raúlem Guillermem Rodríguezem Castrem.",
+          "status": "supported"
+        },
+        {
+          "text": "Prezident Donald Trump označil hovory za mimořádně dobré.",
+          "status": "supported"
+        },
+        {
+          "text": "Rubio sdělil Castrovi, že USA chtějí dohodu, ale varoval před dalšími vojenskými akcemi.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-8ced94cf92",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kyjev",
+        "Rusko",
+        "Ukrajina",
+        "příměří",
+        "výbuchy"
+      ],
+      "hook": "Kyjevem otřásly výbuchy před začátkem příměří",
+      "body": "V noci na středu zasáhly Kyjev exploze a padající trosky zbraní po varování před balistickými střely. V Boryspilu zemřel jeden člověk a další utrpěl zranění. Město Kryvyj Rih se ocitlo bez elektřiny, což uvěznilo stovky horníků v podzemí. Útoky přišly těsně před plánovaným dvoudenním příměřím mezi Ukrajinou a Ruskem.",
+      "whyItMatters": "Ukrajina čelí rozsáhlým vzdušným útokům těsně před dočasným klidem zbraní zprostředkovaným USA.",
+      "sayIt": "Před příměřím zasáhly Kyjev exploze.",
+      "recap": "Výbuchy v Kyjevě si vyžádaly oběti a přerušení dodávek elektřiny před dočasným klidem zbraní.",
+      "tease": "Sledujte další vývoj situace kolem příměří.",
+      "publishedAt": "2026-12-30T01:20:37.000Z",
+      "firstSeenAt": "2026-12-30T07:30:41.492Z",
+      "verifiedAt": "2026-12-30T07:30:41.492Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyjevem-pred-nadchazejicim-primerim-s-ruskem-otrasly-vybuchy-380830",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T01:20:37.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Kyjevem otřásly v noci na středu výbuchy a padající trosky zbraní.",
+          "status": "supported"
+        },
+        {
+          "text": "V Boryspilu ruský útok jednoho člověka zabil a dalšího zranil.",
+          "status": "supported"
+        },
+        {
+          "text": "Město Kryvyj Rih se ocitlo zcela bez elektřiny a v šachtách uvázlo 223 horníků.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi Ukrajinou a Ruskem mělo začít platit dvoudenní příměří.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
     {
       "id": "ai-news-f8c877cc7f",
       "type": "text",
