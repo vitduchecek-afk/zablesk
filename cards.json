@@ -1,8 +1,420 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T15:31:18.983Z",
+  "generatedAt": "2026-12-30T21:39:41.830Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-c835b6ab30",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ukrajina",
+        "Rusko",
+        "příměří"
+      ],
+      "hook": "Mezi Ukrajinou a Ruskem začalo dvoudenní novoroční příměří",
+      "body": "Podle zprávy ČT24 začalo ve středu novoroční příměří mezi Ukrajinou a Ruskem plánované na 48 hodin. Před jeho začátkem hlásil prezident Zelenskyj rozsáhlý ruský útok, který vyřadil elektřinu pro statisíce domácností. Naopak americký prezident Trump po rozhovoru s Vladimirem Putinem uvedl, že ruský vůdce stojí o ukončení války a nastolení míru.",
+      "whyItMatters": "Jde o druhé ze tří dohodnutých příměří, přičemž diplomatická jednání provázejí zcela odlišná hodnocení situace zúčastněnými stranami.",
+      "sayIt": "Ukrajina a Rusko vstoupily do novoročního příměří.",
+      "recap": "Ukrajina a Rusko zahájily další domluvené příměří na přelomu roku.",
+      "tease": "Jaké další termíny klidu zbraní byly dohodnuty?",
+      "publishedAt": "2026-12-30T21:13:11.000Z",
+      "firstSeenAt": "2026-12-30T21:38:42.841Z",
+      "verifiedAt": "2026-12-30T21:38:42.841Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/zacalo-novorocni-primeri-mezi-ukrajinou-a-ruskem-380848",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T21:13:11.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mezi Ukrajinou a Ruskem začalo novoroční příměří plánované na 48 hodin.",
+          "status": "supported"
+        },
+        {
+          "text": "Prezident Zelenskyj oznámil, že ruský útok před příměřím připravil o elektřinu statisíce domácností.",
+          "status": "supported"
+        },
+        {
+          "text": "Donald Trump po telefonátu s Putinem uvedl, že ruský prezident chce ukončit válku a mít mír.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-ee3fc58844",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "NASA",
+        "NESC",
+        "vesmír",
+        "inženýrství",
+        "Artemis"
+      ],
+      "hook": "Centrum NESC udělilo ocenění za bezpečnost vesmírných misí",
+      "body": "Inženýrské a bezpečnostní centrum NASA ocenilo jednotlivce i týmy za technické zásluhy. Odborníci řešili například odolnost skafandrů proti proříznutí, prověřovali tepelné štíty lodí Orion a Crew Dragon, vyšetřovali závady rezistorů pro Artemis V a analyzovali bezpečnostní data modulu PrK na Mezinárodní vesmírné stanici.",
+      "whyItMatters": "Ocenění ukazují, jak detailní technické prověrky materiálů a součástek chrání lidské posádky i náklad při letech do vesmíru.",
+      "sayIt": "NASA ocenila týmy řešící skafandry i tepelné štíty lodí Orion.",
+      "recap": "Ocenění NESC vyzdvihla řešení kritických technických rizik pro lety do vesmíru.",
+      "tease": "Co všechno museli inženýři vyřešit pro bezpečný let na Měsíc?",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "firstSeenAt": "2026-12-30T21:39:00.382Z",
+      "verifiedAt": "2026-12-30T21:39:00.382Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T20:20:27.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Inženýrské a bezpečnostní centrum NASA udělilo čestná ocenění za rok 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Ocenění získal výzkum odolnosti skafandrů proti oděru a proříznutí.",
+          "status": "supported"
+        },
+        {
+          "text": "Týmy analyzovaly tepelné chování systémů u lodí Orion a Crew Dragon.",
+          "status": "supported"
+        },
+        {
+          "text": "Inženýři vyřešili selhání rezistorů u subsystémů mise Artemis V.",
+          "status": "supported"
+        },
+        {
+          "text": "Byla oceněna analýza inspekčních dat modulu PrK na Mezinárodní vesmírné stanici.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-53350bd665",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Izrael",
+        "Netanjahu",
+        "Eisenkot",
+        "rezidence"
+      ],
+      "hook": "Benjamin Netanjahu odmítá opustit státní premiérskou rezidenci",
+      "body": "Benjamin Netanjahu stále obývá vládní sídlo, protože jeho soukromý dům prý ještě nesplňuje bezpečnostní normy tajné služby Šin Bet. Kvůli tomu musí nový premiér Gadi Eisenkot dočasně přebývat v hotelu. Mluvčí Netanjahua uvedl, že manželé platí za pobyt v rezidenci vlastní nájem. Vedení země ale podezírá předchozího vůdce ze snahy vyvolat umělý skandál.",
+      "whyItMatters": "Ukazuje to na neobvyklou situaci ve vedení státu, kdy nový vůdce nemůže využívat své oficiální sídlo.",
+      "sayIt": "Bývalý izraelský premiér stále neopustil státní vilu.",
+      "recap": "Netanjahu odmítá vyklidit premiérský dům, Eisenkot tak prozatím bydlí v hotelu.",
+      "tease": "Jak se tato situace nakonec vyřeší?",
+      "publishedAt": "2026-12-30T20:11:14.000Z",
+      "firstSeenAt": "2026-12-30T21:39:08.745Z",
+      "verifiedAt": "2026-12-30T21:39:08.745Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/netanjahu-nechce-opustit-premierskou-rezidenci-eisenkot-musi-bydlet-v-hotelu-pise-afp-380852",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T20:11:14.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Benjamin Netanjahu odmítá opustit státní premiérskou rezidenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Gadi Eisenkot musí kvůli tomu prozatím bydlet v hotelu.",
+          "status": "supported"
+        },
+        {
+          "text": "Netanjahu odůvodňuje odklad úpravami v jeho soukromém sídle kvůli bezpečnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Netanjahuovi platí za pobyt ve vládní rezidenci vlastní nájem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-574118eec4",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Cherson",
+        "pošta",
+        "důchody"
+      ],
+      "hook": "Pošťačka Olga roznáší penze přes útoky dronů",
+      "body": "Pošťačka Olga nosí v taškách penze lidem, kteří nemohou dojít na úřad. Kvůli nebezpečí hromadné dopravy chodí pěšky a ujde denně až třicet kilometrů. Na cestě se musí vyhýbat nášlapným trasám a dávat pozor na stroje ve vzduchu. Státní pošta jako jediná zajišťuje hotovostní výplaty penzí. Místní senioři tak mohou získat potřebné peníze a spojení se světem.",
+      "whyItMatters": "Ukazuje to, jak běžní lidé zajišťují základní služby v oblastech zasažených válečným konfliktem.",
+      "sayIt": "Pošťačka Olga musí při doručování penzí dávat pozor na miny i drony na obloze.",
+      "recap": "Olga denně ujde třicet kilometrů a roznáší důchody v Chersonu.",
+      "tease": "Podívejte se na další příběhy všedního dne v ohrožených oblastech.",
+      "publishedAt": "2026-12-30T20:00:00.000Z",
+      "firstSeenAt": "2026-12-30T21:39:18.248Z",
+      "verifiedAt": "2026-12-30T21:39:18.248Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-utoky-dronu-roznasi-postacka-olga-lidem-duchody-380846",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T20:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Pošťačka Olga roznáší důchody lidem v Chersonu.",
+          "status": "supported"
+        },
+        {
+          "text": "Olga denně nachodí až třicet kilometrů pěšky.",
+          "status": "supported"
+        },
+        {
+          "text": "Při chůzi dává pozor na miny a drony na obloze.",
+          "status": "supported"
+        },
+        {
+          "text": "Ukrajinská státní pošta jako jediná vyplácí státní podporu a penze v hotovosti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-4244ebf542",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "OSN",
+        "António Guterres",
+        "Catherine Pollardová",
+        "politika"
+      ],
+      "hook": "António Guterres končí po deseti letech v čele OSN",
+      "body": "António Guterres opouští vedení Spojených národů po bouřlivé dekádě, aniž by měl náhradníka. Novou šéfkou bude dočasně Catherine Pollardová. Organizace čelí hlubokým dluhům na příspěvcích a neshodám velmocí. Guterres čelil kritice za neschopnost zastavit války nebo za postup během pandemie, ale sklidil chválu za důraz na ženská práva či boj s klimatem.",
+      "whyItMatters": "Ukazuje to neschopnost světových mocností shodnout se na vedení globální organizace v době hlubokých krizí a válek.",
+      "sayIt": "António Guterres odchází z čela OSN a nahradí ho Catherine Pollardová.",
+      "recap": "Guterres po deseti letech opouští OSN, která zatím nemá řádného nástupce.",
+      "tease": "Kdo další opouští významné mezinárodní posty?",
+      "publishedAt": "2026-12-30T19:35:01.000Z",
+      "firstSeenAt": "2026-12-30T21:39:25.323Z",
+      "verifiedAt": "2026-12-30T21:39:25.323Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/guterres-konci-po-dekade-v-cele-osn-nastupce-zatim-nema-380847",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T19:35:01.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "António Guterres končí po deseti letech v čele OSN.",
+          "status": "supported"
+        },
+        {
+          "text": "OSN vstoupí do nového roku s provizorním vedením, protože nástupce zatím nemá.",
+          "status": "supported"
+        },
+        {
+          "text": "Catherine Pollardová nahradí Guterrese na dva měsíce jako první žena v úřadu.",
+          "status": "supported"
+        },
+        {
+          "text": "Organizace čelí finanční krizi a státy jí dluží miliardy dolarů na poplatcích.",
+          "status": "supported"
+        },
+        {
+          "text": "Guterres sklidil chválu za důraz na ženská práva, humanitární pomoc a boj s klimatem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-1e02f576df",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "Artemis III",
+        "raketa",
+        "test"
+      ],
+      "hook": "Raketa SLS podstoupí zkoušku plnění palivem před Artemis III",
+      "body": "Týmy na Kennedyho vesmírném středisku prověří raketu Space Launch System v sestavě bez horního stupně a lodi Orion. Nádrže centrálního stupně naplní velmi studeným kapalným vodíkem a kyslíkem. Cílem je otestovat nové spoje a postupy plnění paliva při zkušebním odpočtu, který se zastaví těsně před zážehem.",
+      "whyItMatters": "Test pomáhá ověřit techniku a postupy v reálných podmínkách, což zajistí spolehlivost týmů pro složité budoucí starty.",
+      "sayIt": "Test plnění paliva prověří raketu pro Artemis III bez jejího zážehu.",
+      "recap": "Test prověří palivový systém rakety SLS.",
+      "tease": "Zjistěte, jak probíhá odpočet před startem.",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "firstSeenAt": "2026-12-30T21:39:28.502Z",
+      "verifiedAt": "2026-12-30T21:39:28.502Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T19:21:39.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Raketa SLS podstoupí zkoušku plnění palivem před misí Artemis III.",
+          "status": "supported"
+        },
+        {
+          "text": "Test se uskuteční v sestavě bez horního stupně a lodi Orion.",
+          "status": "supported"
+        },
+        {
+          "text": "Centrální stupeň se naplní kapalným vodíkem a kyslíkem.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem je ověřit nové spoje a postupy plnění paliva při zkušebním odpočtu.",
+          "status": "supported"
+        },
+        {
+          "text": "Odpočet se zastaví před samotným zážehem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-88db19101b",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "umela-inteligence",
+        "bezpecnost",
+        "domaci-spotrebice",
+        "hracky"
+      ],
+      "hook": "Umělá inteligence proniká do dětských hraček a domácích spotřebičů",
+      "body": "Umělá inteligence je běžnou součástí života mnoha Čechů a třetina lidí se obává, že se v budoucnu vymkne kontrole. Technologie se nyní dostává do hraček a spotřebičů. Pokud tyto výrobky postrádají dostatečné zabezpečení, cizí lidé je mohou zneužít k odposlechu nebo dálkovému ovládání. Odborníci doporučují pořizovat zboží z evropských distribucí, měnit hesla a vytvořit samostatnou zabezpečenou síť.",
+      "whyItMatters": "Ukazuje to skrytá rizika propojení běžných domácích věcí s moderními technologiemi a nutnost chránit své soukromí.",
+      "sayIt": "Umělá inteligence v hračkách a spotřebičích může bez dobrého zabezpečení ohrozit naše soukromí.",
+      "recap": "AI v hračkách a spotřebičích přináší riziko odposlechu a ovládání.",
+      "tease": "Zjistěte, jak zabezpečit své chytré spotřebiče.",
+      "publishedAt": "2026-12-30T19:12:22.000Z",
+      "firstSeenAt": "2026-12-30T21:39:34.917Z",
+      "verifiedAt": "2026-12-30T21:39:34.917Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ai-pronika-do-hracek-a-domacich-spotrebicu-experti-radi-obezretnost-380845",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T19:12:22.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Umělá inteligence proniká do dětských hraček a domácích spotřebičů.",
+          "status": "supported"
+        },
+        {
+          "text": "Přibližně třetina Čechů věří, že se AI v budoucnu vymkne kontrole.",
+          "status": "supported"
+        },
+        {
+          "text": "Špatně zabezpečené hračky mohou cizí lidé odposlouchávat.",
+          "status": "supported"
+        },
+        {
+          "text": "Spotřebiče připojené na wi-fi mohou být bez šifrování ovládány na dálku.",
+          "status": "supported"
+        },
+        {
+          "text": "Experti radí kupovat výrobky z evropských distribucí, měnit hesla a mít vlastní síť.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-69d443f532",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "NASA",
+        "vesmír",
+        "Měsíc",
+        "Mars",
+        "materiály"
+      ],
+      "hook": "Látka Jaguar 220 prošla zkouškou ohněm pro mise",
+      "body": "Šedá keprová textilie zvaná Jaguar 220 úspěšně prošla náročnými zkouškami hořlavosti pro budoucí výpravy na Měsíc a Mars. Materiál obsahuje speciální aramidová vlákna a vydrží v prostředí se zvýšeným množstvím kyslíku. Starší druhy látek přitom těmto přísným požadavkům nevyhovovaly.",
+      "whyItMatters": "Budoucí vesmírné mise budou využívat prostředí se zvýšeným podílem kyslíku, což zvyšuje riziko požárů. Nová odolná textilie pomůže ochránit posádku při pobytu mimo Zemi.",
+      "sayIt": "Vesmírná agentura otestovala novou ohnivzdornou látku pro budoucí mise.",
+      "recap": "Látka Jaguar 220 úspěšně zvládla testy hořlavosti pro budoucí lety.",
+      "tease": "Jaké další vybavení NASA testuje pro lety na Mars?",
+      "publishedAt": "2026-12-30T19:07:59.000Z",
+      "firstSeenAt": "2026-12-30T21:39:41.829Z",
+      "verifiedAt": "2026-12-30T21:39:41.829Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T19:07:59.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Látka Jaguar 220 prošla zkouškami hořlavosti pro budoucí mise.",
+          "status": "supported"
+        },
+        {
+          "text": "Materiál obsahuje speciální aramidová vlákna z Japonska a Španělska.",
+          "status": "supported"
+        },
+        {
+          "text": "Nová textilie vydrží v prostředí se zvýšeným množstvím kyslíku.",
+          "status": "supported"
+        },
+        {
+          "text": "Starší druhy látek používané v kabinách nesplňovaly tyto požadavky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
     {
       "id": "popculture-5f0dde218d",
       "type": "text",
