@@ -1,8 +1,347 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T19:04:41.410Z",
+  "generatedAt": "2026-12-30T00:42:41.414Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "ai-news-f8c877cc7f",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Meta",
+        "Alexandr Wang",
+        "AI",
+        "etika"
+      ],
+      "hook": "Alexandr Wang z Mety označil lidi za hloupé",
+      "body": "Šéf umělé inteligence ve společnosti Meta Alexandr Wang na soukromé akci prohlásil, že lidé jsou omezení a stroje nás v budování firem překonají. Podle něj umělá inteligence v budoucnu nahradí lidskou práci. Wang se za své urážlivé výroky později omluvil s tím, že šlo o vytržené poznámky z debaty o provokativních scénářích budoucnosti.",
+      "whyItMatters": "Výroky ukazují na rozpor mezi veřejnou rétorikou Mety o posilování lidského potenciálu a interními úvahami o nahraditelnosti lidí stroji.",
+      "sayIt": "Šéf AI v Metě se omluvil za výrok, že lidé jsou hloupí a stroje nás brzy nahradí.",
+      "recap": "Alexandr Wang z Mety čelí kritice za své kontroverzní výroky o budoucnosti lidstva a umělé inteligenci.",
+      "tease": "Jaké další vize o konci lidské práce v Metě zazněly?",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "firstSeenAt": "2026-12-30T00:42:35.134Z",
+      "verifiedAt": "2026-12-30T00:42:35.134Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "tier": "general",
+          "publishedAt": "2026-12-29T22:44:41.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Alexandr Wang je šéfem umělé inteligence ve společnosti Meta.",
+          "status": "supported"
+        },
+        {
+          "text": "Wang na soukromé akci označil lidi za hloupé.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle Wanga umělá inteligence v budoucnu překoná lidské schopnosti v podnikání.",
+          "status": "supported"
+        },
+        {
+          "text": "Wang uvedl, že umělá inteligence nahradí lidské pracovníky.",
+          "status": "supported"
+        },
+        {
+          "text": "Alexandr Wang se za své výroky veřejně omluvil.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-48fe7c8261",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "ai",
+        "hry",
+        "technologie"
+      ],
+      "hook": "Uživatelé umělé inteligence masově tvoří jednoduché prohlížečové hry",
+      "body": "Nástroje umělé inteligence jako Claude a ChatGPT rozdaly vánoční bonusy a nečekané resety limitů. Lidé se snaží své předplacené kredity vyčerpat dříve, než vyprší. Protože jim v běžné práci tolik úkolů nezbývá, utrácejí zbývající kapacity za tvorbu nenáročných her v internetovém prohlížeči, které pak sdílejí na sociálních sítích.",
+      "whyItMatters": "Ukazuje to, jak lidé pod vlivem nevyužitých předplatných a automatických bonusů neplánovaně mění své chování a zahlcují internet podobným obsahem.",
+      "sayIt": "Umělá inteligence už lidi učí pálit kredity na minihry.",
+      "recap": "Lidé pálí nevyužité AI kredity v prosinci na tvorbu prohlížečových her.",
+      "tease": "Podívejte se na další zajímavosti z vývoje umělé inteligence.",
+      "publishedAt": "2026-12-29T22:09:08.000Z",
+      "firstSeenAt": "2026-12-30T00:42:41.413Z",
+      "verifiedAt": "2026-12-30T00:42:41.413Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "tier": "general",
+          "publishedAt": "2026-12-29T22:09:08.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Uživatelé umělé inteligence hromadně vytvářejí hry do webového prohlížeče.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento nárůst souvisí s vypršením předplacených kreditů a vánočními bonusy u nástrojů umělé inteligence.",
+          "status": "supported"
+        },
+        {
+          "text": "Lidé se snaží své nevyužité limity spálit dříve, než dojde k jejich pravidelnému resetu.",
+          "status": "supported"
+        },
+        {
+          "text": "Vzniklé hry lidé následně sdílejí na sociálních sítích.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.35,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-cba4bfb75c",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "NASA",
+        "zakázka",
+        "X3M Systems",
+        "kontrakt"
+      ],
+      "hook": "NASA vybrala X3M Systems pro novou zakázku",
+      "body": "Úřad vybral firmu X3M Systems pro zajištění podpůrných služeb, které zahrnují finanční služby a plánování projektů. Pětileté období kontraktu začne v dubnu roku 2027. Hodnota objednávek se pohybuje v rozmezí od jednoho milionu do 495 milionů dolarů. Práce budou probíhat na několika vybraných místech a v sídlech agentury.",
+      "whyItMatters": "Tato smlouva zajišťuje finanční a projektovou podporu pro fungování klíčových středisek amerického vesmírného úřadu.",
+      "sayIt": "NASA uzavřela pětiletý kontrakt se společností X3M Systems v maximální hodnotě 495 milionů dolarů.",
+      "recap": "Firma X3M Systems získala pětiletou podporu pro provoz NASA.",
+      "tease": "Podívejte se na další podrobnosti o vesmírných zakázkách.",
+      "publishedAt": "2026-12-29T21:05:59.000Z",
+      "firstSeenAt": "2026-12-30T00:41:40.996Z",
+      "verifiedAt": "2026-12-30T00:41:40.996Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T21:05:59.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "NASA vybrala X3M Systems pro podporu.",
+          "status": "supported"
+        },
+        {
+          "text": "Hodnota zakázky je od jednoho do 495 milionů dolarů.",
+          "status": "supported"
+        },
+        {
+          "text": "Pětileté období kontraktu začne v dubnu 2027.",
+          "status": "supported"
+        },
+        {
+          "text": "Služby zahrnují projektové plánování a finanční služby pro NASA.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-c302fe7d88",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "energie",
+        "elektřina",
+        "plyn",
+        "zdražování",
+        "domácnosti"
+      ],
+      "hook": "Domácnosti čeká od nového roku zdražení elektřiny a plynu",
+      "body": "Většinu domácností se smlouvami na dobu neurčitou čeká od nového roku růst cen elektřiny a plynu. Lidé si připlatí stovky až tisíce korun ročně kvůli dražším energiím na trzích a vyšší regulované složce. Nedostatek plynu ale nehrozí a české zásobníky jsou naplněné zhruba z poloviny.",
+      "whyItMatters": "Vyšší ceny energií přímo zasáhnou rodinné rozpočty většiny českých domácností.",
+      "sayIt": "Od nového roku si za elektřinu a plyn připlatíme stovky až tisíce korun ročně.",
+      "recap": "Elektřina a plyn od nového roku zdraží pro většinu domácností.",
+      "tease": "Podívejte se na podrobnosti o vývoji cen tepla.",
+      "publishedAt": "2026-12-29T20:10:00.000Z",
+      "firstSeenAt": "2026-12-30T00:41:46.606Z",
+      "verifiedAt": "2026-12-30T00:41:46.606Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/elektrina-i-plyn-od-noveho-roku-zdrazi-vyssi-ceny-cekaji-vetsinu-domacnosti-380825",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T20:10:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Od nového roku zdraží elektřina i plyn pro většinu domácností.",
+          "status": "supported"
+        },
+        {
+          "text": "Zdražení se týká hlavně smluv na dobu neurčitou.",
+          "status": "supported"
+        },
+        {
+          "text": "Lidé si připlatí stovky až tisíce korun ročně podle spotřeby.",
+          "status": "supported"
+        },
+        {
+          "text": "Zásobníky plynu v Česku jsou naplněné zhruba z poloviny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-092b1c25df",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Irak",
+        "Iran",
+        "milice",
+        "politika"
+      ],
+      "hook": "Irácká vláda omezuje silný vliv Íránu",
+      "body": "Kabinet iráckého premiéra Alího al-Zaídího zahájil operace proti šíitským milicím Katáib Hizballáh, které vytvořily íránské revoluční gardy. Cílem akcí a ultimát je oslabit jejich vojenské, politické a ekonomické postavení v zemi. Současné napětí vrcholí v období výročí popravy diktátora Saddáma Husajna.",
+      "whyItMatters": "Ukazuje to snahu iráckých představitelů omezit moc ozbrojených skupin napojených na sousední stát.",
+      "sayIt": "Irák se snaží oslabit milice spojené s Íránem.",
+      "recap": "Irák podniká kroky proti vlivu Íránu a milicím Katáib Hizballáh.",
+      "publishedAt": "2026-12-29T19:34:39.000Z",
+      "firstSeenAt": "2026-12-30T00:41:52.379Z",
+      "verifiedAt": "2026-12-30T00:41:52.379Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/irak-chce-zkrotit-vliv-iranu-milice-ale-kladou-odpor-380821",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T19:34:39.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Irácká vláda premiéra Alího al-Zaídího usiluje o zkrocení vlivu Íránu.",
+          "status": "supported"
+        },
+        {
+          "text": "Akce cílí na milice Katáib Hizballáh vybudované íránskými gardami.",
+          "status": "supported"
+        },
+        {
+          "text": "Situace graduje na výročí popravy Saddáma Husajna.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-27c70688de",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "politika",
+        "mezinárodní právo"
+      ],
+      "hook": "Prezident Pavel varoval před dopady útoku na Kubu",
+      "body": "Prezident Petr Pavel uvedl, že osud menších zemí závisí na dodržování mezinárodního práva. Reagoval tak na americký úder vůči Kubě. Podle ministra zahraničí Petra Macinky může změna režimu nabídnout příležitost pro české zkušenosti s transformací ekonomiky. Opozice útok kritizovala a před americkým velvyslanectvím v Praze proběhla demonstrace.",
+      "whyItMatters": "Událost otevírá debatu o dodržování mezinárodního práva a postojích české politické scény k zahraničním konfliktům.",
+      "sayIt": "Mezinárodní právo musí platit pro všechny státy bez výjimky.",
+      "recap": "Čští politici reagovali na americký vojenský úder na Kubě.",
+      "publishedAt": "2026-12-29T19:30:24.000Z",
+      "firstSeenAt": "2026-12-30T00:41:58.791Z",
+      "verifiedAt": "2026-12-30T00:41:58.791Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/osud-zemi-velikosti-ceska-zavisi-na-dodrzovani-mezinarodniho-prava-rekl-ke-kube-prezident-380829",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T19:30:24.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Prezident Petr Pavel uvedl, že osud menších zemí závisí na dodržování mezinárodního práva.",
+          "status": "supported"
+        },
+        {
+          "text": "Ministr zahraničí Petr Macinka zmínil, že změna režimu na Kubě je příležitostí pro české zkušenosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Před americkým velvyslanectvím v Praze demonstrovaly desítky lidí proti útoku.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-5a8f5e1a2e",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "literatura",
+        "výstava",
+        "exil"
+      ],
+      "hook": "Muzeum literatury vystavuje díla exilových spisovatelů",
+      "body": "Pražské Muzeum literatury ukazuje spisovatele, kteří po roce odešli do ciziny kvůli svobodě, ale nepřestali tvořit. Návštěvníci uvidí knihovní sbírky, rukopisy, portréty a mohou zkusit práci v rádiu Svobodná Evropa nebo sledovat dokument Za železnou oponou.",
+      "whyItMatters": "Ukazuje, jakautoři v cizině dál tvořili a budovali český literární svět.",
+      "sayIt": "Výstava přibližuje tvorbu spisovatelů, kteří odešli do exilu.",
+      "recap": "Muzeum vystavuje díla a památky na exilové autory.",
+      "tease": "Chcete vědět, jaké knihy v exilu vznikaly?",
+      "publishedAt": "2026-12-29T19:01:03.000Z",
+      "firstSeenAt": "2026-12-30T00:42:04.548Z",
+      "verifiedAt": "2026-12-30T00:42:04.548Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/odesli-aby-neztratili-svobodu-ale-psat-neprestali-vystava-predstavuje-exilove-spisovatele-380823",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T19:01:03.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Pražské Muzeum literatury představuje exilové spisovatele.",
+          "status": "supported"
+        },
+        {
+          "text": "Autoři odešli do ciziny po roce 1948 kvůli zachování svobody.",
+          "status": "supported"
+        },
+        {
+          "text": "Návštěvníci si mohou vyzkoušet práci redaktora rádia Svobodná Evropa.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
     {
       "id": "popculture-6f1a723843",
       "type": "text",
@@ -348,6 +687,54 @@
       ],
       "freshnessHalfLifeHours": 6,
       "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-d649f39590",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ukrajina",
+        "zprávy"
+      ],
+      "hook": "Kinburnská kosa zažila nucené přesídlení desítek obyvatel",
+      "body": "Ruské síly odvezly zhruba 33 lidí z okupované Kinburnské kosy. Stalo se tak po humanitární misi, která lidem přivezla jídlo a léky. Odvezení obyvatelé čelí zadržování a výslechům. Část z nich se chce vrátit zpět.",
+      "whyItMatters": "Ukazuje to na dopady konfliktů na civilní obyvatele a na to, jak humanitární pomoci využívají obě strany.",
+      "sayIt": "Rusové násilně přemístili desítky lidí z Kinburnské kosy.",
+      "recap": "Okupanti násilně přemístili obyvatele Kinburnské kosy po doručení pomoci.",
+      "tease": "Zjistěte více o osudu lidí zasažených konfliktem.",
+      "publishedAt": "2026-12-29T14:39:14.000Z",
+      "firstSeenAt": "2026-12-30T00:42:14.010Z",
+      "verifiedAt": "2026-12-30T00:42:14.010Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-nucene-presidlili-priblizne-tri-desitky-obyvatel-ukrajinske-kinburnske-kosy-380817",
+          "tier": "trusted",
+          "publishedAt": "2026-12-29T14:39:14.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ruské síly nuceně přesídlily přibližně 33 obyvatel z Kinburnské kosy.",
+          "status": "supported"
+        },
+        {
+          "text": "Přesídlení bylo reakcí na humanitární misi, která lidem dodala potraviny a léky.",
+          "status": "supported"
+        },
+        {
+          "text": "Odvezení lidé jsou zadržováni v objektu tajné služby a procházejí filtrací.",
+          "status": "supported"
+        },
+        {
+          "text": "Část vysídlených obyvatel se chce vrátit na území pod kontrolou Ukrajiny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
