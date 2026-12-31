@@ -1,8 +1,402 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:42:03.860Z",
+  "generatedAt": "2026-12-31T17:30:10.767Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-403c084948",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "nový rok",
+        "oslavy",
+        "svět"
+      ],
+      "hook": "Lidé oslavili příchod roku 2027 v několika zemích",
+      "body": "Nový rok 2027 již přivítali obyvatelé na Novém Zélandu, v Japonsku, Číně, Singapuru a v některých částech Austrálie. Součástí oslav byly ohňostroje a nasvícené vodotrysky v Tokiu, Sydney či Tchaj-peji. Jako poslední přivítají nový rok polynéské ostrovy Americká Samoa a Niue.",
+      "whyItMatters": "Oslavy nového roku probíhají postupně napříč časovými pásmy celého světa.",
+      "sayIt": "Rok 2027 už přivítali lidé na Novém Zélandu, v Austrálii, Japonsku i Číně.",
+      "recap": "Lidé v Tichomoří a Asii již přivítali rok 2027.",
+      "tease": "Podívejte se, kde všude už oslavili nový rok.",
+      "publishedAt": "2026-12-31T17:11:06.000Z",
+      "firstSeenAt": "2026-12-31T17:28:56.230Z",
+      "verifiedAt": "2026-12-31T17:28:56.230Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/pri-stretech-v-pakistanu-zahynulo-23-vojaku-a-45-ozbrojencu-pise-reuters-380876",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T17:11:06.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Příchod roku 2027 už přivítali lidé na Novém Zélandu, v některých oblastech Austrálie, v Japonsku, Singapuru či Číně.",
+          "status": "supported"
+        },
+        {
+          "text": "Ohromující show byla k vidění v Tokiu, Sydney či Tchaj-peji.",
+          "status": "supported"
+        },
+        {
+          "text": "Jako poslední obydlené části oslaví příchod nového roku Americká Samoa a Niue.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-c6d6c11ab1",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "metro",
+        "Hradčanská",
+        "doprava",
+        "Praha"
+      ],
+      "hook": "Stanice metra Hradčanská se v sobotu 16. ledna uzavře",
+      "body": "Kvůli opravám za více než miliardu korun se na zhruba rok uzavře stanice metra Hradčanská. Dopravní podnik posílí pravidelné tramvajové a autobusové linky, které zajistí spojení k sousedním stanicím Dejvická a Malostranská.",
+      "whyItMatters": "Uzavření stanice přinese cestujícím dopravní komplikace, které zmírní posílené náhradní spoje.",
+      "sayIt": "Stanice Hradčanská se v lednu uzavře kvůli opravám za miliardu.",
+      "recap": "Stanice Hradčanská se v lednu uzavře na roční rekonstrukci.",
+      "tease": "Přečtěte si, jaké změny čekají cestující v pražské MHD.",
+      "publishedAt": "2026-12-31T17:01:03.000Z",
+      "firstSeenAt": "2026-12-31T17:28:59.935Z",
+      "verifiedAt": "2026-12-31T17:28:59.935Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/po-uzavreni-stanice-metra-hradcanska-pojede-vic-tramvaji-i-autobusu-380875",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T17:01:03.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Stanice metra Hradčanská se uzavře v sobotu 16. ledna.",
+          "status": "supported"
+        },
+        {
+          "text": "Rekonstrukce stanice bude trvat zhruba rok.",
+          "status": "supported"
+        },
+        {
+          "text": "Opravy stanice budou stát přes miliardu korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Dopravní podnik posílí tramvajové a autobusové linky jako náhradu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-5797a32e10",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Krym",
+        "rok 2026",
+        "krize",
+        "Ukrajina",
+        "Rusko"
+      ],
+      "hook": "Rok 2026 na Krymu provázely krize a údery",
+      "body": "Okupovaný Krym čelil v roce 2026 nedostatku benzinu, dlouhým výpadkům elektřiny, růstu cen potravin a zkažené turistické sezoně. Ukrajinské útoky na ruskou infrastrukturu a Kerčský most narušily dodávky a logistiku. Obyvatelé natáčeli videa a žádali Putina o pomoc s elektřinou a vodou, zatímco úřady pokračovaly v politických represích.",
+      "whyItMatters": "Ukazuje, jak vojenské střety a útoky na infrastrukturu zásadně mění běžný život a zásobování v okupačním regionu.",
+      "sayIt": "Rok 2026 přinesl na okupovaný Krym palivovou krizi, výpadky elektřiny a ukrajinské údery.",
+      "recap": "Krym v roce 2026 paralyzovaly krize, výpadky energií a ukrajinské vojenské údery.",
+      "tease": "Jaké další dopady měly útoky na ruskou infrastrukturu?",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "firstSeenAt": "2026-12-31T17:29:03.770Z",
+      "verifiedAt": "2026-12-31T17:29:03.770Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/palivova-krize-vypadky-elektriny-a-ukrajinske-udery-to-byl-rok-2026-na-okupovanem-krymu-380870",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T17:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Okupovaný Krym čelil v roce 2026 nedostatku benzinu a výpadkům elektřiny.",
+          "status": "supported"
+        },
+        {
+          "text": "Ukrajinské síly provedly operaci zaměřenou na Kerčský most.",
+          "status": "supported"
+        },
+        {
+          "text": "Obyvatelé natáčeli videa s výzvami Vladimiru Putinovi kvůli elektřině a vodě.",
+          "status": "supported"
+        },
+        {
+          "text": "Turistická sezona skončila neúspěšně a pláže zůstávaly prázdné.",
+          "status": "supported"
+        },
+        {
+          "text": "Ruské úřady pokračovaly v pronásledování obyvatel a politických vězňů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-d368f34e7c",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "alkohol",
+        "děti",
+        "zdraví",
+        "výchova"
+      ],
+      "hook": "Adiktolog Petr Popov varuje před ochutnáváním alkoholu u dětí",
+      "body": "Děti by neměly ochutnávat alkohol ani na Silvestra. Podle adiktologa Petra Popova to zvyšuje riziko pozdějšího pití v dospívání. Dětský organismus nedokáže alkohol dobře odbourat a nervový systém se vyvíjí do pětadvaceti let. Děti si navíc osvojují špatný vzor, že oslavy bez alkoholu neexistují.",
+      "whyItMatters": "Včasné varování před alkoholem chrání zdraví dětí a brání vzniku nebezpečných návyků v dospívání.",
+      "sayIt": "Nedávejte dětem ochutnat alkohol ani na oslavách.",
+      "recap": "Ochutnávání alkoholu v dětství škodí zdraví a vytváří špatné návyky.",
+      "tease": "Přečtěte si, proč odborníci nedoporučují ani nealkoholické kopie drinků.",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "firstSeenAt": "2026-12-31T17:29:07.521Z",
+      "verifiedAt": "2026-12-31T17:29:07.521Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/detem-nedavejte-ochutnat-alkohol-ani-na-silvestra-nabada-adiktolog-380866",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T16:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Adiktolog Petr Popov varuje před ochutnáváním alkoholu u dětí.",
+          "status": "supported"
+        },
+        {
+          "text": "Ochutnávání alkoholu u dětí zvyšuje riziko pozdějšího pití v dospívání.",
+          "status": "supported"
+        },
+        {
+          "text": "Dětský organismus nedokáže alkohol dobře odbourat.",
+          "status": "supported"
+        },
+        {
+          "text": "Nervový systém se vyvíjí přibližně do pětadvaceti let.",
+          "status": "supported"
+        },
+        {
+          "text": "Děti si od dospělých osvojují vzor, že k oslavám patří alkohol.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-d9fa725803",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Artemis III",
+        "NASA",
+        "raketa SLS"
+      ],
+      "hook": "Raketa Artemis III SLS vyjela na rampu",
+      "body": "Raketa SLS v uspořádání pro krátkou sestavu opustila montážní budovu a zamířila na odpalovací komplex na Floridě. Čeká ji zkouška nádrží, při které technici prověří upravené vybavení pro plnění paliva a postupy pro odpočítávání před startem mise Artemis III.",
+      "whyItMatters": "Tento test prověří nové vybavení pro plnění paliva a postupy pro odpočítávání.",
+      "sayIt": "Raketa Artemis III SLS se připravuje na testování palivových systémů.",
+      "recap": "Testovací přípravy rakety SLS pro misi Artemis III.",
+      "publishedAt": "2026-12-31T15:38:20.000Z",
+      "firstSeenAt": "2026-12-31T17:29:40.027Z",
+      "verifiedAt": "2026-12-31T17:29:40.027Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T15:38:20.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Raketa Artemis III SLS vyjela na odpalovací komplex.",
+          "status": "supported"
+        },
+        {
+          "text": "Raketa podstoupí zkoušku nádrží a prověří nové vybavení pro plnění paliva.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-4e3e27c7f6",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ukrajina",
+        "Rusko",
+        "Charkov",
+        "příměří"
+      ],
+      "hook": "Dron v Charkově zabil dítě navzdory příměří",
+      "body": "Při útoku ruského dronu na auto v Charkově zemřelo dítě. Incident se stal během platnosti osmačtyřicetihodinového příměří mezi Ruskem a Ukrajinou. Po prvním zásahu následoval na stejném místě ještě druhý úder. Moskva obvinila Kyjev z mnoha porušení klidu zbraní, avšak bez důkazů.",
+      "whyItMatters": "Ukazuje to, že ani vyhlášené příměří nezastavilo útoky na civilní cíle a oběti na životech.",
+      "sayIt": "V Charkově zemřelo dítě při dronovém útoku navzdory vánočnímu příměří.",
+      "recap": "Dron v Charkově zabil dítě během platného příměří.",
+      "tease": "Podívejte se na další podrobnosti o aktuálním vývoji.",
+      "publishedAt": "2026-12-31T15:08:41.000Z",
+      "firstSeenAt": "2026-12-31T17:29:51.249Z",
+      "verifiedAt": "2026-12-31T17:29:51.249Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-plati-primeri-v-charkove-dron-zabil-dite-380872",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T15:08:41.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ruský dron zaútočil v Charkově na auto a zabil dítě.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok se stal v době platnosti osmačtyřicetihodinového příměří.",
+          "status": "supported"
+        },
+        {
+          "text": "Po prvním úderu zaútočila Moskva na stejné místo znovu.",
+          "status": "supported"
+        },
+        {
+          "text": "Moskva viní Kyjev z porušení příměří, ale nepředložila důkazy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-57d4cad38a",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Marek Ztracený",
+        "Ewa Farna",
+        "hudba",
+        "koncerty"
+      ],
+      "hook": "Marek Ztracený a Ewa Farna ovládli hudební rok 2026",
+      "body": "Zpěvák Marek Ztracený přilákal na Letenskou pláň zhruba sedmdesát tisíc lidí na svůj velký koncert, kde vystoupil u klavíru zavěšeného nad lidmi. Ewa Farna zase zcela zaplnila pražský stadion v Edenu třemi vystoupeními za sebou. Její píseň Vzpomeneš, kterou nahrála s kapelou Mirai, se stala nejhranější skladbou v českých rádiích.",
+      "whyItMatters": "Ukazuje to, kteři čeští hudebníci byli nejúspěšnější v rádiích, na internetu a na koncertech v roce 2026.",
+      "sayIt": "Jak se dařilo českým hudebníkům v roce 2026?",
+      "recap": "Marek Ztracený a Ewa Farna zaznamenali v roce 2026 obrovský úspěch na koncertech i v rádiích.",
+      "tease": "Podívejte se na další úspěšné interprety.",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "firstSeenAt": "2026-12-31T17:30:01.351Z",
+      "verifiedAt": "2026-12-31T17:30:01.351Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-2026-byl-v-hudbe-uspesny-pro-ztraceneho-ci-farnou-380869",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T15:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Marek Ztracený a Ewa Farna patří k nejúspěšnějším tuzemským interpretům roku 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Marek Ztracený uspořádal koncert na Letenské pláni pro zhruba sedmdesát tisíc fanoušků.",
+          "status": "supported"
+        },
+        {
+          "text": "Ewa Farna vyprodala v pražském Edenu tři koncerty po sobě.",
+          "status": "supported"
+        },
+        {
+          "text": "Píseň Vzpomeneš od Ewy Farne a kapely Mirai byla nejúspěšnější skladbou v českých rádiích.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-c6718ea69e",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Epstein",
+        "Nové Mexiko",
+        "vyšetřování",
+        "zpráva"
+      ],
+      "hook": "Na ranči Zorro úřady ignorovaly zneužívání",
+      "body": "Zpráva komise v Novém Mexiku odhalila, že úřady nešetřily podezření ze zneužívání dívek na ranči Jeffreyho Epsteina. Podle výpovědí tam docházelo k obchodování s lidmi. Zpráva hovoří o systémovém selhání úřadů. Bývalý guvernér a prokurátor měli s Epsteinem vazby, ale pochybení popřeli.",
+      "whyItMatters": "Ukazuje to, jak úřady dlouhodobě přehlížely varování před pachateli závažné trestné činnosti.",
+      "sayIt": "Úřady podle komise selhaly v ochraně zranitelných osob.",
+      "recap": "Komise v Novém Mexiku zdokumentovala ignorované zneužívání na Epsteinově ranči.",
+      "tease": "Přečtěte si, jaké vazby vedly k vlivným politikům.",
+      "publishedAt": "2026-12-31T13:20:38.000Z",
+      "firstSeenAt": "2026-12-31T17:30:10.767Z",
+      "verifiedAt": "2026-12-31T17:30:10.767Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/urady-ignorovaly-podezreni-ze-zneuzivani-na-epsteinove-ranci-uvadi-zprava-380867",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T13:20:38.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Úřady v Novém Mexiku nevyšetřovaly podezření ze zneužívání na Epsteinově ranči.",
+          "status": "supported"
+        },
+        {
+          "text": "Zpráva označuje situaci za systémové selhání ochrany zranitelných osob.",
+          "status": "supported"
+        },
+        {
+          "text": "Komise vyslechla devět žen, které byly na ranči zneužívány.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyšetřování poukázalo na vazby mezi Epsteinem a bývalými politiky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-a2a2f2b4d7",
       "type": "text",
