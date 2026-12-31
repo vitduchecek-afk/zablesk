@@ -1,28 +1,1347 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T09:21:44.393Z",
+  "generatedAt": "2026-12-31T12:42:03.860Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "history-a2a2f2b4d7",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "pivo",
+        "Guinness"
+      ],
+      "hook": "Arthur Guinness podepsal dlouhý pronájem pivovaru",
+      "body": "Irský výrobce piva a podnikatel Arthur Guinness získal v roce 1759 v Dublinu pronájem pro pivovar St. James's Gate na devět tisíc let. Za roční poplatek čtyřicet pět liber začal vařit tmavé pivo zvané Guinness.",
+      "whyItMatters": "Tento krok položil základ pro vznik světoznámé značky piva a dlouholeté podnikatelské tradice.",
+      "sayIt": "Věděli jste, že Arthur Guinness uzavřel nájem na pivovar na devět tisíc let?",
+      "recap": "Arthur Guinness si v roce 1759 pronajal pivovar v Dublinu.",
+      "tease": "Co všechno se v dějinách pivovarnictví ještě událo?",
+      "publishedAt": "2026-12-31T12:39:44.242Z",
+      "firstSeenAt": "2026-12-31T12:39:44.242Z",
+      "verifiedAt": "2026-12-31T12:39:44.242Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Guinness",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Arthur Guinness podepsal pronájem pivovaru St. James's Gate v Dublinu.",
+          "status": "supported"
+        },
+        {
+          "text": "Pronájem byl sjednán na devět tisíc let.",
+          "status": "supported"
+        },
+        {
+          "text": "Roční poplatek činil čtyřicet pět liber.",
+          "status": "supported"
+        },
+        {
+          "text": "Smlouva byla uzavřena v roce 1759.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-81c92fb85a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "válka",
+        "usa"
+      ],
+      "hook": "Americká armáda neuspěla u Quebecu",
+      "body": "V roce 1775 se americké vojsko pokusilo dobýt město Quebec a získat na svou stranu francouzské Kanaďany, ale Britové útok odrazili. Ozbrojený konflikt trval osm let a bojovalo se v Severní Americe, Karibiku i na oceánu. V roce 1783 britská koruna uznala nezávislost třinácti kolonií.",
+      "whyItMatters": "Tento konflikt vedl ke vzniku Spojených států jako svobodného státu.",
+      "sayIt": "Válka za nezávislost skončila vznikem Spojených států.",
+      "recap": "Američané prohráli u Quebecu, ale po letech bojů získali nezávislost.",
+      "tease": "Jak vypadalo klíčové obležení, které rozhodlo válku?",
+      "publishedAt": "2026-12-31T12:39:42.177Z",
+      "firstSeenAt": "2026-12-31T12:39:42.177Z",
+      "verifiedAt": "2026-12-31T12:39:42.177Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Britské síly odrazily pokus americké armády o dobytí Quebecu v roce 1775.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem útoku na Quebec bylo také získat podporu francouzských Kanaďanů.",
+          "status": "supported"
+        },
+        {
+          "text": "Válka trvala osm let a probíhala v Severní Americe, Karibiku a na Atlantském oceánu.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1783 uznala britská koruna nezávislost třinácti kolonií.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-84df88e972",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "královna",
+        "kanada",
+        "historie",
+        "ottawa"
+      ],
+      "hook": "Královna Victoria vybrala Ottawu za hlavní město",
+      "body": "V roce 1857 určila britská královna Victoria tehdejší dřevařskou osadu Ottawa jako hlavní město kanadské kolonie. Tato panovnice vládla Spojenému království Velké Británie a Irska od roku 1837 do roku 1901. Její dlouhá vláda trvající přes šedesát let přinesla rozsáhlé průmyslové, politické, vědecké i vojenské změny. Roku 1876 získala také titul indické císařovny.",
+      "whyItMatters": "Rozhodnutí panovnice určilo politické centrum Kanady a ovlivnilo vývoj britského impéria.",
+      "sayIt": "Královna Victoria vybrala Ottawu za hlavní město Kanady v roce 1857.",
+      "recap": "Královna Victoria vybrala roku 1857 Ottawu jako hlavní město Kanady.",
+      "tease": "Chceš vědět, jaké další tituly tato panovnice získala?",
+      "publishedAt": "2026-12-31T12:39:39.833Z",
+      "firstSeenAt": "2026-12-31T12:39:39.833Z",
+      "verifiedAt": "2026-12-31T12:39:39.833Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Queen_Victoria",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1857 královna Victoria zvolila Ottawu za hlavní město britské kolonie v Kanadě.",
+          "status": "supported"
+        },
+        {
+          "text": "Ottawa byla tehdy malou dřevařskou osadou.",
+          "status": "supported"
+        },
+        {
+          "text": "Victoria byla královnou Spojeného království od roku 1837 do roku 1901.",
+          "status": "supported"
+        },
+        {
+          "text": "Její vláda trvala 63 let a 216 dní.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1876 získala navíc titul indické císařovny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-1ef18326c8",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "bitva",
+        "historie",
+        "válka"
+      ],
+      "hook": "Bitva u Stones River přinesla nejvyšší ztráty",
+      "body": "Bitva u Stones River vypukla v prosinci 1862 v Tennessee. Obě strany v ní utrpěly největší procentuální ztráty ze všech hlavních střetů americké občanské války. Boje skončily výhrou unijních sil po ústupu nepřátelské armády. Výhra zvedla morálku po porážce u Fredericksburgu a podpořila vydání Proklamace o zrušení otroctví.",
+      "whyItMatters": "Tento střet posílil postavení prezidenta Lincolna a odradil evropské mocnosti od podpory Konfederace.",
+      "sayIt": "Věděli jste, že bitva u Stones River měla nejvyšší procento ztrát?",
+      "recap": "Střet u Stones River přinesl Unii draze zaplacené vítězství.",
+      "tease": "Přečtěte si o dalších důležitých momentech občanské války.",
+      "publishedAt": "2026-12-31T12:39:37.099Z",
+      "firstSeenAt": "2026-12-31T12:39:37.099Z",
+      "verifiedAt": "2026-12-31T12:39:37.099Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Stones_River",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Bitva u Stones River začala v prosinci 1862 v Tennessee.",
+          "status": "supported"
+        },
+        {
+          "text": "Obě strany měly v této bitvě nejvyšší procentuální ztráty z hlavních bitev války.",
+          "status": "supported"
+        },
+        {
+          "text": "Střet skončil vítězstvím Unie po ústupu nepřátelské armády.",
+          "status": "supported"
+        },
+        {
+          "text": "Výhra zlepšila morálku Unie po prohře u Fredericksburgu.",
+          "status": "supported"
+        },
+        {
+          "text": "Úspěch podpořil vydání Proklamace o zrušení otroctví a odradil Evropu od zásahu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-75cc624a88",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "New York",
+        "Silvestr",
+        "tradice"
+      ],
+      "hook": "Times Square Ball poprvé klesla v roce 1907",
+      "body": "V New Yorku se konala vůbec první oslava příchodu nového roku spuštěná koulí na střeše budovy One Times Square. Speciální koule se začíná spouštět po speciálním stožáru minutu před půlnocí a dole zastaví přesně o půlnoci, čímž ohlásí začátek nového roku.",
+      "whyItMatters": "Tato událost založila dodnes trvající novoroční tradici spouštění koule v centru New Yorku.",
+      "sayIt": "Věděl jsi, že slavné spouštění novoroční koule v New Yorku proběhlo poprvé v roce 1907?",
+      "recap": "První spuštění koule proběhlo v New Yorku roku 1907.",
+      "tease": "Chceš vědět víc o dalších silvestrovských tradicích?",
+      "publishedAt": "2026-12-31T12:39:34.345Z",
+      "firstSeenAt": "2026-12-31T12:39:34.345Z",
+      "verifiedAt": "2026-12-31T12:39:34.345Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Times_Square_Ball",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "New York City uspořádalo první spouštění koule v roce 1907.",
+          "status": "supported"
+        },
+        {
+          "text": "Koule se nachází na střeše budovy One Times Square.",
+          "status": "supported"
+        },
+        {
+          "text": "Pohyb koule po stožáru začíná v 11:59 a končí o půlnoci.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-3110d0689a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "New York",
+        "mosty",
+        "technika",
+        "historie"
+      ],
+      "hook": "Manhattan Bridge se v roce 1909 otevřel dopravě",
+      "body": "Tato visutá konstrukce překlenula řeku East River v New Yorku. Spojila čtvrť Lower Manhattan s centrem Brooklynu. Projekt navrhl Leon Moisseiff a stavba měří přes dva kilometry. Díky svému technickému řešení je považována za předchůdkyni všech dnešních moderních visutých mostů.",
+      "whyItMatters": "Jde o klíčovou dopravní spojnici mezi Manhattanem a Long Islandem, která ovlivnila vývoj mostního stavitelství.",
+      "sayIt": "Manhattan Bridge je víc než jen cesta přes řeku, je to technický vzor pro moderní mosty.",
+      "recap": "Most z roku 1909 propojil newyorské čtvrti a nastavil standard pro budoucí visuté konstrukce.",
+      "publishedAt": "2026-12-31T12:39:32.302Z",
+      "firstSeenAt": "2026-12-31T12:39:32.302Z",
+      "verifiedAt": "2026-12-31T12:39:32.302Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Manhattan_Bridge",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Manhattan Bridge byl otevřen pro dopravu v roce 1909.",
+          "status": "supported"
+        },
+        {
+          "text": "Most spojuje Lower Manhattan a centrum Brooklynu přes řeku East River.",
+          "status": "supported"
+        },
+        {
+          "text": "Autorem návrhu mostu je Leon Moisseiff.",
+          "status": "supported"
+        },
+        {
+          "text": "Stavba měří celkem 2 089 metrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Konstrukce je považována za předchůdce moderních visutých mostů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c84ae14a31",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "korejská válka",
+        "wonju",
+        "historie"
+      ],
+      "hook": "V bitvě u Wonju zaútočila Severní Korea",
+      "body": "Během korejské války napadla vojska Severní Koreje jednotky Spojených národů v prvním střetu u města Wonju. Šlo o ozbrojený střet na Korejském poloostrově, kde proti sobě stála Severní a Jižní Korea se svými spojenci. Severní Koreji pomáhaly Čína a Sovětský svaz, zatímco Jižní Koreu podporovalo mezinárodní společenství v čele s USA.",
+      "whyItMatters": "Tato bitva byla součástí velkého ozbrojeného konfliktu na Korejském poloostrově, do kterého se zapojily světové velmoci.",
+      "sayIt": "Severokorejci zaútočili na síly OSN v prvním střetu u Wonju.",
+      "recap": "Severokorejská vojska napadla v roce 1950 síly OSN u Wonju.",
+      "tease": "Chceš vědět, jak dopadl druhý střet?",
+      "publishedAt": "2026-12-31T12:39:12.339Z",
+      "firstSeenAt": "2026-12-31T12:39:12.339Z",
+      "verifiedAt": "2026-12-31T12:39:12.339Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Korean_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1950 zaútočila severokorejská vojska na síly OSN v prvním střetu u Wonju.",
+          "status": "supported"
+        },
+        {
+          "text": "Korejský konflikt probíhal na Korejském poloostrově mezi Severní a Jižní Koreou a jejich spojenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Severní Koreu podpořila Čína a Sovětský svaz.",
+          "status": "supported"
+        },
+        {
+          "text": "Jižní Koreu podpořily Spojené státy v čele sil OSN.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ec423322cd",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "mince",
+        "velká británie"
+      ],
+      "hook": "Britská mince farthing přestala platit",
+      "body": "Tato stará britská mince představovala čtvrtinu původního pence, což odpovídá zhruba desetině nového pence. Její ražba začala ve třináctém století v Anglii. Poslední kusy byly vyraženy v roce padesát šest a na konci roku šedesát definitivně ztratila platnost.",
+      "whyItMatters": "Konec této mince uzavřel dlouhou historii drobného platidla sahající až do středověku.",
+      "sayIt": "Mince farthing se přestala razit v roce padesát šest.",
+      "recap": "Farthing byl zrušen na konci roku 1960.",
+      "tease": "Chcete vědět víc o starých mincích?",
+      "publishedAt": "2026-12-31T12:39:01.997Z",
+      "firstSeenAt": "2026-12-31T12:39:01.997Z",
+      "verifiedAt": "2026-12-31T12:39:01.997Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_British_farthing",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Britská mince farthing přestala platit na konci roku 1960.",
+          "status": "supported"
+        },
+        {
+          "text": "Farthing měl hodnotu jedné čtvrtiny starého pence.",
+          "status": "supported"
+        },
+        {
+          "text": "Ražba této mince začala ve 13. století.",
+          "status": "supported"
+        },
+        {
+          "text": "Výroba mincí skončila v roce 1956.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-4dccca7f88",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "převrat",
+        "Bokassa"
+      ],
+      "hook": "Jean-Bédel Bokassa zahájil převrat v roce 1965",
+      "body": "V roce tisíc devět set šedesát pět provedli vojenští důstojníci v čele s Jeanem-Bédélem Bokassou převrat proti vládě prezidenta, kterým byl David Dacko. Jean-Bédel Bokassa byl politik a voják ze Středoafrické republiky. Později vedl tento stát jako druhý prezident a také jako císař.",
+      "whyItMatters": "Tato událost vedla k tomu, že Jean-Bédel Bokassa ovládl Středoafrickou republiku a později se stal jejím císařem.",
+      "sayIt": "Vojenský převrat v roce 1965 změnil vedení státu.",
+      "recap": "Jean-Bédel Bokassa svrhl vládu v roce 1965.",
+      "publishedAt": "2026-12-31T12:38:59.467Z",
+      "firstSeenAt": "2026-12-31T12:38:59.467Z",
+      "verifiedAt": "2026-12-31T12:38:59.467Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1965 začal převrat pod vedením Jeana-Bédela Bokassy.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem převratu byla vláda prezidenta Davida Dacka.",
+          "status": "supported"
+        },
+        {
+          "text": "Jean-Bédel Bokassa byl politik a voják.",
+          "status": "supported"
+        },
+        {
+          "text": "Bokassa vládl jako druhý prezident a později jako císař.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-b1141ee2e2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "baseball",
+        "historie",
+        "nehoda"
+      ],
+      "hook": "Baseballista Roberto Clemente zemřel při havárii letadla",
+      "body": "Hráč baseballu Roberto Clemente zahynul v roce devatenáct set sedmdesát dva při pádu letadla. Letěl pomoci obětem zemětřesení v Nikaragui. Jeho stroj Douglas DC sedm se zřítil do moře u pobřeží Portorika. Později se stal prvním hráčem latinskoamerického původu uvedeným do Síně slávy.",
+      "whyItMatters": "Ukazuje to tragický konec velkého sportovce, který zemřel při humanitární misi.",
+      "sayIt": "Roberto Clemente zemřel při letu s pomocí pro oběti zemětřesení.",
+      "recap": "Roberto Clemente zahynul v roce 1972 při přepravě pomoci.",
+      "tease": "Přečtěte si o jeho vstupu do Síně slávy.",
+      "publishedAt": "2026-12-31T12:38:54.505Z",
+      "firstSeenAt": "2026-12-31T12:38:54.505Z",
+      "verifiedAt": "2026-12-31T12:38:54.505Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Roberto_Clemente",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roberto Clemente zemřel při havárii letadla v roce 1972.",
+          "status": "supported"
+        },
+        {
+          "text": "Letěl dodat pomoc obětem zemětřesení v Nikaragui.",
+          "status": "supported"
+        },
+        {
+          "text": "Stroj se zřítil u pobřeží Portorika.",
+          "status": "supported"
+        },
+        {
+          "text": "Clemente se stal prvním latinskoamerickým hráčem v Síni slávy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ffcc37b2b9",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "požár",
+        "bezpečnost"
+      ],
+      "hook": "Zaměstnanci zapálili hotel Dupont Plaza v San Juanu",
+      "body": "Nespokojení pracovníci úmyslně založili požár v hotelu v Portoriku kvůli sporům s vedením. Oheň si vyžádal desítky lidských životů a stovky zraněných. Jde o nejhorší neštěstí tohoto druhu v historii ostrova a druhé nejtragičtější v dějinách Spojených států. Tragédie následně vedla ke změnám bezpečnostních pravidel v ubytovacích zařízeních po celém světě.",
+      "whyItMatters": "Tato událost vedla ke zpřísnění bezpečnostních předpisů v hotelech globálně.",
+      "sayIt": "Požár hotelu Dupont Plaza vedl ke změnám pravidel.",
+      "recap": "Úmyslně založený oheň v hotelu změnil bezpečnostní pravidla.",
+      "tease": "Co vedlo k dalším změnám?",
+      "publishedAt": "2026-12-31T12:38:45.156Z",
+      "firstSeenAt": "2026-12-31T12:38:45.156Z",
+      "verifiedAt": "2026-12-31T12:38:45.156Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Zaměstnanci zapálili hotel Dupont Plaza v San Juanu.",
+          "status": "supported"
+        },
+        {
+          "text": "Při požáru zemřelo přes devadesát lidí a sto čtyřicet utrpělo zranění.",
+          "status": "supported"
+        },
+        {
+          "text": "Důvodem byl spor pracovníků s vlastníky hotelu.",
+          "status": "supported"
+        },
+        {
+          "text": "Jedná se o nejtragičtější hotelový požár v historii Portorika.",
+          "status": "supported"
+        },
+        {
+          "text": "Událost vyvolala úpravy bezpečnostních politik v hotelech po celém světě.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-fd550c9490",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "zločin",
+        "zákony"
+      ],
+      "hook": "Brandon Teena byl zavražděn v Nebrasce",
+      "body": "Americký trans muž Brandon Teena čelil znásilnění a vraždě v americkém městě Humboldt v roce 1993. Útok spáchali John Lotter a Tom Nissen. Při události přišli o život také Phillip DeVine a Lisa Lambert. Tato událost a pozdější smrt Matthewa Sheparda vyvolaly snahu o prosazení zákonů proti zločinům z nenávisti.",
+      "whyItMatters": "Tragická událost zásadně ovlivnila americké snahy o schválení zákonů zaměřených proti zločinům z nenávisti.",
+      "sayIt": "Vražda Brandona Teeny v roce 1993 vedla ke změnám v zákonech.",
+      "recap": "Brandon Teena byl zavražděn v roce 1993.",
+      "tease": "Jak tento případ změnil legislativu?",
+      "publishedAt": "2026-12-31T12:38:42.068Z",
+      "firstSeenAt": "2026-12-31T12:38:42.068Z",
+      "verifiedAt": "2026-12-31T12:38:42.068Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Brandon_Teena",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Brandon Teena byl americký trans muž.",
+          "status": "supported"
+        },
+        {
+          "text": "Byl znásilněn a zavražděn v Humboldt v Nebrasce v roce 1993.",
+          "status": "supported"
+        },
+        {
+          "text": "Při události byli zabiti i Phillip DeVine a Lisa Lambert.",
+          "status": "supported"
+        },
+        {
+          "text": "Pachateli byli John Lotter a Tom Nissen.",
+          "status": "supported"
+        },
+        {
+          "text": "Smrt vedla k většímu tlaku na zákony proti zločinům z nenávisti v USA.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-dd067fc883",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "euro",
+        "historie",
+        "evropa",
+        "měna"
+      ],
+      "hook": "Evropský směnný mechanismus zmrazil kurzy měn",
+      "body": "V roce 1998 zmrazil Evropský směnný mechanismus kurzy původních měn v eurozóně a stanovil hodnotu eura. Tento systém byl zaveden pro snížení kolísání kurzů a dosažení měnové stability v Evropě spolu s jednotnou měnou.",
+      "whyItMatters": "Pomohlo to stabilizovat měny v Evropě a připravit cestu pro zavedení eura.",
+      "sayIt": "V roce 1998 se zmrazily kurzy měn v eurozóně.",
+      "recap": "Zmrazení kurzů v roce 1998 určilo hodnotu eura.",
+      "tease": "Chcete vědět více o vzniku eura?",
+      "publishedAt": "2026-12-31T12:38:35.746Z",
+      "firstSeenAt": "2026-12-31T12:38:35.746Z",
+      "verifiedAt": "2026-12-31T12:38:35.746Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1998 Evropský směnný mechanismus zmrazil kurzy měn v eurozóně.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento krok stanovil hodnotu euro měny.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém sloužil ke snížení kolísání kurzů a dosažení stability.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ba8e48d10b",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "politika",
+        "historie",
+        "Rusko"
+      ],
+      "hook": "Vladimir Putin se stal v roce 1999 úřadujícím prezidentem",
+      "body": "Po nečekané abdikaci prezidenta Borise Jelcina v roce 1999 převzal úřad ruského premiéra Vladimir Putin, který začal působit jako úřadující hlava státu. Tento bývalý zpravodajský důstojník a ruský politik zastával prezidentskou funkci v letech 1999 až 2008 a znovu od roku 2012. Také vedl ruskou vládu jako premiér.",
+      "whyItMatters": "Událost představuje zásadní mocenský zlom v moderních ruských dějinách, který nastartoval dlouholetou politickou nadvládu jednoho vůdce.",
+      "sayIt": "V roce 1999 převzal Vladimir Putin moc po Jelcinově rezignaci.",
+      "recap": "Putin stanul v čele Ruska po abdikaci Jelcina roku 1999.",
+      "publishedAt": "2026-12-31T12:38:30.791Z",
+      "firstSeenAt": "2026-12-31T12:38:30.791Z",
+      "verifiedAt": "2026-12-31T12:38:30.791Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1999 se Vladimir Putin stal úřadujícím prezidentem.",
+          "status": "supported"
+        },
+        {
+          "text": "Boris Jelcin nečekaně abdikoval.",
+          "status": "supported"
+        },
+        {
+          "text": "Vladimir Putin je bývalý zpravodajský důstojník a politik.",
+          "status": "supported"
+        },
+        {
+          "text": "Putin sloužil jako prezident od roku 2012 a předtím v letech 1999 až 2008.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-d2114702ce",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Somálsko",
+        "historie",
+        "konflikt"
+      ],
+      "hook": "Válka v Somálsku začala v roce 2006",
+      "body": "Vládní síly zaútočily na poslední baštu Islámských soudů ve městě Jilib. Etiopské jednotky podpořené Spojenými státy vtrhly do země, aby svrhly Islámské soudy a dosadily přechodnou vládu. Konflikt přerostl v okupaci a povstání, přičemž povstalci získali většinu ztraceného území zpět. Tato událost vyvolala obrovský útěk obyvatelstva.",
+      "whyItMatters": "Ukazuje to, jak zahraniční vojenský zásah může vést k dlouhému konfliktu, rozsáhlé okupaci a masovému přesunu obyvatel.",
+      "sayIt": "Válka v Somálsku začala v roce 2006 invazí a vedla k obrovskému vysídlení lidí.",
+      "recap": "Válka v Somálsku v roce 2006 přinesla invazi a silný odpor.",
+      "publishedAt": "2026-12-31T12:38:24.447Z",
+      "firstSeenAt": "2026-12-31T12:38:24.447Z",
+      "verifiedAt": "2026-12-31T12:38:24.447Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Válka v Somálsku začala v roce 2006.",
+          "status": "supported"
+        },
+        {
+          "text": "Vládní síly zaútočily na poslední baštu Islámských soudů ve městě Jilib.",
+          "status": "supported"
+        },
+        {
+          "text": "Etiopské jednotky podpořené Spojenými státy vtrhly do země kvůli svržení Islámských soudů.",
+          "status": "supported"
+        },
+        {
+          "text": "Povstalci do roku 2008 získali většinu ztraceného území zpět.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt způsobil druhé největší vysídlení obyvatel od roku 1991.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-6df0daa0f2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "římská říše"
+      ],
+      "hook": "Romulus Augustus ztratil trůn roku 476",
+      "body": "V roce 476 donutil germánský velitel Odoaker posledního císaře Romula Augusta k abdikaci a ovládl Itálii. Odoaker se stal králem a neusiloval o císařský titul. Senát odeslal odznaky moci do Konstantinopole. Východořímský vládce Zenon byl sice formálně uznáván, ale Itálie se ocitla v rukou nezávislých germánských vládců.",
+      "whyItMatters": "Tato událost symbolicky uzavřela dlouhé období rozpadu starověkého římského státu na západě.",
+      "sayIt": "Poslední západořímský vládce byl sesazen v roce 476.",
+      "recap": "Odoaker sesadil posledního císaře a převzal moc v Itálii.",
+      "publishedAt": "2026-12-31T12:38:17.977Z",
+      "firstSeenAt": "2026-12-31T12:38:17.977Z",
+      "verifiedAt": "2026-12-31T12:38:17.977Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/P%C3%A1d_Z%C3%A1pado%C5%99%C3%ADmsk%C3%A9_%C5%99%C3%AD%C5%A1e",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 476 byl poslední císař Romulus Augustus donucen k abdikaci.",
+          "status": "supported"
+        },
+        {
+          "text": "Abdikaci vynutil římský velitel germánského původu Flavius Odoaker.",
+          "status": "supported"
+        },
+        {
+          "text": "Odoaker se po sesazení císaře zmocnil vlády nad územím Itálie.",
+          "status": "supported"
+        },
+        {
+          "text": "Odoaker nepřijal titul císaře, ale nechal se prohlásit králem.",
+          "status": "supported"
+        },
+        {
+          "text": "Římský senát poslal císařské insignie východořímskému císaři Zenonovi.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-2b347da412",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Rakouské císařství",
+        "historie",
+        "František Josef I."
+      ],
+      "hook": "Rakouské císařství zahájilo éru absolutismu",
+      "body": "Vládce František Josef I. vydal na konci roku 1851 takzvané silvestrovské patenty. Tímto krokem začalo období politického tlaku vedeného Alexandrem Bachem. Tento poloúřední název označoval území pod kontrolou habsbursko-lotrinské dynastie od srpna 1804 do prosince 1867.",
+      "whyItMatters": "Ukazuje to, jak panovník omezil svobody vydáním nových nařízení na konci roku 1851.",
+      "sayIt": "Silvestrovské patenty z roku 1851 odstartovaly období silného politického tlaku.",
+      "recap": "Silvestrovské patenty z roku 1851 odstartovaly éru absolutismu v habsburské říši.",
+      "tease": "Chcete vědět, jak dopadly další panovnické kroky?",
+      "publishedAt": "2026-12-31T12:38:11.468Z",
+      "firstSeenAt": "2026-12-31T12:38:11.468Z",
+      "verifiedAt": "2026-12-31T12:38:11.468Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Rakousk%C3%A9_c%C3%ADsa%C5%99stv%C3%AD",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "František Josef I. vydal v roce 1851 silvestrovské patenty.",
+          "status": "supported"
+        },
+        {
+          "text": "Silvestrovské patenty představovaly začátek Bachova absolutismu.",
+          "status": "supported"
+        },
+        {
+          "text": "Rakouské císařství existovalo od 11. srpna 1804 do 21. prosince 1867.",
+          "status": "supported"
+        },
+        {
+          "text": "Země patřily pod vládu rodu habsbursko-lotrinského.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ac89c778df",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Los Angeles",
+        "film",
+        "historie"
+      ],
+      "hook": "Western Souboj na slunci měl premiéru v Los Angeles",
+      "body": "V roce 1946 proběhla v Los Angeles premiéra amerického westernu Souboj na slunci. Toto kalifornské sídlo představuje druhé nejlidnatější město v USA a funguje jako významná metropole pro kulturu, vědu i obchod.",
+      "whyItMatters": "Město je klíčovým centrem pro americký filmový průmysl a globální kulturu.",
+      "sayIt": "Věděli jste, že velká filmová premiéra proběhla v největším kalifornském městě už v roce 1946?",
+      "recap": "V roce 1946 mělo Los Angeles premiéru filmu Souboj na slunci.",
+      "tease": "Co dalšího se v tomto filmovém městě odehrálo?",
+      "publishedAt": "2026-12-31T12:37:58.430Z",
+      "firstSeenAt": "2026-12-31T12:37:58.430Z",
+      "verifiedAt": "2026-12-31T12:37:58.430Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Los_Angeles",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1946 měl v Los Angeles premiéru americký western Souboj na slunci.",
+          "status": "supported"
+        },
+        {
+          "text": "Los Angeles je největší město v Kalifornii a druhé nejlidnatější v USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Město je centrem kultury, vědy, technologií a obchodu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-958e28f342",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Rumunsko",
+        "televize",
+        "historie"
+      ],
+      "hook": "Rumunská televize SRTV zahájila vysílání roku 1956",
+      "body": "Rumunská televize SRTV začala vysílat v roce 1956. Tento stát leží na rozmezí střední, východní a jihovýchodní Evropy. Na jeho území žije devatenáct milionů lidí a hlavní metropolí je Bukurešť. Většinu obyvatel tvoří Rumuni a hlavní mluvenou řečí je rumunština.",
+      "whyItMatters": "Ukazuje to moment, kdy v zemi začalo televizní vysílání.",
+      "sayIt": "Věděli jste, že rumunská televize SRTV poprvé vysílala v roce 1956?",
+      "recap": "Televize SRTV začala vysílat v roce 1956.",
+      "publishedAt": "2026-12-31T12:37:54.678Z",
+      "firstSeenAt": "2026-12-31T12:37:54.678Z",
+      "verifiedAt": "2026-12-31T12:37:54.678Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Rumunsko",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Rumunská televize SRTV poprvé vysílala v roce 1956.",
+          "status": "supported"
+        },
+        {
+          "text": "Rumunsko je stát v Evropě s devatenácti miliony obyvatel.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ce17a8ded1",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Portoriko",
+        "požár",
+        "historie"
+      ],
+      "hook": "Hotel Dupont Plaza v Portoriku byl podpálen",
+      "body": "V roce 1986 způsobili nespokojení pracovníci požár v hotelu v portorickém městě San Juan. Oheň si vyžádal životy devadesáti šesti lidí a dalších sto čtyřicet osob utrpělo zranění.",
+      "whyItMatters": "Tato tragédie ukazuje na extrémní dopady pracovních konfliktů, které přerostly v obrovské neštěstí s desítkami obětí.",
+      "sayIt": "V roce 1986 shořel hotel v Portoriku kvůli nespokojeným zaměstnancům a zemřelo desítky lidí.",
+      "recap": "Požár hotelu v San Juanu v roce 1986 usmrtil 96 lidí.",
+      "tease": "Chceš vědět víc o historii Portorika?",
+      "publishedAt": "2026-12-31T12:37:48.922Z",
+      "firstSeenAt": "2026-12-31T12:37:48.922Z",
+      "verifiedAt": "2026-12-31T12:37:48.922Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Portoriko",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1986 nespokojení zaměstnanci podpálili Dupont Plaza Hotel v San Juanu.",
+          "status": "supported"
+        },
+        {
+          "text": "Při požáru zemřelo 96 osob a 140 bylo zraněno.",
+          "status": "supported"
+        },
+        {
+          "text": "Portoriko je nezačleněné území Spojených států amerických v Karibském moři.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "tech-5af119e19b",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Porsche",
+        "elektromobily",
+        "technologie",
+        "automobily"
+      ],
+      "hook": "Elektrické Porsche 718 Boxster napodobuje vibrace benzinového motoru",
+      "body": "Testovací prototyp elektrického Porsche 718 Boxster zachovává těžiště tradičního vozu s motorem uprostřed díky tvaru a uložení baterie. Po aktivaci režimu E-Shift vůz simuluje zvuk atmosférického plochého šestiválce. Ten doplňuje reálnými vibracemi pronikajícími přímo do kabiny, takže řidič podle testů sotva pozná rozdíl oproti benzínové verzi.",
+      "whyItMatters": "Výrobci sportovních aut hledají způsoby, jak u elektrických pohonů zachovat mechanický zážitek a emoce typické pro spalovací motory.",
+      "sayIt": "Porsche u elektrického Boxsteru pouští do kabiny umělý zvuk šestiválce i skutečné vibrace.",
+      "recap": "Prototyp elektrického Boxsteru napodobuje spalovací motor pomocí chytrého rozložení baterie, umělého zvuku a vibrací v interiéru.",
+      "tease": "Jak Porsche přesvědčuje řidiče, že nesedí v tichém elektromobilu?",
+      "publishedAt": "2026-12-31T12:00:03.000Z",
+      "firstSeenAt": "2026-12-31T12:33:44.941Z",
+      "verifiedAt": "2026-12-31T12:33:44.941Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "tier": "general",
+          "publishedAt": "2026-12-31T12:00:03.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Porsche vyvíjí testovací prototyp elektrického modelu 718 Boxster.",
+          "status": "supported"
+        },
+        {
+          "text": "Velikost a tvar baterie udržují těžiště na stejném místě, kde bývá motor uprostřed.",
+          "status": "supported"
+        },
+        {
+          "text": "Tlačítko E-Shift spouští syntetický zvuk atmosférického plochého šestiválce.",
+          "status": "supported"
+        },
+        {
+          "text": "Umělý zvuk doprovázejí vibrace, které pronikají přímo do prostoru posádky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-3e1e982800",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Anthropic",
+        "Google",
+        "Mistral",
+        "hackeři",
+        "kyberbezpečnost"
+      ],
+      "hook": "Anthropic odrazil pokus hackerů o vniknutí do systémů",
+      "body": "Americká společnost Anthropic zabránila hackerskému útoku na své servery, oznámil její ředitel Dario Amodei. Varoval, že úspěšné odvrácení bylo i otázkou štěstí. K pokusu došlo poté, co hackeři ukradli zdrojové kódy dvou testovaných modelů od Googlu. Incident na svém testovacím prostředí zaznamenala rovněž francouzská firma Mistral.",
+      "whyItMatters": "Série útoků na přední vývojáře umělé inteligence naznačuje rostoucí snahu cizích aktérů získat přístup k jejich nejcennějším technologiím.",
+      "sayIt": "Hackeři se pokusili proniknout do systémů Anthropicu, firma ale útok naštěstí včas zastavila.",
+      "recap": "Anthropic zastavil kybernetický útok v době, kdy hackeři napadli také Google a Mistral.",
+      "tease": "Kdo další v oblasti vývoje umělé inteligence čelil hackerským útokům?",
+      "publishedAt": "2026-12-31T11:12:34.000Z",
+      "firstSeenAt": "2026-12-31T12:31:29.134Z",
+      "verifiedAt": "2026-12-31T12:31:29.134Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/anthropic-odvratil-hackersky-utok-na-sve-systemy-380864",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T11:12:34.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic odvrátila pokus o hackerský útok na své systémy.",
+          "status": "supported"
+        },
+        {
+          "text": "Ředitel Anthropicu Dario Amodei uvedl, že zastavení útoku mohlo být do značné míry otázkou štěstí.",
+          "status": "supported"
+        },
+        {
+          "text": "Hackeři zkopírovali zdrojový kód dvou testovaných modelů společnosti Google.",
+          "status": "supported"
+        },
+        {
+          "text": "Bezpečnostní incident ve svém testovacím prostředí zaznamenala také francouzská firma Mistral.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-e74268ea9a",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "The Last of Us",
+        "popkultura",
+        "houby",
+        "zombie",
+        "seriály"
+      ],
+      "hook": "Houba Ophiocordyceps z The Last of Us vytváří hřbitovy",
+      "body": "Parazitická houba Ophiocordyceps unilateralis inspirovala nákazu v herní sérii i seriálu The Last of Us. V reálné přírodě napadá hmyz, který zcela ovládne. Mravence donutí vylézt na rostlinu a zakousnout se do listu. Vědci nově zjistili, že těla uhynulých mravenců na listech přetrvají nejméně deset měsíců a tvoří shluky zvané hřbitovy.",
+      "whyItMatters": "Předloha slavného postapokalyptického příběhu dokazuje, jak fascinující a děsivé mechanismy manipulace chování se v přírodě skutečně vyskytují.",
+      "sayIt": "Věděli jste, že houba z The Last of Us doopravdy existuje a v pralese vytváří celá pohřebiště hmyzu?",
+      "recap": "Reálná houba z The Last of Us ovládá mravence a zanechává po sobě hřbitovy.",
+      "tease": "Jak přesně dokáže parazit donutit mravence k fatálnímu zakousnutí?",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "firstSeenAt": "2026-12-31T12:31:57.633Z",
+      "verifiedAt": "2026-12-31T12:31:57.633Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/veda/houby-ktere-meni-mravence-v-zive-mrtve-vytvareji-hrbitovy-popsala-studie-380857",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T11:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Houba Ophiocordyceps unilateralis inspirovala nákazu ve videoherní sérii a seriálu The Last of Us.",
+          "status": "supported"
+        },
+        {
+          "text": "Houba Ophiocordyceps v reálném světě napadá hmyz a ovládá jeho chování.",
+          "status": "supported"
+        },
+        {
+          "text": "Nakažený mravenec je donucen vylézt na rostlinu a zakousnout se do listu.",
+          "status": "supported"
+        },
+        {
+          "text": "Mrtvá těla infikovaných mravenců přetrvávají na rostlinách nejméně deset měsíců.",
+          "status": "supported"
+        },
+        {
+          "text": "Shlukům uhynulých mravenců napadených touto houbou vědci přezdívají hřbitovy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.75,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-0b5ec95a32",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "letiště",
+        "armáda",
+        "pardubice",
+        "bezpečnost"
+      ],
+      "hook": "Pardubické letiště obklopily betonové zábrany a vojenské hlídky",
+      "body": "Pardubické letiště zpřísnilo ochranu kvůli zhoršené bezpečnosti a sabotážím v Evropě. Armáda kolem plotu rozmístila betonové bloky, aby zabránila vjezdu aut. Vojenská policie častěji hlídkuje, kontroluje kolemjdoucí a vynucuje zákaz fotografování. Areál dočasně hostí stíhačky gripen z opravovaného čáslavského letiště i zahraniční nákladní lety. Místním lidem vadí hlavně noční hluk startujících letadel.",
+      "whyItMatters": "Ochrana vojenských základen v Česku reaguje na zvýšené riziko útoků a sabotáží po celé Evropě.",
+      "sayIt": "Pardubické letiště obehnaly betonové bloky a vojenská policie tam přísně hlídá zákaz focení.",
+      "recap": "Pardubické letiště posílilo ostrahu betonovými bloky a vojenská policie dohlíží na zákaz focení.",
+      "publishedAt": "2026-12-31T10:17:12.000Z",
+      "firstSeenAt": "2026-12-31T12:32:58.997Z",
+      "verifiedAt": "2026-12-31T12:32:58.997Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/pardubicke-letiste-zprisnilo-bezpecnostni-opatreni-pribyly-betonove-zabrany-380862",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T10:17:12.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Pardubické letiště zpřísnilo bezpečnostní opatření kvůli zhoršené situaci a sabotážím v Evropě.",
+          "status": "supported"
+        },
+        {
+          "text": "Armáda kolem plotu pardubického letiště rozmístila betonové zábrany, které brání vjezdu aut.",
+          "status": "supported"
+        },
+        {
+          "text": "Vojenská policie u letiště častěji hlídkuje a legitimuje kolemjdoucí.",
+          "status": "supported"
+        },
+        {
+          "text": "Na pardubickém letišti platí zákaz fotografování.",
+          "status": "supported"
+        },
+        {
+          "text": "V Pardubicích jsou dočasně umístěny gripeny kvůli opravě letiště v Čáslavi.",
+          "status": "supported"
+        },
+        {
+          "text": "Místním obyvatelům vadí hluk ze startujících stíhaček, které létají i v noci.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-b261d60ae7",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "forum",
+        "novy-rok",
+        "komunita"
+      ],
+      "hook": "Tell HN forum users shared Happy New Year messages",
+      "body": "Uzivatelé diskutovali o svých nadějích a obavách pro nadcházející rok. Někteří vyjadřovali obavy z rozvoje umělé inteligence a jistoty své práce, zatímco jiní sdíleli osobní zážitky včetně rozvodů nebo plánů na nové pracovní úspěchy v technologických firmách.",
+      "whyItMatters": "Ukazuje to, jak lidé pracující s technologiemi prožívají osobní i pracovní změny a sdílejí své obavy z budoucnosti.",
+      "sayIt": "Nový rok přináší naděje i obavy z technologií.",
+      "recap": "Diskutující na fóru si přáli šťastný nový rok a sdíleli osobní výzvy.",
+      "tease": "Co dalšího lidé na fóru řeší?",
+      "publishedAt": "2026-12-31T10:11:24.000Z",
+      "firstSeenAt": "2026-12-31T12:35:32.962Z",
+      "verifiedAt": "2026-12-31T12:35:32.962Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://news.ycombinator.com/item?id=51130763",
+          "tier": "general",
+          "publishedAt": "2026-12-31T10:11:24.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Uzivatelé fóra sdíleli přání k novému roku.",
+          "status": "supported"
+        },
+        {
+          "text": "Někteří diskutující vyjadřovali obavy z umělé inteligence a zaměstnání.",
+          "status": "supported"
+        },
+        {
+          "text": "Jiné příspěvky se týkaly osobních témat jako rozvody či pracovní cíle.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.1,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-2ab229c9b5",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "kino",
+        "filmy",
+        "Kyvadlo",
+        "Papírový tygr",
+        "Jaroslav Seifert"
+      ],
+      "hook": "Do kin přichází hororové Kyvadlo a Papírový tygr",
+      "body": "Poslední filmové premiéry roku 2026 uvádějí americký horor Kyvadlo o páru pod vlivem charismatické léčitelky. První týden nového roku přinese newyorské krimidrama Papírový tygr, kde se Adam Driver a Scarlett Johanssonová zapletou s ruskou mafií. Do kin dorazí také dokument Jaroslav Seifert v rytmu bezčasí o jediném českém nositeli Nobelovy ceny za literaturu.",
+      "whyItMatters": "Kina na přelomu roku nabízejí pestrý program od amerického hororu po tuzemský literární dokument.",
+      "sayIt": "V kinech teď startuje horor Kyvadlo a brzy dorazí i Scarlett Johanssonová v mafiánském krimi Papírový tygr.",
+      "recap": "Do kin vstupuje horor Kyvadlo, mafiánský snímek Papírový tygr a dokument o Jaroslavu Seifertovi.",
+      "tease": "Jaké novinky střídají starý rok v tuzemských sálech?",
+      "publishedAt": "2026-12-31T09:35:07.000Z",
+      "firstSeenAt": "2026-12-31T12:33:17.483Z",
+      "verifiedAt": "2026-12-31T12:33:17.483Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/filmove-premiery-hororove-kyvadlo-ci-mafiansky-papirovy-tygr-380861",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T09:35:07.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Americký hororový snímek Kyvadlo je součástí posledních filmových premiér roku 2026 v tuzemských kinech.",
+          "status": "supported"
+        },
+        {
+          "text": "Horor Kyvadlo sleduje ústřední pár vyrovnávající se s traumatem, který se dostane pod vliv léčitelky.",
+          "status": "supported"
+        },
+        {
+          "text": "V prvním týdnu nového roku vstoupí do kin krimidrama Papírový tygr.",
+          "status": "supported"
+        },
+        {
+          "text": "Papírový tygr se odehrává v New Yorku osmdesátých let a hrají v něm Adam Driver a Scarlett Johanssonová.",
+          "status": "supported"
+        },
+        {
+          "text": "Postavy Adama Drivera a Scarlett Johanssonové se v Papírovém tygrovi zapletou s ruskou mafií.",
+          "status": "supported"
+        },
+        {
+          "text": "V prvním týdnu nového roku bude uveden dokumentární profil Jaroslav Seifert v rytmu bezčasí.",
+          "status": "supported"
+        },
+        {
+          "text": "Jaroslav Seifert je jediný český držitel Nobelovy ceny za literaturu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.35,
+      "lang": "cs"
+    },
     {
       "id": "popculture-3534b02e2a",
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "USA",
         "Kuba",
-        "Havana",
-        "letectvo",
-        "bezpečnost"
+        "USA",
+        "bezpečnost",
+        "Havana"
       ],
-      "hook": "Americká ambasáda vyzvala občany USA k opuštění Kuby",
-      "body": "Americké velvyslanectví v Havaně doporučilo občanům USA odcestovat ze země. Reagovalo tak na pondělní letecké údery Spojených států na havanský přístav. Lidé mají využít obnovené komerční lety směřující mimo USA. Dříve jim diplomacie radila nevycházet na veřejnost. Podle stanice CNN může být na ostrově pět až dvanáct tisíc Američanů.",
-      "whyItMatters": "Vojenské údery a následná bezpečnostní doporučení se bezprostředně dotýkají tisíců amerických občanů přítomných na Kubě.",
-      "sayIt": "Američané na Kubě dostali doporučení okamžitě odcestovat komerčními lety.",
-      "recap": "Americká diplomacie vyzvala své občany k odchodu z Kuby po útocích na havanský přístav.",
-      "tease": "Američané mají urychleně opustit Kubu.",
+      "hook": "Americké velvyslanectví v Havaně vyzvalo občany USA k odjezdu",
+      "body": "Americká ambasáda v Havaně vyzvala americké občany k opuštění Kuby. Stalo se tak po pondělních útocích amerického letectva na hanejský přístav. Diplomaté lidem radí, aby využili dostupné komerční lety z ostrova, i když nemíří přímo do Spojených států. Na Kubě se podle stanice CNN nachází až dvanáct tisíc Američanů.",
+      "whyItMatters": "Ukazuje to na rychlou eskalaci bezpečnostních rizik pro cizince v regionu po vojenských úderech.",
+      "sayIt": "Spojené státy doporučily svým občanům opustit Kubu kvůli nedávným útokům.",
+      "recap": "Ambasáda USA vyzvala k odjezdu Američanů z Kuby po náletech v Havaně.",
       "publishedAt": "2026-12-31T07:51:23.000Z",
       "firstSeenAt": "2026-12-31T09:16:29.253Z",
-      "verifiedAt": "2026-12-31T09:16:29.253Z",
+      "verifiedAt": "2026-12-31T12:41:45.644Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -34,28 +1353,24 @@
       ],
       "claims": [
         {
-          "text": "Americké velvyslanectví v Havaně vyzvalo v noci na čtvrtek občany USA k odjezdu z Kuby.",
+          "text": "Americké velvyslanectví v Havaně vyzvalo občany USA k odjezdu z Kuby.",
           "status": "supported"
         },
         {
-          "text": "Doporučení přišlo po pondělních útocích amerického letectva na přístav v Havaně.",
+          "text": "Výzva následovala po pondělních útocích amerického letectva na přístav v Havaně.",
           "status": "supported"
         },
         {
-          "text": "Velvyslanectví v předchozích dnech radilo Američanům neukazovat se na veřejnosti.",
+          "text": "Ambasáda doporučila využít komerční lety, které z Havany začaly létat.",
           "status": "supported"
         },
         {
-          "text": "Z Havany létají komerční spoje, které nesměřují přímo do USA, a velvyslanectví radí je využít.",
-          "status": "supported"
-        },
-        {
-          "text": "Podle CNN se na Kubě může nacházet pět až dvanáct tisíc občanů USA.",
+          "text": "Na Kubě by mohlo být pět až dvanáct tisíc amerických občanů.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.65,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -65,16 +1380,17 @@
       "tags": [
         "Turecko",
         "nehoda",
-        "doprava"
+        "autobus"
       ],
-      "hook": "V turecké provincii Erzurum se zřítil autobus",
-      "body": "Na severovýchodě Turecka havaroval zájezdový autobus mířící z Diyarbakiru do Tbilisi. Vozidlo sjelo ze zledovatělé silnice a spadlo z padesátimetrového útesu. Při neštěstí zemřelo 23 lidí a dalších 26 utrpělo zranění. Mezi 49 cestujícími podle českého ministerstva zahraničí nebyli žádní čeští občané. Příčinou bylo podle guvernéra nepřizpůsobení jízdy počasí.",
-      "whyItMatters": "Tragická havárie připomíná rizika spojená se zimním cestováním v horských a namrzlých úsecích.",
-      "sayIt": "V Turecku sjel z namrzlého útesu autobus plný lidí na cestě do Gruzie.",
-      "recap": "Při pádu turistického autobusu z útesu v Turecku zemřelo 23 lidí a 26 se zranilo.",
+      "hook": "Nehoda autobusu v Turecku si vyžádala 23 mrtvých",
+      "body": "Autobus vezoucí výpravu do Gruzie sjel na severovýchodě Turecka z útesu vysokého asi padesát metrů. Na palubě bylo celkem devětačtyřicet lidí. Neštěstí nepřežilo třiadvacet osob a dalších šestadvacet utrpělo zranění. Vozidlo pravděpodobně vyjelo z vozovky kvůli námraze.",
+      "whyItMatters": "Tragická nehoda zasáhla desítky rodin cestujících a vyžádala si rozsáhlý zásah záchranářů v náročných zimních podmínkách.",
+      "sayIt": "V Turecku havaroval autobus plný lidí, zemřelo třiadvacet cestujících.",
+      "recap": "Při havárii autobusu v Turecku zemřelo 23 lidí a desítky jsou zraněné.",
+      "tease": "Česká diplomacie potvrdila, že mezi oběťmi ani zraněnými nejsou žádní Češi.",
       "publishedAt": "2026-12-31T06:33:41.000Z",
       "firstSeenAt": "2026-12-31T09:17:14.927Z",
-      "verifiedAt": "2026-12-31T09:17:14.927Z",
+      "verifiedAt": "2026-12-31T12:41:51.722Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -86,32 +1402,32 @@
       ],
       "claims": [
         {
-          "text": "Při nehodě autobusu v turecké provincii Erzurum zahynulo 23 lidí.",
+          "text": "Při nehodě autobusu na severovýchodě Turecka zemřelo 23 lidí.",
           "status": "supported"
         },
         {
-          "text": "Dalších 26 cestujících bylo při havárii zraněno.",
+          "text": "Dalších 26 lidí utrpělo zranění.",
           "status": "supported"
         },
         {
-          "text": "V autobuse cestovalo celkem 49 lidí.",
+          "text": "V autobusu cestovalo celkem 49 lidí.",
           "status": "supported"
         },
         {
-          "text": "Vozidlo sjelo ze silnice a zřítilo se z útesu z výšky zhruba padesát metrů.",
+          "text": "Vozidlo se skutálelo z útesu vysokého asi padesát metrů.",
           "status": "supported"
         },
         {
-          "text": "Zájezdový autobus směřoval z tureckého Diyarbakiru do gruzínského Tbilisi.",
+          "text": "Autobus sjel mimo vozovku pravděpodobně kvůli namrzlému povrchu.",
           "status": "supported"
         },
         {
-          "text": "Mezi cestujícími havarovaného autobusu nebyl žádný český občan.",
+          "text": "České ministerstvo zahraničí potvrdilo, že mezi cestujícími nebyli čeští občané.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.3,
+      "wowScore": 0.2,
       "lang": "cs"
     },
     {
@@ -223,6 +1539,56 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.75,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-a800c9458c",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "umělá inteligence",
+        "materiály",
+        "simulace",
+        "fyzika"
+      ],
+      "hook": "Umělá inteligence nově zvládá simulace materiálů",
+      "body": "Nové výzkumné testy zkoumají schopnosti počítačových programů pro výpočty v oblasti fyziky pevných látek a vědy o materiálech. Vědci představili měření přesnosti výpočtů elektrických a vibračních vlastností. Systémy již dokážou odhadnout množství vlastností velmi přesně, ale rychlost a efektivita těchto výpočtů se musí ještě zlepšit pro složitější úkoly.",
+      "whyItMatters": "Ukazuje to pokrok při využívání pokročilých programů k objevování nových materiálů.",
+      "sayIt": "Umělá inteligence pomáhá předpovídat vlastnosti materiálů.",
+      "recap": "Programy dokážou přesně zkoumat vlastnosti materiálů, ale zatím pomalu.",
+      "tease": "Zjistěte, jaké další obory využívají chytré programy.",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "firstSeenAt": "2026-12-31T12:37:43.463Z",
+      "verifiedAt": "2026-12-31T12:37:43.463Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "tier": "general",
+          "publishedAt": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Umělé inteligence provádějí simulace v oblasti vědy o materiálech.",
+          "status": "supported"
+        },
+        {
+          "text": "Vědci představili měření přesnosti výpočtů pro elektronové struktury a vibrace.",
+          "status": "supported"
+        },
+        {
+          "text": "Programy již umí odhadnout vlastnosti materiálů s vysokou přesností.",
+          "status": "supported"
+        },
+        {
+          "text": "Efektivita a rychlost těchto výpočtů vyžaduje další zlepšení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -338,20 +1704,21 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "auta",
-        "USA",
+        "Trump",
         "Cina",
-        "zakon"
+        "auta",
+        "zakon",
+        "USA"
       ],
-      "hook": "Donald Trump podepsal zákon o zákazu čínských aut",
-      "body": "Americký prezident Donald Trump schválil legislativu, která může v USA zakázat prodej čínských automobilů až do roku 2042. Kongres ji přijal kvůli obavám o národní bezpečnost a americká pracovní místa. Pravidla se zaměřují na automobilky s určitým podílem čínských vlastníků, přičemž ministerstvo obchodu může zákaz dále prodloužit.",
-      "whyItMatters": "Tento krok zásadně ovlivní globální automobilový trh a obchodní vztahy mezi Spojenými státy a Čínou.",
-      "sayIt": "Věděl jsi, že v USA podepsali zákon, který může až do roku 2042 blokovat prodej čínských aut?",
-      "recap": "Donald Trump schválil zákon o zákazu prodeje čínských aut v USA do roku 2042.",
-      "tease": "Chceš vědět, jaké firmy to zasáhne nejvíc?",
+      "hook": "Donald Trump podepsal zákaz čínských aut",
+      "body": "Americký prezident Donald Trump schválil právní předpis, který do roku 2042 blokuje prodej čínských automobilů v USA. Ministerstvo obchodu může toto opatření kvůli bezpečnosti prodlužovat. Dovoz čínských nákladních vozů a autobusů nesmí probíhat do roku 2032. Čínská strana krok kritizuje a označuje ho za politické zneužití obchodu.",
+      "whyItMatters": "Tento zákaz ovlivní dostupnost vozidel a dodavatelské řetězce na největším automobilovém trhu světa.",
+      "sayIt": "USA zakázaly prodej čínských aut do roku 2042.",
+      "recap": "Trump podepsal zákaz čínských aut v USA do roku 2042.",
+      "tease": "Jak na to reagují výrobci?",
       "publishedAt": "2026-12-31T04:12:13.000Z",
       "firstSeenAt": "2026-12-31T09:21:44.392Z",
-      "verifiedAt": "2026-12-31T09:21:44.392Z",
+      "verifiedAt": "2026-12-31T12:42:03.859Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -367,11 +1734,15 @@
           "status": "supported"
         },
         {
-          "text": "Kongres návrh přijal na základě obav o národní bezpečnost a pracovní místa.",
+          "text": "Ministerstvo obchodu může toto opatření opakovaně prodloužit z důvodů národní bezpečnosti.",
           "status": "supported"
         },
         {
-          "text": "Ministerstvo obchodu může toto opatření prodloužit.",
+          "text": "Do roku 2032 platí také zákaz dovozu čínských těžkých nákladních vozů a autobusů.",
+          "status": "supported"
+        },
+        {
+          "text": "Čína označila tento krok za protekcionistický a hodlá hájit své zájmy.",
           "status": "supported"
         }
       ],
@@ -386,18 +1757,17 @@
       "tags": [
         "Trump",
         "Iran",
-        "USA",
-        "Kuba"
+        "USA"
       ],
-      "hook": "Donald Trump jedná o nových úderech proti Íránu",
-      "body": "Poradci amerického prezidenta Donalda Trumpa se sešli v klubu Mar-a-Lago, aby probrali možná další vojenská opatření proti Teheránu. Na setkání se řešila i situace na Kubě a možné dodávky dronů. Válka proti Íránu začala v únoru s cílem zastavit jejich snahu o jadernou zbraň, což vedlo k politickým ztrátám republikánů v Kongresu.",
-      "whyItMatters": "Jednání amerického vedení může vést k eskalaci vojenského konfliktu na Blízkém východě a další vlně útoků.",
-      "sayIt": "Američtí představitelé zvažují obnovení leteckých úderů proti Íránu.",
-      "recap": "Trump řeší s poradci možné vojenské údery proti Íránu.",
-      "tease": "Podívejte se na další vývoj kolem napjatých vztahů.",
+      "hook": "Donald Trump jedná s poradci o úderech na Írán",
+      "body": "Poradci amerického prezidenta Donalda Trumpa jednali v jeho klubu na Floridě o dalším postupu vůči Íránu včetně možných vzdušných úderů. Prezident zvažuje obnovení bojových operací, aby přinutil Íránce k jednání. Schůzky se zúčastnili přední američtí představitelé včetně viceprezidenta a ministrů.",
+      "whyItMatters": "Rozhodnutí amerického prezidenta o vojenských úderech může dále vyhrotit konflikt na Blízkém východě a ovlivnit politickou situaci ve Spojených státech.",
+      "sayIt": "Američtí představitelé řeší na Floridě možný návrat k úderům proti Íránu.",
+      "recap": "Donald Trump zvažuje s poradci další vojenské kroky proti Íránu.",
+      "tease": "Sledujte, jak se vyvine situace kolem amerických plánů v oblasti.",
       "publishedAt": "2026-12-30T23:34:35.000Z",
       "firstSeenAt": "2026-12-31T02:00:57.253Z",
-      "verifiedAt": "2026-12-31T02:00:57.253Z",
+      "verifiedAt": "2026-12-31T12:41:35.201Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -409,24 +1779,24 @@
       ],
       "claims": [
         {
-          "text": "Bezpečnostní poradci Donalda Trumpa se sešli v klubu Mar-a-Lago kvůli postupu vůči Íránu.",
+          "text": "Donald Trump jedná s poradci o dalším postupu vůči Íránu.",
           "status": "supported"
         },
         {
-          "text": "Jednání zahrnuje možnost obnovení vzdušných úderů proti Teheránu.",
+          "text": "Schůzka se konala v klubu Mar-a-Lago na Floridě.",
           "status": "supported"
         },
         {
-          "text": "Na programu schůzky byla také otázka Kuby a tamních dronů.",
+          "text": "Téma zahrnuje možné obnovení vzdušných úderů.",
           "status": "supported"
         },
         {
-          "text": "Válka proti Íránu začala v únoru kvůli zamezení vývoje jaderné zbraně.",
+          "text": "Jednání se zúčastnili například JD Vance, Marco Rubio nebo Pete Hegseth.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.7,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
@@ -636,19 +2006,19 @@
       "type": "text",
       "topic": "tech",
       "tags": [
-        "veda",
+        "věda",
         "politika",
         "USA"
       ],
-      "hook": "Americká vláda uplatňuje v oblasti vědy čtyři odlišné přístupy",
-      "body": "Nynější americká administrativa nemá jednotnou vědeckou politiku, ale rovnou čtyři různé směry. Ty se často vzájemně ignorují a přinášejí vnitřně rozporuplné kroky. Zatímco úředníci jako Russel Vought usekávají finance univerzitám, lidé kolem Roberta F. Kennedyho mladšího prosazují vlastní zdravotní názory. Vedení technologických úřadů pod vedením Michaela Kratsiosu se pak soustředí hlavně na podporu soukromého průmyslu namísto základního výzkumu.",
-      "whyItMatters": "Pochopení rozdělení vědecké politiky na čtyři proudy pomáhá vysvětlit jinak chaotické kroky a škrty, které administrativy v USA podnikají.",
-      "sayIt": "Vědecká politika současné americké vlády je rozdělená do čtyř různých a často protichůdných směrů.",
-      "recap": "Vědecká politika USA se dělí na čtyři samostatné a protichůdné směry.",
-      "tease": "Podívejte se na konkrétní osobnosti, které tyto protichůdné vědecké směry v USA řídí.",
+      "hook": "Americká administrativa prosazuje čtyři různé vědecké politiky",
+      "body": "Vedení americké administrativy uplatňuje čtyři rozdílné přístupy k vědě, které často působí proti sobě. Tyto směry zahrnují snahy o omezování financí vysokých škol, šíření nepravdivých zdravotních tvrzení, přesun peněz výhradně do soukromého průmyslu a osobní mstu za pandemická opatření. Jednotlivé frakce přitom neberou ohled na kroky ostatních skupin.",
+      "whyItMatters": "Pochopení těchto rozporuplných přístupů pomáhá vnést alespoň částečný přehled do chaotických kroků, které ovlivňují budoucnost vědeckého výzkumu.",
+      "sayIt": "Americká vláda nemá jednotný plán pro vědu, ale hned čtyři protichůdné směry.",
+      "recap": "Vědecká politika současné americké administrativy se skládá ze čtyř chaotických a protichůdných proudů.",
+      "tease": "Přečtěte si, jaké konkrétní osobnosti tyto protichůdné směry vedou.",
       "publishedAt": "2026-12-30T20:12:33.000Z",
       "firstSeenAt": "2026-12-31T02:01:59.309Z",
-      "verifiedAt": "2026-12-31T02:01:59.309Z",
+      "verifiedAt": "2026-12-31T12:41:42.190Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -660,15 +2030,23 @@
       ],
       "claims": [
         {
-          "text": "Americká administrativa nemá jednotnou vědeckou politiku, ale čtyři různé směry.",
+          "text": "Americká administrativa uplatňuje čtyři odlišné přístupy k vědecké politice.",
           "status": "supported"
         },
         {
-          "text": "Russel Vought stojí za škrty ve financování univerzit.",
+          "text": "Russel Vought usiluje o výrazné omezování financí pro univerzity.",
           "status": "supported"
         },
         {
-          "text": "Michael Kratsios vede úřady zaměřené na podporu soukromého průmyslu.",
+          "text": "Robert F. Kennedy mladší stojí za šířením nepravdivých zdravotních informací.",
+          "status": "supported"
+        },
+        {
+          "text": "Michael Kratsios a technologická rada přesouvají peníze směrem do soukromého průmyslu.",
+          "status": "supported"
+        },
+        {
+          "text": "Jay Bhattacharya v čele NIH prosazuje změny na základě osobních křivd z pandemie.",
           "status": "supported"
         }
       ],
@@ -681,20 +2059,18 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Izrael",
-        "Netanjahu",
-        "Eisenkot",
-        "rezidence"
+        "politika",
+        "Izrael"
       ],
       "hook": "Benjamin Netanjahu odmítá opustit státní premiérskou rezidenci",
-      "body": "Benjamin Netanjahu stále obývá vládní sídlo, protože jeho soukromý dům prý ještě nesplňuje bezpečnostní normy tajné služby Šin Bet. Kvůli tomu musí nový premiér Gadi Eisenkot dočasně přebývat v hotelu. Mluvčí Netanjahua uvedl, že manželé platí za pobyt v rezidenci vlastní nájem. Vedení země ale podezírá předchozího vůdce ze snahy vyvolat umělý skandál.",
-      "whyItMatters": "Ukazuje to na neobvyklou situaci ve vedení státu, kdy nový vůdce nemůže využívat své oficiální sídlo.",
-      "sayIt": "Bývalý izraelský premiér stále neopustil státní vilu.",
-      "recap": "Netanjahu odmítá vyklidit premiérský dům, Eisenkot tak prozatím bydlí v hotelu.",
-      "tease": "Jak se tato situace nakonec vyřeší?",
+      "body": "Bývalý premiér Benjamin Netanjahu odmítá vyklidit státní rezidenci, kvůli čemuž nový předseda vlády Gadi Eisenkot přechodně bydlí v hotelu. Netanjahu odůvodňuje odklad nutností bezpečnostních úprav ve svém soukromém domě a tvrdí, že za pobyt ve vládním sídle platí vlastní nájem. Současně obvinil vládu, že se snaží vyvolat skandál.",
+      "whyItMatters": "Soudobá politika ukazuje, že ani přesun moci na nejvyšší úrovni nemusí proběhnout bez osobních a bytových sporů.",
+      "sayIt": "Izraelský expremiér Netanjahu stále obývá vládní rezidenci a nový šéf vlády Eisenkot musí přespávat v hotelu.",
+      "recap": "Netanjahu dál blokuje premiérskou rezidenci a Eisenkot je ubytován v hotelu.",
+      "tease": "Jak dlouho potrvá tato nezvyklá situace v izraelské politice?",
       "publishedAt": "2026-12-30T20:11:14.000Z",
       "firstSeenAt": "2026-12-30T21:39:08.745Z",
-      "verifiedAt": "2026-12-30T21:39:08.745Z",
+      "verifiedAt": "2026-12-31T12:41:29.187Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -710,20 +2086,20 @@
           "status": "supported"
         },
         {
-          "text": "Gadi Eisenkot musí kvůli tomu prozatím bydlet v hotelu.",
+          "text": "Gadi Eisenkot musí kvůli situaci přechodně bydlit v hotelu.",
           "status": "supported"
         },
         {
-          "text": "Netanjahu odůvodňuje odklad úpravami v jeho soukromém sídle kvůli bezpečnosti.",
+          "text": "Netanjahu zdůvodňuje odchod úpravami svého soukromého domu podle pravidel tajné služby.",
           "status": "supported"
         },
         {
-          "text": "Netanjahuovi platí za pobyt ve vládní rezidenci vlastní nájem.",
+          "text": "Podle mluvčího platí Netanjahuovi ve vládní rezidenci nájem z vlastní kapsy.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.7,
+      "wowScore": 0.6,
       "lang": "cs"
     },
     {
@@ -1141,16 +2517,17 @@
       "tags": [
         "špionáž",
         "soud",
-        "Čína"
+        "Česko"
       ],
-      "hook": "Jang I-ming napadl verdikt soudu",
-      "body": "Čínský občan obviněný ze špionáže podal odvolání proti rozhodnutí pražského městského soudu. Přestože jej soud zprostil viny, muž nesouhlasí s verdiktem a případ tak míří k dalšímu řešení. Jedná se o vůbec prvního člověka stíhaného v Česku za práci pro cizí moc. Obžalovaný dříve působil pod novinářskou akreditací a vinu odmítá.",
-      "whyItMatters": "Jde o historicky první případ tohoto typu v České republice, kde je řešena problematika práce pro cizí zpravodajské služby.",
-      "sayIt": "Muž obviněný ze špionáže se odvolal proti vlastnímu zproštění viny.",
-      "recap": "Jang I-ming se odvolal proti rozhodnutí soudu.",
+      "hook": "Jang I-ming napadl zproštění obžaloby",
+      "body": "Muž obviněný ze špionáže pro cizí moc se odvolal proti rozhodnutí soudu, ačkoliv byl zproštěn obžaloby a propuštěn z vazby. Podle soudu sice shromažďoval informace a budoval kontakty, ale neprokázal se jeho úmysl ohrozit český stát. Odvolání podal rovněž státní zástupce.",
+      "whyItMatters": "Případ ukazuje na složitost dokazování trestného činu práce pro cizí moc v tuzemsku.",
+      "sayIt": "Obviněný ze špionáže se odvolal proti vlastnímu zproštění viny.",
+      "recap": "Jang I-ming se odvolal proti verdiktu soudu.",
+      "tease": "Co bude dál s tímto unikátním případem?",
       "publishedAt": "2026-12-30T15:19:02.000Z",
       "firstSeenAt": "2026-12-30T15:30:01.784Z",
-      "verifiedAt": "2026-12-30T15:30:01.784Z",
+      "verifiedAt": "2026-12-31T12:41:08.846Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -1162,24 +2539,24 @@
       ],
       "claims": [
         {
-          "text": "Jang I-ming se odvolal proti rozsudku.",
+          "text": "Jang I-ming se odvolal proti rozsudku, kterým byl zproštěn obžaloby.",
           "status": "supported"
         },
         {
-          "text": "Pražský městský soud muže dříve zprostil obžaloby ze špionáže.",
+          "text": "Jang I-ming je prvním člověkem stíhaným za neoprávněnou činnost pro cizí moc v Česku.",
           "status": "supported"
         },
         {
-          "text": "Jang I-ming je prvním člověkem stíhaným v Česku za neoprávněnou činnost pro cizí moc.",
+          "text": "Soud neprokázal úmysl muže ohrozit bezpečnost Česka.",
           "status": "supported"
         },
         {
-          "text": "Obžalovaný vinu odmítá a v Česku se vydával za novináře.",
+          "text": "Proti rozsudku se odvolal také státní zástupce.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.7,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -1391,20 +2768,19 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Paraguay",
-        "záplavy",
-        "klima",
-        "El Niño"
+        "Nový rok",
+        "Oslavy",
+        "Tichomoří"
       ],
-      "hook": "Řeka Paraguay v Asunciónu překonala historické maximum",
-      "body": "Stát Paraguay vyhlásil stav klimatické katastrofy kvůli silným bouřím a záplavám. Do záchranných prací a evakuací se zapojila armáda. O život přišly desítky lidí a desetitisíce obyvatel musely opustit své domovy. Rozvodněná řeka překonala dosavadní rekord z roku 1983 a meteorologové varují před dalšími srážkami. Situaci zhoršuje klimatický jev.",
-      "whyItMatters": "Záplavy a extrémní počasí způsobené přírodními jevy ohrožují lidské životy a nutí celé regiony k nouzovým opatřením.",
-      "sayIt": "V Paraguayi museli kvůli masivním záplavám vyhlásit stav katastrofy.",
-      "recap": "Paraguay čelí rekordním záplavám a armáda pomáhá s evakuacemi.",
-      "tease": "Podívejte se, jaké další dopady má současné extrémní počasí ve světě.",
+      "hook": "Atol Kiritimati přivítal nový rok jako první na světě",
+      "body": "Svět se loučil s uplynulým rokem a vítal nový. Jako první do něj vstoupil tichomořský atol Kiritimati patřící ke státu Kiribati. Postupně následovaly další oblasti, přičemž posledními obydlenými místy, která oslaví příchod nového roku, budou polynéské ostrovy Americká Samoa a Niue.",
+      "whyItMatters": "Oslavy nového roku postupují napříč časovými pásmy a začínají v Tichomoří.",
+      "sayIt": "Víte, které místo na světě vítá nový rok jako první?",
+      "recap": "Atol Kiritimati zahájil novoroční oslavy jako první na Zemi.",
+      "tease": "Podívejte se na další zajímavé novinky.",
       "publishedAt": "2026-12-30T12:31:01.000Z",
       "firstSeenAt": "2026-12-30T15:30:41.231Z",
-      "verifiedAt": "2026-12-30T15:30:41.231Z",
+      "verifiedAt": "2026-12-31T12:41:21.128Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -1416,28 +2792,20 @@
       ],
       "claims": [
         {
-          "text": "Paraguay vyhlásila stav klimatické katastrofy kvůli záplavám a bouřím.",
+          "text": "Atol Kiritimati vstoupil do nového roku jako první.",
           "status": "supported"
         },
         {
-          "text": "Armáda byla nasazena k evakuacím a záchranným pracím.",
+          "text": "Kiritimati je součástí státu Kiribati.",
           "status": "supported"
         },
         {
-          "text": "Zemřely desítky lidí a desítky tisíc obyvatel opustily domovy.",
-          "status": "supported"
-        },
-        {
-          "text": "Řeka Paraguay v Asunciónu překonala historické maximum z roku 1983.",
-          "status": "supported"
-        },
-        {
-          "text": "Meteorologové varují před dalším deštěm.",
+          "text": "Posledními obydlenými částmi planety oslavujícími nový rok jsou Americká Samoa a Niue.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.8,
+      "wowScore": 0.3,
       "lang": "cs"
     },
     {
@@ -2519,19 +3887,20 @@
       "topic": "popculture",
       "tags": [
         "ohňostroje",
-        "silvestr",
-        "nový rok",
-        "města"
+        "Silvestr",
+        "Nový rok",
+        "města",
+        "pyrotechnika"
       ],
-      "hook": "Tradiční novoroční ohňostroje pořádají už jen dvě krajská města",
-      "body": "Stále více radnic ruší klasické ohňostroje kvůli přísnějším zákonům, ochraně přírody a financím. Z krajských měst přivítají nový rok ohňostrojem už jen Ústí nad Labem a Zlín. Ostatní města přecházejí na laserové show, drony nebo koncerty. Prodeje pyrotechniky v obchodech v posledních letech klesají.",
-      "whyItMatters": "Ukazuje to změnu v přístupu českých měst k oslavám příchodu nového roku, kde tradice ustupují ohleduplnosti k životnímu prostředí a novým technologiím.",
-      "sayIt": "Většina českých měst letos vyměnila ohňostroje za tichší formy oslav.",
-      "recap": "Tradiční ohňostroje v krajských městech téměř končí.",
-      "tease": "Podívejte se, čím vším města nahrazují pyrotechniku.",
+      "hook": "Tradiční novoroční ohňostroje v krajských městech mizí",
+      "body": "Stále více měst ruší novoroční ohňostroje kvůli přísnějším pravidlům, ohledu na přírodu a finančním nákladům. Z krajských měst uspořádají tradiční ohňostroj už jen Ústí nad Labem a Zlín. Ostatní města volí alternativy jako koncerty, světelné show, videomapping nebo drony. Zájem o zábavní pyrotechniku podle prodejců dlouhodobě klesá a zpřísnily se i podmínky pro její prodej.",
+      "whyItMatters": "Změna oslav ukazuje, že radnice i lidé přehodnocují tradiční pyrotechniku kvůli dopadům na okolí a hledají šetrnější druhy zábavy.",
+      "sayIt": "Města postupně ruší novoroční ohňostroje a nahrazují je šetrnějšími programy nebo dronovými show.",
+      "recap": "Většina krajských měst ruší ohňostroje kvůli přírodě a pravidlům.",
+      "tease": "Jaké alternativy nahradí klasické rachejtle v českých městech?",
       "publishedAt": "2026-12-30T11:55:06.000Z",
       "firstSeenAt": "2026-12-30T12:01:10.445Z",
-      "verifiedAt": "2026-12-30T12:01:10.445Z",
+      "verifiedAt": "2026-12-31T12:40:48.286Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2543,19 +3912,23 @@
       ],
       "claims": [
         {
-          "text": "Z krajských měst pořádají tradiční novoroční ohňostroj už jen Ústí nad Labem a Zlín.",
+          "text": "Tradiční novoroční ohňostroje v krajských městech mizí",
           "status": "supported"
         },
         {
-          "text": "Města ruší ohňostroje kvůli přísnějším pravidlům, životnímu prostředí a penězům.",
+          "text": "Z krajských měst přivítají nový rok tradičním ohňostrojem už jen Ústí nad Labem a Zlín",
           "status": "supported"
         },
         {
-          "text": "Místo ohňostrojů volí radnice světelné show, drony, videomapping nebo koncertní programy.",
+          "text": "Města nahrazují ohňostroje světelnými show, drony, videomappingem nebo koncerty",
           "status": "supported"
         },
         {
-          "text": "Zájem o nákup zábavní pyrotechniky v obchodech postupně klesá.",
+          "text": "Zájem o zábavní pyrotechniku podle prodejců v posledních letech klesá",
+          "status": "supported"
+        },
+        {
+          "text": "Pravidla pro prodej a používání pyrotechniky jsou přísnější",
           "status": "supported"
         }
       ],
@@ -2817,14 +4190,15 @@
         "nehoda",
         "vyšetřování"
       ],
-      "hook": "V Leverkusenu našli v troskách domů osm obětí",
-      "body": "V německém Leverkusenu se zhroutil obytný dům poté, co došlo k výbuchu. Záchranáři objevili v sutinách osm mrtvých lidí. Policie prověřuje šestapadesátiletého muže, který měl explozi úmyslně způsobit výbušninou kvůli možným osobním sporům. Podezřelý leží v nemocnici v kritickém stavu.",
-      "whyItMatters": "Ukazuje to, jak vážné následky mohou mít lidské spory a úmyslné činy, které vedou ke ztrátě mnoha nevinných životů.",
-      "sayIt": "V Leverkusenu zemřelo osm lidí po zřícení domu.",
-      "recap": "Osm lidí zemřelo v Leverkusenu po výbuchu domu.",
+      "hook": "Záchranáři v Leverkusenu ukončili prohledávání trosek domu",
+      "body": "V německém Leverkusenu se v pondělí zřítil čtyřpatrový dům po výbuchu. Záchranáři v sutinách objevili celkem osm obětí včetně sedmileté dívky. Úřady vyšetřují jednoho z obyvatel domu jako podezřelého ze založení požáru a osminásobné vraždy, muž je však v kómatu v nemocnici.",
+      "whyItMatters": "Tragédie v Leverkusenu si vyžádala životy osmi lidí a úřady ji vyšetřují jako úmyslný čin jednoho z obyvatel.",
+      "sayIt": "V německém Leverkusenu našli v sutinách zříceného domu osm obětí.",
+      "recap": "Po zřícení domu v Leverkusenu zemřelo osm lidí a úřady stíhají podezřelého.",
+      "tease": "Přečtěte si, co přesně vedlo k pádu budovy.",
       "publishedAt": "2026-12-30T08:08:06.000Z",
       "firstSeenAt": "2026-12-30T12:13:22.197Z",
-      "verifiedAt": "2026-12-30T12:13:22.197Z",
+      "verifiedAt": "2026-12-31T12:40:58.158Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2836,28 +4210,28 @@
       ],
       "claims": [
         {
-          "text": "V Leverkusenu našli v troskách domů osm obětí",
+          "text": "V Leverkusenu se zřítil čtyřpatrový dům.",
           "status": "supported"
         },
         {
-          "text": "V německém Leverkusenu se zhroutil obytný dům",
+          "text": "Záchranáři v troskách domu objevili celkem osm obětí.",
           "status": "supported"
         },
         {
-          "text": "Záchranáři objevili v sutinách osm mrtvých lidí",
+          "text": "Mezi oběťmi je sedmiletá dívka.",
           "status": "supported"
         },
         {
-          "text": "Policie prověřuje muže, který měl explozi úmyslně způsobit výbušninou",
+          "text": "Jeden z obyvatel domu je podezřelý ze založení požáru a osminásobné vraždy.",
           "status": "supported"
         },
         {
-          "text": "Podezřelý leží v nemocnici v kritickém stavu",
+          "text": "Podezřelý muž je v kómatu v nemocnici.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.8,
+      "wowScore": 0.2,
       "lang": "cs"
     },
     {
@@ -3155,17 +4529,17 @@
       "tags": [
         "Kuba",
         "USA",
-        "Marco Rubio"
+        "Marco Rubio",
+        "politika"
       ],
       "hook": "Ministr Rubio jednal s vnukem Raúla Castra",
-      "body": "Americký ministr zahraničí Marco Rubio mluvil s vnukem bývalého kubánského vůdce Raúla Castra. Podle listu The New York Times šlo o stručný rozhovor, v němž Rubio varoval před dalšími vojenskými akcemi, pokud nenastane diplomatický posun. Prezident Donald Trump hovory označil za velmi dobré.",
-      "whyItMatters": "Ukazuje to na tajné diplomatické kontakty mezi USA a Kubou po nedávném vojenském útoku.",
-      "sayIt": "Marco Rubio si prý volal s Castrovým vnukem kvůli dohodě.",
-      "recap": "Rubio podle médií jednal s kubánským vyslancem Castrem.",
-      "tease": "Podívejte se na další detaily o napjatých vztazích mezi oběma zeměmi.",
+      "body": "Americký prezident Donald Trump oznámil, že ministr zahraničí Marco Rubio předal kubánskému režimu podmínky Spojených států. Podle listu The New York Times mluvil Rubio telefonicky s vnukem bývalého kubánského vůdce Raúla Castra. Washington tvrdí, že útočil na kubánský dronový program, což vyvolalo mezinárodní pochybnosti a kritiku v OSN.",
+      "whyItMatters": "Jednání mezi americkou diplomacií a kubánskými představiteli ukazuje na napětí a vojenské akce USA vůči Havaně.",
+      "sayIt": "Američané jednali s Kubou o podmínkách a vojenských hrozbách.",
+      "recap": "Rubio telefonoval s Castrovým vnukem kvůli americkým podmínkám pro Kubu.",
       "publishedAt": "2026-12-30T04:37:58.000Z",
       "firstSeenAt": "2026-12-30T07:30:36.783Z",
-      "verifiedAt": "2026-12-30T07:30:36.783Z",
+      "verifiedAt": "2026-12-31T12:40:34.867Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3177,20 +4551,24 @@
       ],
       "claims": [
         {
-          "text": "Americký ministr zahraničí Marco Rubio hovořil s Raúlem Guillermem Rodríguezem Castrem.",
+          "text": "Ministr zahraničí Marco Rubio předal kubánskému režimu americké podmínky.",
           "status": "supported"
         },
         {
-          "text": "Prezident Donald Trump označil hovory za mimořádně dobré.",
+          "text": "Rubio telefonoval s Raúlem Guillermem Rodríguezem Castrem, vnukem Raúla Castra.",
           "status": "supported"
         },
         {
-          "text": "Rubio sdělil Castrovi, že USA chtějí dohodu, ale varoval před dalšími vojenskými akcemi.",
+          "text": "Spojené státy zaútočily na vojenské zařízení v Havaně kvůli údajnému zbrojnímu programu.",
+          "status": "supported"
+        },
+        {
+          "text": "Útoky na Kubu kritizovaly v OSN Rusko, Čína a další země.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.6,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -3198,21 +4576,20 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Kyjev",
-        "Rusko",
         "Ukrajina",
-        "příměří",
-        "výbuchy"
+        "Rusko",
+        "konflikt",
+        "útok"
       ],
-      "hook": "Kyjevem otřásly výbuchy před začátkem příměří",
-      "body": "V noci na středu zasáhly Kyjev exploze a padající trosky zbraní po varování před balistickými střely. V Boryspilu zemřel jeden člověk a další utrpěl zranění. Město Kryvyj Rih se ocitlo bez elektřiny, což uvěznilo stovky horníků v podzemí. Útoky přišly těsně před plánovaným dvoudenním příměřím mezi Ukrajinou a Ruskem.",
-      "whyItMatters": "Ukrajina čelí rozsáhlým vzdušným útokům těsně před dočasným klidem zbraní zprostředkovaným USA.",
-      "sayIt": "Před příměřím zasáhly Kyjev exploze.",
-      "recap": "Výbuchy v Kyjevě si vyžádaly oběti a přerušení dodávek elektřiny před dočasným klidem zbraní.",
-      "tease": "Sledujte další vývoj situace kolem příměří.",
+      "hook": "Kyjevem otřásly výbuchy před příměřím",
+      "body": "Kyjev a další ukrajinské oblasti čelily rozsáhlým vzdušným útokům, které si vyžádaly oběti na životech a přerušily dodávky elektřiny, vody a tepla. Podle ukrajinského prezidenta Volodymyra Zelenského Rusko nasadilo rakety včetně severokorejských a stovky dronů. Útoky zasáhly také energetickou infrastrukturu, přičemž bez proudu zůstaly stovky tisíc domácností. Současně obě strany hlásí oběti a škody po vzájemných úderech.",
+      "whyItMatters": "Rozsáhlé útoky těsně před dohodnutým klidem zbraní ukazují, že diplomatické snahy o zastavení bojů provází pokračující násilí a zhoršování humanitární situace.",
+      "sayIt": "Rusko zaútočilo na Ukrajinu navzdory blížícímu se příměří.",
+      "recap": "Noční útoky na Ukrajinu přerušily dodávky energií a vyžádaly si oběti.",
+      "tease": "Jak dopadnou další plánovaná příměří?",
       "publishedAt": "2026-12-30T01:20:37.000Z",
       "firstSeenAt": "2026-12-30T07:30:41.492Z",
-      "verifiedAt": "2026-12-30T07:30:41.492Z",
+      "verifiedAt": "2026-12-31T12:40:39.042Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3224,19 +4601,19 @@
       ],
       "claims": [
         {
-          "text": "Kyjevem otřásly v noci na středu výbuchy a padající trosky zbraní.",
+          "text": "Kyjevem v noci na středu otřásly výbuchy.",
           "status": "supported"
         },
         {
-          "text": "V Boryspilu ruský útok jednoho člověka zabil a dalšího zranil.",
+          "text": "Rusko nasadilo rakety a stovky dronů.",
           "status": "supported"
         },
         {
-          "text": "Město Kryvyj Rih se ocitlo zcela bez elektřiny a v šachtách uvázlo 223 horníků.",
+          "text": "Bez proudu zůstalo více než 420 tisíc domácností.",
           "status": "supported"
         },
         {
-          "text": "Mezi Ukrajinou a Ruskem mělo začít platit dvoudenní příměří.",
+          "text": "Ukrajina a Moskva se domluvily na třech příměřích.",
           "status": "supported"
         }
       ],
@@ -3303,19 +4680,20 @@
       "type": "text",
       "topic": "tech",
       "tags": [
-        "ai",
+        "AI",
         "hry",
-        "technologie"
+        "prohlížeč",
+        "předplatné"
       ],
-      "hook": "Uživatelé umělé inteligence masově tvoří jednoduché prohlížečové hry",
-      "body": "Nástroje umělé inteligence jako Claude a ChatGPT rozdaly vánoční bonusy a nečekané resety limitů. Lidé se snaží své předplacené kredity vyčerpat dříve, než vyprší. Protože jim v běžné práci tolik úkolů nezbývá, utrácejí zbývající kapacity za tvorbu nenáročných her v internetovém prohlížeči, které pak sdílejí na sociálních sítích.",
-      "whyItMatters": "Ukazuje to, jak lidé pod vlivem nevyužitých předplatných a automatických bonusů neplánovaně mění své chování a zahlcují internet podobným obsahem.",
-      "sayIt": "Umělá inteligence už lidi učí pálit kredity na minihry.",
-      "recap": "Lidé pálí nevyužité AI kredity v prosinci na tvorbu prohlížečových her.",
-      "tease": "Podívejte se na další zajímavosti z vývoje umělé inteligence.",
+      "hook": "Uživatelé AI masově vytvářejí identické hry v prohlížeči",
+      "body": "Lidé využívají nevyčerpané limity svých předplatných u modelů jako Claude či Astra k tvorbě jednoduchých her. Protože uživatelé často zadávají podobné příkazy, výsledkem jsou vizuálně i názvově téměř totožné projekty. Tvůrci navíc mylně tvrdí, že k běhu her nepotřebují herní engine, přestože prohlížeč sám o sobě jako engine funguje.",
+      "whyItMatters": "Tento trend ukazuje, jak omezení předplatného a unifikované instrukce pro AI vedou k záplavě digitálního obsahu, který postrádá originalitu a technickou hloubku.",
+      "sayIt": "Lidé prostě jen pálí své volné kredity na generování her, které vypadají všechny stejně.",
+      "recap": "Uživatelé AI zahlcují web kopiemi her, aby využili předplacené limity, což vede k tvorbě unifikovaného obsahu.",
+      "tease": "Proč se všichni snaží tvrdit, že jejich hra nepotřebuje herní engine?",
       "publishedAt": "2026-12-29T22:09:08.000Z",
       "firstSeenAt": "2026-12-30T00:42:41.413Z",
-      "verifiedAt": "2026-12-30T00:42:41.413Z",
+      "verifiedAt": "2026-12-31T12:40:27.680Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -3327,19 +4705,19 @@
       ],
       "claims": [
         {
-          "text": "Uživatelé umělé inteligence hromadně vytvářejí hry do webového prohlížeče.",
+          "text": "Uživatelé využívají nevyčerpané limity AI předplatných k tvorbě her v prohlížeči.",
           "status": "supported"
         },
         {
-          "text": "Tento nárůst souvisí s vypršením předplacených kreditů a vánočními bonusy u nástrojů umělé inteligence.",
+          "text": "Využívání limitů je motivováno snahou neplýtvat předplaceným kreditem.",
           "status": "supported"
         },
         {
-          "text": "Lidé se snaží své nevyužité limity spálit dříve, než dojde k jejich pravidelnému resetu.",
+          "text": "Podobné příkazy pro AI vedou k vytváření vizuálně a názvově velmi podobných her.",
           "status": "supported"
         },
         {
-          "text": "Vzniklé hry lidé následně sdílejí na sociálních sítích.",
+          "text": "Tvůrci často mylně uvádějí, že hry nevyžadují herní engine.",
           "status": "supported"
         }
       ],
@@ -3692,17 +5070,18 @@
       "tags": [
         "dinosauři",
         "věda",
-        "historie"
+        "paleontologie",
+        "Triceratops"
       ],
-      "hook": "Dinosaurus Triceratops byl obávaným protivníkem pro dravce",
-      "body": "Švýcarští odborníci podrobně popsali obří exemplář rohatého dinosaura rodu Triceratops. Nové zjištění ukazuje, že tento tvor disponoval úctyhodnými vlastnostmi. Díky tomu mohl představovat velmi těžkého soupeře i pro největší dravé dinosaury své doby.",
-      "whyItMatters": "Pomáhá to lépe pochopit sílu a vztahy mezi pravěkými zvířaty.",
-      "sayIt": "Vědci popsali obřího triceratopse.",
-      "recap": "Vědci zkoumali obřího triceratopse.",
-      "tease": "Přečtěte si o dalších zajímavostech z historie.",
+      "hook": "Dinosaurus Triceratops byl obávaným protivníkem pro predátory",
+      "body": "Švýcarští vědci podrobně popsali obří exemplář rohatého dinosaura rodu Triceratops. Nová studie ukazuje, že tento tvor dosahoval úctyhodných rozměrů a vlastností. Díky tomu mohl představovat velmi těžkého soupeře i pro ty největší dravce tehdejší doby včetně Tyranosaura rexe.",
+      "whyItMatters": "Věda díky detailnímu zkoumání fosilií lépe chápe sílu a chování pravěkých zvířat.",
+      "sayIt": "Triceratops byl možná i pro T-rexe příliš velkým soustem, naznačuje studie.",
+      "recap": "Vědci popsali velkého Triceratopsa jako obávaného soupeře pro dravé dinosaury.",
+      "tease": "Přečtěte si další zajímavosti z vědy a historie.",
       "publishedAt": "2026-12-29T17:29:00.000Z",
       "firstSeenAt": "2026-12-29T19:04:07.678Z",
-      "verifiedAt": "2026-12-29T19:04:07.678Z",
+      "verifiedAt": "2026-12-31T12:39:56.053Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3714,16 +5093,16 @@
       ],
       "claims": [
         {
-          "text": "Švýcarští vědci detailně popsali velký exemplář dinosaura triceratopse.",
+          "text": "Švýcarští vědci podrobně popsali velký exemplář rohatého dinosaura Triceratopse.",
           "status": "supported"
         },
         {
-          "text": "Tento tvor byl obávaným protivníkem i pro ty největší druhohorní predátory.",
+          "text": "Tento tvor byl obávaným protivníkem i pro největší druhohorní predátory.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.5,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -3733,19 +5112,17 @@
       "tags": [
         "Kuba",
         "USA",
-        "Havana",
-        "Lidská práva",
-        "Političtí vězni"
+        "politika",
+        "represe"
       ],
-      "hook": "Americký útok v Havaně vyvolal represe na Kubě",
-      "body": "Po americkém zásahu v havanském přístavu pozatýkal kubánský režim disidenty a tvrdí, že stát je ve válečném stavu. Mezi zadrženými je Manuel Cuesta. Opozičním představitelům jako Berta Solerová a Ángel Moya policie zakázala opustit domovy a odpojila jim internet. Zpřísnily se také podmínky v mnoha věznicích.",
-      "whyItMatters": "Vojenský zásah v cizí zemi může vést k tomu, že místní nedemokratická vláda ještě více omezí svobody svých občanů a zvýší tlak na kritiky režimu.",
-      "sayIt": "Americký útok na Kubu vedl k vlně zatýkání odpůrců režimu.",
-      "recap": "Vláda na Kubě využila útok USA k zatýkání kritiků.",
-      "tease": "Podívejte se na další souvislosti.",
+      "hook": "Kubánský režim využil útok USA k zatýkání",
+      "body": "Kubánská vláda po americkém útoků v Havaně pozatýkala několik disidentů a tvrdí, že země je ve válečném stavu. Podle lidskoprávních organizací úřady zadržely nejméně sedm představitelů opozice. Mezi zatčenými je třiašedesátiletý Manuel Cuesta. Jiným disidentům policie zakázala opustit domov a odpojila jim internet. Zpřísněny byly také podmínky v některých věznicích.",
+      "whyItMatters": "Ukazuje to, jak vlády využívají vnější konflikty k utužení moci uvnitř země.",
+      "sayIt": "Po útoku USA začalo na Kubě další zatýkání odpůrců režimu.",
+      "recap": "Vláda na Kubě reagovala na zásah USA vlnou zatýkání disidentů.",
       "publishedAt": "2026-12-29T17:00:00.000Z",
       "firstSeenAt": "2026-12-29T19:04:11.717Z",
-      "verifiedAt": "2026-12-29T19:04:11.717Z",
+      "verifiedAt": "2026-12-31T12:40:03.035Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3757,28 +5134,28 @@
       ],
       "claims": [
         {
-          "text": "Kubánský režim využil pondělní americký útok na přístav v Havaně k zatýkání disidentů.",
+          "text": "Kubánská vláda po americkém útoku pozatýkala několik disidentů.",
           "status": "supported"
         },
         {
-          "text": "Režim při výsleších tvrdí, že země je ve válečném stavu.",
+          "text": "Úřady zadržely nejméně sedm představitelů opozice.",
           "status": "supported"
         },
         {
-          "text": "Byl zadržen třiašedesátiletý Manuel Cuesta.",
+          "text": "Mezi zadrženými je třiašedesátiletý Manuel Cuesta.",
           "status": "supported"
         },
         {
-          "text": "Opoziční aktivisté Berta Solerová a Ángel Moya nesměli opustit domov a přišli o internet.",
+          "text": "Některým kritikům režimu policie zakázala opustit domov a odpojila internet.",
           "status": "supported"
         },
         {
-          "text": "V kubánských věznicích byly nahlášeny represe včetně zákazu návštěv a telefonátů.",
+          "text": "Zpřísněny byly podmínky a zakázány návštěvy v některých věznicích.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.7,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -4755,19 +6132,19 @@
       "topic": "popculture",
       "tags": [
         "Záporoží",
-        "Ukrajina",
         "Rusko",
+        "Ukrajina",
         "útoky"
       ],
-      "hook": "Rusové zabíjeli a ničili domy v Záporoží",
-      "body": "Při úterních útokech v Záporoží zahynuli tři lidé a několik dalších utrpělo zranění. Ruské údery zasáhly obytnou čtvrť, firemní areál, čerpací stanici a studentskou kolej, kde zničily dvě patra. Útoky poničily také domy a auta v Dněpropetrovské oblasti a způsobily výpadky elektřiny v devíti oblastech.",
-      "whyItMatters": "Útoky na civilní cíle a infrastrukturu dál zhoršují situaci obyvatel na Ukrajině.",
-      "sayIt": "Rusko v úterý útočilo na Záporoží a další oblasti, zemřeli lidé.",
-      "recap": "Úterní ruské útoky na Ukrajině si vyžádaly oběti a poničily domy i infrastrukturu.",
-      "tease": "Přečtěte si podrobnosti o chystaných příměřích.",
+      "hook": "Tři mrtví v Záporoží po útocích",
+      "body": "Při úterních ruských útocích na Záporoží zemřeli tři lidé a několik dalších utrpělo zranění. Útočníci zasáhli obytnou čtvrť, firemní areál, studentskou kolej a čerpací stanici. V Dněpropetrovské a Kirovohradské oblasti byly poškozeny domy a hospodářské budovy.",
+      "whyItMatters": "Útoky na civilní cíle a infrastrukturu prohlubují humanitární krizi a zanechávají lidi bez elektřiny.",
+      "sayIt": "Rusko v úterý zaútočilo na Záporoží a další oblasti, zemřeli lidé.",
+      "recap": "Rusko zaútočilo na Záporoží a zabilo lidi.",
+      "tease": "Co bude dál?",
       "publishedAt": "2026-12-29T12:22:59.000Z",
       "firstSeenAt": "2026-12-29T12:52:13.886Z",
-      "verifiedAt": "2026-12-29T12:52:13.886Z",
+      "verifiedAt": "2026-12-31T12:39:48.149Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -4779,15 +6156,15 @@
       ],
       "claims": [
         {
-          "text": "Při úterních útocích v Záporoží zahynuli tři lidé.",
+          "text": "Při úterních ruských útocích v Záporoží zemřeli tři lidé.",
           "status": "supported"
         },
         {
-          "text": "Útoky poničily studentskou kolej, domy a další objekty.",
+          "text": "Útoky poničily studentskou kolej, čerpací stanici a domy.",
           "status": "supported"
         },
         {
-          "text": "Bez elektřiny se ocitlo devět ukrajinských oblastí.",
+          "text": "Údery zasáhly také Dněpropetrovskou a Kirovohradskou oblast.",
           "status": "supported"
         }
       ],
