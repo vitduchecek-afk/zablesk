@@ -1,8 +1,384 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T02:01:59.309Z",
+  "generatedAt": "2026-12-31T09:21:44.393Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-3534b02e2a",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "USA",
+        "Kuba",
+        "Havana",
+        "letectvo",
+        "bezpečnost"
+      ],
+      "hook": "Americká ambasáda vyzvala občany USA k opuštění Kuby",
+      "body": "Americké velvyslanectví v Havaně doporučilo občanům USA odcestovat ze země. Reagovalo tak na pondělní letecké údery Spojených států na havanský přístav. Lidé mají využít obnovené komerční lety směřující mimo USA. Dříve jim diplomacie radila nevycházet na veřejnost. Podle stanice CNN může být na ostrově pět až dvanáct tisíc Američanů.",
+      "whyItMatters": "Vojenské údery a následná bezpečnostní doporučení se bezprostředně dotýkají tisíců amerických občanů přítomných na Kubě.",
+      "sayIt": "Američané na Kubě dostali doporučení okamžitě odcestovat komerčními lety.",
+      "recap": "Americká diplomacie vyzvala své občany k odchodu z Kuby po útocích na havanský přístav.",
+      "tease": "Američané mají urychleně opustit Kubu.",
+      "publishedAt": "2026-12-31T07:51:23.000Z",
+      "firstSeenAt": "2026-12-31T09:16:29.253Z",
+      "verifiedAt": "2026-12-31T09:16:29.253Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-vyzvaly-sve-obcany-na-kube-k-odjezdu-380859",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T07:51:23.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Americké velvyslanectví v Havaně vyzvalo v noci na čtvrtek občany USA k odjezdu z Kuby.",
+          "status": "supported"
+        },
+        {
+          "text": "Doporučení přišlo po pondělních útocích amerického letectva na přístav v Havaně.",
+          "status": "supported"
+        },
+        {
+          "text": "Velvyslanectví v předchozích dnech radilo Američanům neukazovat se na veřejnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Z Havany létají komerční spoje, které nesměřují přímo do USA, a velvyslanectví radí je využít.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle CNN se na Kubě může nacházet pět až dvanáct tisíc občanů USA.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.65,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-12294e9d79",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Turecko",
+        "nehoda",
+        "doprava"
+      ],
+      "hook": "V turecké provincii Erzurum se zřítil autobus",
+      "body": "Na severovýchodě Turecka havaroval zájezdový autobus mířící z Diyarbakiru do Tbilisi. Vozidlo sjelo ze zledovatělé silnice a spadlo z padesátimetrového útesu. Při neštěstí zemřelo 23 lidí a dalších 26 utrpělo zranění. Mezi 49 cestujícími podle českého ministerstva zahraničí nebyli žádní čeští občané. Příčinou bylo podle guvernéra nepřizpůsobení jízdy počasí.",
+      "whyItMatters": "Tragická havárie připomíná rizika spojená se zimním cestováním v horských a namrzlých úsecích.",
+      "sayIt": "V Turecku sjel z namrzlého útesu autobus plný lidí na cestě do Gruzie.",
+      "recap": "Při pádu turistického autobusu z útesu v Turecku zemřelo 23 lidí a 26 se zranilo.",
+      "publishedAt": "2026-12-31T06:33:41.000Z",
+      "firstSeenAt": "2026-12-31T09:17:14.927Z",
+      "verifiedAt": "2026-12-31T09:17:14.927Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/pri-nehode-autobusu-na-severovychode-turecka-zemrelo-23-lidi-380858",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T06:33:41.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při nehodě autobusu v turecké provincii Erzurum zahynulo 23 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Dalších 26 cestujících bylo při havárii zraněno.",
+          "status": "supported"
+        },
+        {
+          "text": "V autobuse cestovalo celkem 49 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Vozidlo sjelo ze silnice a zřítilo se z útesu z výšky zhruba padesát metrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Zájezdový autobus směřoval z tureckého Diyarbakiru do gruzínského Tbilisi.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi cestujícími havarovaného autobusu nebyl žádný český občan.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-26d863fd73",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Bedřich Homola",
+        "Obrana národa",
+        "odboj",
+        "historie"
+      ],
+      "hook": "Gestapo v Praze zatklo generála Bedřicha Homolu",
+      "body": "Na Silvestra 1941 zadrželo gestapo velitele odbojové Obrany národa Bedřicha Homolu. Zradila ho zřejmě vlastní spojka na schůzce v Praze. Homola organizoval odboj i přesuny pilotů do ciziny. Po krutých výsleších ho nacisté v lednu 1943 popravili gilotinou v Berlíně. Komunistický režim pak jeho památku desítky let zcela opomíjel.",
+      "whyItMatters": "Homolův příběh připomíná odvahu klíčových postav protinacistického odboje, jejichž památku se komunistický režim po válce snažil vymazat.",
+      "sayIt": "Velitele Obrany národa Bedřicha Homolu zatklo gestapo na Silvestra 1941 po pravděpodobné zradě vlastní spojky.",
+      "recap": "Generála Homolu zradila spojka, nacisté ho popravili a komunistický režim jeho jméno desítky let tajil.",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "firstSeenAt": "2026-12-31T09:17:43.324Z",
+      "verifiedAt": "2026-12-31T09:17:43.324Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/o-me-obeti-nepisi-jest-samozrejma-generala-homolu-gestapo-zatklo-pred-85-lety-380851",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T06:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Gestapo zadrželo generála Bedřicha Homolu 31. prosince 1941 v Praze.",
+          "status": "supported"
+        },
+        {
+          "text": "Homolu při zatčení s vysokou pravděpodobností zradila jeho odbojová spojka.",
+          "status": "supported"
+        },
+        {
+          "text": "Bedřich Homola působil jako vrchní velitel Obrany národa.",
+          "status": "supported"
+        },
+        {
+          "text": "Nacisté popravili Bedřicha Homolu 5. ledna 1943 gilotinou v Berlíně.",
+          "status": "supported"
+        },
+        {
+          "text": "Komunistický režim Homolovo jméno opomíjel až do roku 1989.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "science-835fb2c4e2",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "rakety",
+        "fotografie",
+        "Florida"
+      ],
+      "hook": "Steven Madow zachytil 27 startů raket nad Orlandem",
+      "body": "Fotograf Steven Madow sestavil snímek zachycující 27 startů raket během roku 2026. Záběry pořizoval ze střechy v Orlandu na Floridě, zhruba 80 kilometrů od kosmodromu na Vesmírném pobřeží. Každý start sledoval přibližně pět minut. Zařízení chráněné před počasím samo hlídalo letové plány. Řada vynesených družic slouží pro mezinárodní telefonní hovory.",
+      "whyItMatters": "Ukazuje technickou vynalézavost potřebnou k automatizovanému sloučení celoročního kosmického provozu do jediného záběru.",
+      "sayIt": "Na jedné fotografii z Orlanda uvidíte stopy 27 raket odpálených během celého roku.",
+      "recap": "Jediný snímek zachycuje 27 raketových startů z Floridy pořízených během celého roku 2026.",
+      "tease": "Jak vypadá celý rok raketových startů na jediné fotografii?",
+      "publishedAt": "2026-12-31T05:05:00.000Z",
+      "firstSeenAt": "2026-12-31T09:18:06.132Z",
+      "verifiedAt": "2026-12-31T09:18:06.132Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Fotograf Steven Madow zachytil 27 startů raket na jediné kompozitní fotografii z roku 2026.",
+          "status": "supported"
+        },
+        {
+          "text": "Snímky byly pořizovány ze střechy v Orlandu na Floridě s výhledem přes jezero Lake Eola.",
+          "status": "supported"
+        },
+        {
+          "text": "Startovací rampy na Vesmírném pobřeží byly od místa focení vzdálené o něco více než 80 kilometrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Každý jednotlivý start byl z kamery pozorován přibližně pět minut.",
+          "status": "supported"
+        },
+        {
+          "text": "Fotograf vytvořil zařízení, které techniku chránilo před počasím a samo kontrolovalo letový harmonogram.",
+          "status": "supported"
+        },
+        {
+          "text": "Mnoho ze startujících raket vyneslo na oběžnou dráhu komunikační satelity.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.75,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-0f561561f9",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "zemědělství",
+        "zvířata",
+        "legislativa",
+        "Česko"
+      ],
+      "hook": "V Česku začíná platit zákaz klecového chovu slepic",
+      "body": "V tuzemsku končí chov nosnic v klecích, a to včetně obohacených. Zákaz schválil parlament už v roce 2020 a chovatelé dostali šestiletou lhůtu na přechod na podestýlkové, voliérové či ekologické chovy. Ačkoliv zhruba pětina farem přestavbu ještě nedokončila, nosnice v klecích již zůstat nesmějí. Za nedodržení pravidel hrozí chovatelům postih za přestupek.",
+      "whyItMatters": "Změna zásadně ovlivňuje způsob produkce tuzemských vajec a životní podmínky hospodářských zvířat v celém Česku.",
+      "sayIt": "V Česku právě začal platit úplný zákaz klecového chovu slepic, takže nosnice musejí mít voliéru nebo podestýlku.",
+      "recap": "Od ledna v Česku platí zákaz klecového chovu slepic a farmy musejí využívat alternativní způsoby ustájení.",
+      "tease": "Jaké alternativy mají chovatelé k dispozici?",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "firstSeenAt": "2026-12-31T09:18:28.686Z",
+      "verifiedAt": "2026-12-31T09:18:28.686Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/rok-2027-prinese-novy-stavebni-zakon-detsky-certifikat-i-vyssi-minimalni-mzdu-380831",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V tuzemsku končí chov nosnic v klecích včetně obohacených klecí.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákaz chovu v klecích schválil parlament v roce 2020 s šestiletým přechodným obdobím.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi povolené alternativy patří podestýlkové, voliérové a ekologické chovy.",
+          "status": "supported"
+        },
+        {
+          "text": "Přibližně dvacet procent tuzemských chovů nestihlo modernizaci do začátku roku dokončit.",
+          "status": "supported"
+        },
+        {
+          "text": "Krajské veterinární správy budou porušení zákazu trestat jako přestupek.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.65,
+      "lang": "cs"
+    },
+    {
+      "id": "science-9195fd108e",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "počasí",
+        "meteorologie",
+        "mraky",
+        "Nový Zéland"
+      ],
+      "hook": "Oblak Taieri Pet nad Novým Zélandem připomínal jedničku",
+      "body": "Družice zachytila nad novozélandským Jižním ostrovem neobvyklý čočkovitý oblak známý jako Taieri Pet. Vzniká při střetu silného větru s pohořím Rock and Pillar Range, kde vlnění vzduchu vytvoří zdánlivě nehybný útvar podobný hromadě talířů. Ačkoliv působí klidně, ukrývá prudké proudění a turbulenci, jež ohrožují letadla.",
+      "whyItMatters": "Pohled z vesmíru i ze země dokládá, jak horské překážky ovlivňují atmosféru a vytvářejí jevy nebezpečné pro letectví.",
+      "sayIt": "I zdánlivě nehybný mrak může skrývat extrémní turbulenci a námrazu.",
+      "recap": "Mrak Taieri Pet vzniká vlněním větru nad pohořím a pro letadla představuje nebezpečí turbulencí.",
+      "tease": "Proč tento klidný mrak děsí piloty?",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "firstSeenAt": "2026-12-31T09:19:49.313Z",
+      "verifiedAt": "2026-12-31T09:19:49.313Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Družice Landsat 8 zachytila oblak Taieri Pet ve tvaru číslice jedna.",
+          "status": "supported"
+        },
+        {
+          "text": "Oblak Taieri Pet vzniká v regionu Otago na Novém Zélandu.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento čočkovitý mrak se tvoří, když silný vítr proudí přes pohoří Rock and Pillar Range.",
+          "status": "supported"
+        },
+        {
+          "text": "Oblak na obloze působí téměř nehybně a připomíná hromadu lívanců nebo talířů.",
+          "status": "supported"
+        },
+        {
+          "text": "Uvnitř a v okolí tohoto typu oblaku hrozí letectví silná turbulence, vertikální proudy a námraza.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-b694ed2314",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "auta",
+        "USA",
+        "Cina",
+        "zakon"
+      ],
+      "hook": "Donald Trump podepsal zákon o zákazu čínských aut",
+      "body": "Americký prezident Donald Trump schválil legislativu, která může v USA zakázat prodej čínských automobilů až do roku 2042. Kongres ji přijal kvůli obavám o národní bezpečnost a americká pracovní místa. Pravidla se zaměřují na automobilky s určitým podílem čínských vlastníků, přičemž ministerstvo obchodu může zákaz dále prodloužit.",
+      "whyItMatters": "Tento krok zásadně ovlivní globální automobilový trh a obchodní vztahy mezi Spojenými státy a Čínou.",
+      "sayIt": "Věděl jsi, že v USA podepsali zákon, který může až do roku 2042 blokovat prodej čínských aut?",
+      "recap": "Donald Trump schválil zákon o zákazu prodeje čínských aut v USA do roku 2042.",
+      "tease": "Chceš vědět, jaké firmy to zasáhne nejvíc?",
+      "publishedAt": "2026-12-31T04:12:13.000Z",
+      "firstSeenAt": "2026-12-31T09:21:44.392Z",
+      "verifiedAt": "2026-12-31T09:21:44.392Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-podepsal-zakon-o-zakazu-prodeje-cinskych-aut-az-do-roku-2042-380856",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T04:12:13.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Donald Trump podepsal zákon zakazující prodej čínských aut v USA do roku 2042.",
+          "status": "supported"
+        },
+        {
+          "text": "Kongres návrh přijal na základě obav o národní bezpečnost a pracovní místa.",
+          "status": "supported"
+        },
+        {
+          "text": "Ministerstvo obchodu může toto opatření prodloužit.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "popculture-acd6b051cd",
       "type": "text",
