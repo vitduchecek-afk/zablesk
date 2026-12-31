@@ -1,8 +1,202 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T17:30:10.767Z",
+  "generatedAt": "2026-12-31T22:51:45.470Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-744f94567d",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Praha",
+        "Silvestr",
+        "oslavy",
+        "turisté"
+      ],
+      "hook": "Praha vítá rok 2027",
+      "body": "V centru Prahy oslavují příchod roku 2027 tisíce lidí, zejména zahraničních turistů. Zaplněné Staroměstské náměstí nabízí hudební program s kapelou So Fine a DJ Janem Merunou. Na Václavském náměstí lidé navštěvují stánky a kluziště. Pyrotechnika v Ostrovní ulici vysklila desítky oken, zranění hlášena nejsou.",
+      "whyItMatters": "Oslavy v centru hlavního města přitahují davy lidí a vyžadují rozsáhlá bezpečnostní opatření včetně nasazení speciálního záchranářského vozidla Golem.",
+      "sayIt": "V centru Prahy slaví příchod nového roku tisíce lidí.",
+      "recap": "Praha slaví příchod roku 2027 za dohledu záchranářů a policie.",
+      "tease": "Co dalšího se v Praze na Silvestra stalo?",
+      "publishedAt": "2026-12-31T21:12:50.000Z",
+      "firstSeenAt": "2026-12-31T22:51:06.404Z",
+      "verifiedAt": "2026-12-31T22:51:06.404Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/v-centru-prahy-se-pripravuji-na-prichod-roku-2027-tisice-lidi-zejmena-turiste-380877",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T21:12:50.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V centru Prahy se na příchod roku 2027 připravují tisíce lidí, hlavně turisté.",
+          "status": "supported"
+        },
+        {
+          "text": "Na Staroměstském náměstí hraje hudební skupina So Fine a DJ Jan Meruna.",
+          "status": "supported"
+        },
+        {
+          "text": "V Ostrovní ulici pyrotechnika vysklila desítky oken bez zranění.",
+          "status": "supported"
+        },
+        {
+          "text": "Na Václavském náměstí stojí záchranářské vozidlo Golem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-ba74a8e8f4",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Opus 5.6",
+        "Anthropic",
+        "Hacker News"
+      ],
+      "hook": "Model Opus 5.6 odmítá vtipkovat o Anthropicu",
+      "body": "Systém Opus 5.6 nedokáže reagovat na humor týkající se společnosti Anthropic nebo Daria. Tento poznatek se objevil na platformě Hacker News, kde příspěvek získal celkem 171 bodů.",
+      "whyItMatters": "Ukazuje to, jaké hranice mají moderní systémy v interakci s uživateli.",
+      "sayIt": "Opus 5.6 odmítá žertovat o firmě Anthropic.",
+      "recap": "Model Opus 5.6 odmítá vtipy o Anthropicu a Dariovi.",
+      "tease": "Co dalšího tyto systémy odmítají?",
+      "publishedAt": "2026-12-31T21:12:35.000Z",
+      "firstSeenAt": "2026-12-31T22:51:21.789Z",
+      "verifiedAt": "2026-12-31T22:51:21.789Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212",
+          "tier": "general",
+          "publishedAt": "2026-12-31T21:12:35.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Model Opus 5.6 odmítá vtipkovat o Anthropicu nebo Dariovi.",
+          "status": "supported"
+        },
+        {
+          "text": "Informace pochází z platformy Hacker News.",
+          "status": "supported"
+        },
+        {
+          "text": "Příspěvek získal 171 bodů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-bf63ea3e0b",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Grok 5",
+        "SpaceX",
+        "Tesla",
+        "umělá inteligence"
+      ],
+      "hook": "Model Grok 5 zvládá inženýrství a kódování",
+      "body": "Nový systém Grok 5 byl vyvinut pro řešení složitých úkolů v oblastech matematiky, vědy a techniky. Během testování překonal veřejně dostupné modely na reálných inženýrských úkolech společností SpaceX a Tesla. Model má 1,8 bilionu parametrů a byl trénován na 220 000 grafických čipech. V beta verzi je jeho používání levnější a má vyšší limity.",
+      "whyItMatters": "Nový systém posouvá hranice toho, co dokážou počítače řešit v oblasti techniky a programování.",
+      "sayIt": "Umělá inteligence Grok 5 zvládá složité inženýrské úkoly.",
+      "recap": "Grok 5 je nový výkonný systém pro technické úkoly.",
+      "tease": "Podívejte se na další technologické novinky.",
+      "publishedAt": "2026-12-31T20:43:39.000Z",
+      "firstSeenAt": "2026-12-31T22:51:36.320Z",
+      "verifiedAt": "2026-12-31T22:51:36.320Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://spacexsi.com/news/grok-5",
+          "tier": "general",
+          "publishedAt": "2026-12-31T20:43:39.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Model Grok 5 byl vyvinut pro inženýrství, kódování a vědu.",
+          "status": "supported"
+        },
+        {
+          "text": "Grok 5 překonal ostatní veřejně dostupné modely na inženýrských úkolech firem SpaceX a Tesla.",
+          "status": "supported"
+        },
+        {
+          "text": "Systém obsahuje 1,8 bilionu parametrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Trénink probíhal na 220 000 grafických čipech.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-faadf60135",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "nehoda",
+        "Turecko",
+        "doprava"
+      ],
+      "hook": "Turecký autobus s turisty havaroval a usmrtil lidi",
+      "body": "Při noční nehodě autobusu směřujícího do Gruzie na severovýchodě Turecka přišlo o život 23 lidí a dalších 26 utrpělo zranění. České ministerstvo zahraničí nemá zprávy o tom, že by havárie postihla české občany.",
+      "whyItMatters": "Ukazuje to na vážná rizika a tragické následky nehod hromadné dopravy při turistických cestách v zahraničí.",
+      "sayIt": "V Turecku boural turistický autobus, zemřelo přes dvacet lidí.",
+      "recap": "Tragická nehoda autobusu v Turecku si vyžádala desítky obětí.",
+      "tease": "Přečtěte si o dalších událostech ze světa.",
+      "publishedAt": "2026-12-31T17:30:21.000Z",
+      "firstSeenAt": "2026-12-31T22:51:09.565Z",
+      "verifiedAt": "2026-12-31T22:51:09.565Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-ctvrtka-31-prosince-380871",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T17:30:21.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při nehodě autobusu na severovýchodě Turecka zemřelo 23 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Dalších 26 lidí utrpělo zranění.",
+          "status": "supported"
+        },
+        {
+          "text": "Autobus byl součástí turistické výpravy cestující do Gruzie.",
+          "status": "supported"
+        },
+        {
+          "text": "Černínský palác nemá informace o zraněných či mrtvých českých občanech.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-403c084948",
       "type": "text",
@@ -96,6 +290,61 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "science-4801ea7099",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "astronomie",
+        "Měsíc",
+        "Venuše",
+        "kometa"
+      ],
+      "hook": "V lednu 2027 uvidíme Venuši, meteory i kometu Encke",
+      "body": "V lednu 2027 nabídne obloha několik zajímavých úkazů. Třetího ledna se Venuše dostane nejdále od Slunce a bude dobře vidět před svítáním poblíž Měsíce. V noci ze třetího na čtvrtého ledna vyvrcholí meteorický roj Kvadrantidy. Dvaadvacátého ledna vychází nejbližší Měsíc tohoto roku, na jehož jižním okraji lze dalekohledem pozorovat krátery Kircher a Schomberger. Mezi 23. a 25. lednem se objeví také kometa Encke.",
+      "whyItMatters": "Tyto úkazy umožňují lidem pozorovat vesmírné objekty bez složitého vybavení.",
+      "sayIt": "Podívej se v lednu na ranní oblohu na Venuši.",
+      "recap": "Leden 2027 přinese Venuši, meteory Kvadrantidy, nejbližší Měsíc roku a kometu Encke.",
+      "tease": "Zajímá tě, jak nejlépe spatřit kometu Encke?",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "firstSeenAt": "2026-12-31T22:51:12.584Z",
+      "verifiedAt": "2026-12-31T22:51:12.584Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T17:00:05.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Třetího ledna se Venuše dostane nejdále od Slunce a bude vidět před svítáním poblíž Měsíce.",
+          "status": "supported"
+        },
+        {
+          "text": "V noci ze třetího na čtvrtého ledna vrcholí meteorický roj Kvadrantidy.",
+          "status": "supported"
+        },
+        {
+          "text": "Dvaadvacátého ledna nastane nejbližší Měsíc roku 2027.",
+          "status": "supported"
+        },
+        {
+          "text": "Na jižním okraji Měsíce jsou vidět krátery Kircher a Schomberger.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi 23. a 25. lednem lze dalekohledem pozorovat kometu Encke.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -348,6 +597,55 @@
       "lang": "cs"
     },
     {
+      "id": "popculture-87a657d45a",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "zvířata",
+        "pyrotechnika",
+        "silvestr",
+        "veterináři"
+      ],
+      "hook": "Silvestrovské ohňostroje představují vážné nebezpečí pro zvířata",
+      "body": "Zvířata vnímají hluk z pyrotechniky silně a mohou se zranit nebo zemřít. Stres prožívají i šelmy, které mohou přestat jíst. Panika ohrožuje ptáky, drobné savce a lesní zvěř, která v úprku naráží do plotů a aut. Zákon vyžaduje odpalování pyrotechniky alespoň 250 metrů od chovů, zoo či útulků. Veterináři radí zvířatům zatáhnout okna, být s nimi a případně jim po poradě podat léky na uklidnění.",
+      "whyItMatters": "Oslavy konce roku mají velmi negativní dopad na fyzickou i psychickou pohodu domácích i divokých zvířat.",
+      "sayIt": "Ohňostroje mohou zvířatům způsobit vážný stres a zranění.",
+      "recap": "Hluk ohňostrojů silně stresuje zvířata a ohrožuje jejich zdraví.",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "firstSeenAt": "2026-12-31T22:51:16.895Z",
+      "verifiedAt": "2026-12-31T22:51:16.895Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chovatele-varuji-pred-vlivem-pyrotechniky-na-zdravi-zvirat-380853",
+          "tier": "trusted",
+          "publishedAt": "2026-12-31T14:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Zvířata vnímají hluk ohňostrojů velmi intenzivně a mohou se zranit nebo uhynout.",
+          "status": "supported"
+        },
+        {
+          "text": "Lesní zvěř v panice naráží do plotů nebo padá do příkopů.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákon nařizuje odpalovat pyrotechniku minimálně 250 metrů od chovů a zoo.",
+          "status": "supported"
+        },
+        {
+          "text": "Veterináři doporučují zatáhnout okna, být zvířeti nablízku a případně podat uklidující léky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "popculture-c6718ea69e",
       "type": "text",
       "topic": "popculture",
@@ -395,6 +693,60 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-171abd35fe",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "archaeology",
+        "amazon",
+        "food",
+        "history"
+      ],
+      "hook": "Pães-de-índio v amazonské půdě nejsou houba, ale starobylý chléb",
+      "body": "Vědci dlouho považovali podzemní hroudy v Amazonii za houbu. Výzkumníci pod vedením Laury Pereira Furquim ale zjistili, že jde o upečený chléb, jehož stáří sahá až do třináctého století. Bochníky obsahovaly maniok, kukuřici, chilli papričky, yamy a palmové plody. Lidé je pekli a záměrně pohřbívali do země pro pozdější použití.",
+      "whyItMatters": "Objev dokazuje, že starobylí obyvatelé Amazonie uchovávali potraviny v zemi a zanechali po sobě jedinečné kulinářské dědictví.",
+      "sayIt": "Vědci zjistili, že podzemní hroudy v Amazonii nejsou houba, ale starý chléb.",
+      "recap": "Zasypané hroudy v Amazonii jsou starobylý chléb.",
+      "tease": "Zajímá vás, jak chutná chléb starý stovky let?",
+      "publishedAt": "2026-12-31T13:00:55.000Z",
+      "firstSeenAt": "2026-12-31T22:51:45.470Z",
+      "verifiedAt": "2026-12-31T22:51:45.470Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "tier": "general",
+          "publishedAt": "2026-12-31T13:00:55.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vědci dlouho považovali podzemní hroudy v Amazonii za houbu.",
+          "status": "supported"
+        },
+        {
+          "text": "Výzkumníci pod vedením Laury Pereira Furquim potvrdili, že jde o upečený chléb.",
+          "status": "supported"
+        },
+        {
+          "text": "Některé bochníky pocházejí už ze třináctého století.",
+          "status": "supported"
+        },
+        {
+          "text": "Chleby obsahovaly maniok, kukuřici, chilli papričky, yamy a palmové plody.",
+          "status": "supported"
+        },
+        {
+          "text": "Lidé chleby záměrně pohřbívali do země pro úschovu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.425,
       "lang": "cs"
     },
     {
@@ -5013,6 +5365,61 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-5ad9c8e16b",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "AI",
+        "Open Data",
+        "Banyan",
+        "ARD 1.0",
+        "Hugging Face"
+      ],
+      "hook": "Banyan 1.0 connects agents to global open data",
+      "body": "Nástroj Banyan a protokol ARD 1.0 pomáhají umělé inteligenci vyhledávat a využívat otevřená data. Místo kopírování celých tabulek popisují zdroje pomocí formátu OKF, což agentům umožňuje získávat živá čísla přímo od vydavatelů, jako je Světová banka nebo americká SEC. Databáze obsahuje přes 125 000 proměnných pro firmy, státy i odvětví.",
+      "whyItMatters": "Díky standardizovanému popisu dat přeskočí umělá inteligence zdlouhavé zkoušení cizích schémat. To zrychluje odpovědi, snižuje spotřebu tokenů a šetří náklady na výpočetní výkon bez nutnosti měnit model.",
+      "sayIt": "Banyan pomáhá umělé inteligenci rychle najít správná data z veřejných zdrojů.",
+      "recap": "Banyan a ARD 1.0 zpřístupňují umělé inteligenci přes 125 000 veřejných proměnných.",
+      "tease": "Zajímá vás, jak propojit vlastní firemní data s veřejnými katalogy?",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-31T22:51:03.010Z",
+      "verifiedAt": "2026-12-31T22:51:03.010Z",
+      "verification": "OFFICIAL",
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "tier": "official",
+          "publishedAt": "2026-12-30T00:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nástroj Banyan a protokol ARD 1.0 pomáhají umělé inteligenci vyhledávat a využívat otevřená data.",
+          "status": "supported"
+        },
+        {
+          "text": "Místo kopírování celých tabulek popisují zdroje pomocí formátu OKF.",
+          "status": "supported"
+        },
+        {
+          "text": "Agenti získávají živá čísla přímo od vydavatelů, jako je Světová banka nebo americká SEC.",
+          "status": "supported"
+        },
+        {
+          "text": "Databáze obsahuje přes 125 000 proměnných pro firmy, státy i odvětví.",
+          "status": "supported"
+        },
+        {
+          "text": "Používání těchto nástrojů zrychluje odpovědi a snižuje náklady.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
