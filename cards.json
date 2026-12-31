@@ -1,8 +1,108 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T21:39:41.830Z",
+  "generatedAt": "2026-12-31T02:01:59.309Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-acd6b051cd",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Trump",
+        "Iran",
+        "USA",
+        "Kuba"
+      ],
+      "hook": "Donald Trump jedná o nových úderech proti Íránu",
+      "body": "Poradci amerického prezidenta Donalda Trumpa se sešli v klubu Mar-a-Lago, aby probrali možná další vojenská opatření proti Teheránu. Na setkání se řešila i situace na Kubě a možné dodávky dronů. Válka proti Íránu začala v únoru s cílem zastavit jejich snahu o jadernou zbraň, což vedlo k politickým ztrátám republikánů v Kongresu.",
+      "whyItMatters": "Jednání amerického vedení může vést k eskalaci vojenského konfliktu na Blízkém východě a další vlně útoků.",
+      "sayIt": "Američtí představitelé zvažují obnovení leteckých úderů proti Íránu.",
+      "recap": "Trump řeší s poradci možné vojenské údery proti Íránu.",
+      "tease": "Podívejte se na další vývoj kolem napjatých vztahů.",
+      "publishedAt": "2026-12-30T23:34:35.000Z",
+      "firstSeenAt": "2026-12-31T02:00:57.253Z",
+      "verifiedAt": "2026-12-31T02:00:57.253Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-resi-s-poradci-dalsi-postup-vuci-iranu-vcetne-moznych-uderu-380854",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T23:34:35.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Bezpečnostní poradci Donalda Trumpa se sešli v klubu Mar-a-Lago kvůli postupu vůči Íránu.",
+          "status": "supported"
+        },
+        {
+          "text": "Jednání zahrnuje možnost obnovení vzdušných úderů proti Teheránu.",
+          "status": "supported"
+        },
+        {
+          "text": "Na programu schůzky byla také otázka Kuby a tamních dronů.",
+          "status": "supported"
+        },
+        {
+          "text": "Válka proti Íránu začala v únoru kvůli zamezení vývoje jaderné zbraně.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-b3d738b4e0",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "kryptografie",
+        "NIST",
+        "bezpečnost",
+        "kvantové počítače"
+      ],
+      "hook": "NIST urychluje přechod na nové kryptografické standardy",
+      "body": "Instituce NIST mění pravidla pro schválené kryptografické algoritmy a velikosti klíčů kvůli hrozbě budoucích kvantových počítačů a pokrokům v kryptografii. Organizace musí nahradit starší metody, které nedokážou čelit novým rizikům. Konec používání se týká například starších eliptických křivek nebo algoritmů jako RSA, které nahradí nové postkvantové standardy.",
+      "whyItMatters": "Změna pravidel ovlivní zabezpečení dat ve všech institucích a firmách, které musí včas přejít na bezpečnější typy šifrování odolné vůči kvantovým počítačům.",
+      "sayIt": "NIST nařizuje rychlý přechod na nová šifrování kvůli hrozbě kvantových počítačů.",
+      "recap": "NIST urychluje odklon od starých šifrovacích metod k novým standardům.",
+      "tease": "Podívejte se na konkrétní termíny ukončení podpory starých šifer.",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "firstSeenAt": "2026-12-31T02:01:28.935Z",
+      "verifiedAt": "2026-12-31T02:01:28.935Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "tier": "general",
+          "publishedAt": "2026-12-30T22:47:32.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "NIST urychluje přechod na postkvantovou kryptografii kvůli hrozbě kvantových počítačů a výzkumu.",
+          "status": "supported"
+        },
+        {
+          "text": "Eliptické křivky menší než 384 bitů jsou již zastaralé.",
+          "status": "supported"
+        },
+        {
+          "text": "Tradiční algoritmy jako RSA a větší eliptické křivky budou zastaralé po prosinci 2028.",
+          "status": "supported"
+        },
+        {
+          "text": "Úplný zákaz ohrožených veřejných šifer je plánován po roce 2032.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-c835b6ab30",
       "type": "text",
@@ -46,6 +146,58 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-2405ae9b1c",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "hudba",
+        "výzkum",
+        "statistika"
+      ],
+      "hook": "Analýza vyvrátila kletbu bubeníků v heavy metalu",
+      "body": "Vědci zkoumali data o 614 340 hudebníkech z heavy metalu, kde tvořily ženy jen 4,5 procenta. Zjistili, že bubeníci neumírají častěji než ostatní, naopak největší riziko úmrtí mají zpěváci. Studie tak ukázala, že známá filmová kletba bubeníků neplatí.",
+      "whyItMatters": "Ukazuje, jak vědecká analýza velkého množství dat dokáže vyvrátit dlouho tradované mýty z popkultury.",
+      "sayIt": "Vědci spočítali, že bubeníci v heavy metalu neumírají častěji než ostatní hudebníci.",
+      "recap": "Analýza dat ukázala, že bubeníci nemají vyšší úmrtnost.",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "firstSeenAt": "2026-12-31T02:01:55.286Z",
+      "verifiedAt": "2026-12-31T02:01:55.286Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "tier": "general",
+          "publishedAt": "2026-12-30T21:07:58.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Vědci zkoumali data o 614 340 hudebníkech z heavy metalu.",
+          "status": "supported"
+        },
+        {
+          "text": "Ženy tvořily pouze 4,5 procenta zkoumaných hudebníků.",
+          "status": "supported"
+        },
+        {
+          "text": "Bubeníci neumírají častěji než kytaristé nebo baskytaristé.",
+          "status": "supported"
+        },
+        {
+          "text": "Zpěváci mají vyšší úmrtnost než kytaristé.",
+          "status": "supported"
+        },
+        {
+          "text": "Filmova kletba bubeníků byla touto studií vyvrácena.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -101,6 +253,51 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.45,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-5c9ffc764b",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "veda",
+        "politika",
+        "USA"
+      ],
+      "hook": "Americká vláda uplatňuje v oblasti vědy čtyři odlišné přístupy",
+      "body": "Nynější americká administrativa nemá jednotnou vědeckou politiku, ale rovnou čtyři různé směry. Ty se často vzájemně ignorují a přinášejí vnitřně rozporuplné kroky. Zatímco úředníci jako Russel Vought usekávají finance univerzitám, lidé kolem Roberta F. Kennedyho mladšího prosazují vlastní zdravotní názory. Vedení technologických úřadů pod vedením Michaela Kratsiosu se pak soustředí hlavně na podporu soukromého průmyslu namísto základního výzkumu.",
+      "whyItMatters": "Pochopení rozdělení vědecké politiky na čtyři proudy pomáhá vysvětlit jinak chaotické kroky a škrty, které administrativy v USA podnikají.",
+      "sayIt": "Vědecká politika současné americké vlády je rozdělená do čtyř různých a často protichůdných směrů.",
+      "recap": "Vědecká politika USA se dělí na čtyři samostatné a protichůdné směry.",
+      "tease": "Podívejte se na konkrétní osobnosti, které tyto protichůdné vědecké směry v USA řídí.",
+      "publishedAt": "2026-12-30T20:12:33.000Z",
+      "firstSeenAt": "2026-12-31T02:01:59.309Z",
+      "verifiedAt": "2026-12-31T02:01:59.309Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "tier": "general",
+          "publishedAt": "2026-12-30T20:12:33.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Americká administrativa nemá jednotnou vědeckou politiku, ale čtyři různé směry.",
+          "status": "supported"
+        },
+        {
+          "text": "Russel Vought stojí za škrty ve financování univerzit.",
+          "status": "supported"
+        },
+        {
+          "text": "Michael Kratsios vede úřady zaměřené na podporu soukromého průmyslu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -413,6 +610,152 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-0ec27bcfb2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ústavní soud",
+        "Petr Pavel",
+        "NATO"
+      ],
+      "hook": "Ústavní soud vyhlásí nález o kompetenční žalobě prezidenta Petra Pavla",
+      "body": "Ústavní soud oznámí své rozhodnutí o kompetenční žalobě prezidenta Petra Pavla v úterý 6. ledna. Spor se týká účasti na summitech NATO. Soud již dříve v červnu nařídil vládě zajistit Pavlova účast na červencovém summitu v Ankaře. Lednový nález má přinést obecnější vyjasnění pravomocí.",
+      "whyItMatters": "Rozhodnutí soudu vymezí pravomoci prezidenta a vlády v oblasti zahraniční reprezentace na summitech NATO.",
+      "sayIt": "Ústavní soud v lednu rozhodne o žalobě prezidenta Pavla týkající se summitů NATO.",
+      "recap": "Ústavní soud 6. ledna rozhodne o žalobě prezidenta ohledně summitů NATO.",
+      "tease": "Sledujte další vývoj v kauze.",
+      "publishedAt": "2026-12-30T17:29:00.000Z",
+      "firstSeenAt": "2026-12-31T02:01:10.859Z",
+      "verifiedAt": "2026-12-31T02:01:10.859Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-stredy-30-prosince-380850",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T17:29:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ústavní soud oznámí rozhodnutí o kompetenční žalobě prezidenta Petra Pavla 6. ledna.",
+          "status": "supported"
+        },
+        {
+          "text": "Spor se týká účasti na summitech NATO.",
+          "status": "supported"
+        },
+        {
+          "text": "Soud již v červnu uložil vládě zajistit účast Pavla na summitu v Ankaře.",
+          "status": "supported"
+        },
+        {
+          "text": "Nález má přinést obecnější vyjasnění kompetencí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-690074e927",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "J&T Banka",
+        "kyberútok",
+        "bankovnictví"
+      ],
+      "hook": "J&T Banka obnovila část služeb po kyberútoku",
+      "body": "Klienti mohou opět posílat platby, obchodovat s investicemi a zakládat vklady. Útoky zasáhly i další finanční domy. J&T Banka přišla o zhruba 32 milionů korun, které hackeři odčerpali z účtů 51 klientů. Banka všem peníze vrátila a plné spuštění aplikací očekává v příštích dnech.",
+      "whyItMatters": "Kybernetické útoky na finanční instituce ukazují zranitelnost bankovních systémů a nutnost rychlé obnovy služeb pro klienty.",
+      "sayIt": "J&T Banka po kyberútoku obnovila část služeb a klientům vrátila peníze.",
+      "recap": "J&T Banka po kyberútoku postupně obnovuje provoz.",
+      "publishedAt": "2026-12-30T16:47:12.000Z",
+      "firstSeenAt": "2026-12-31T02:01:15.759Z",
+      "verifiedAt": "2026-12-31T02:01:15.759Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/jt-banka-obnovila-cast-sluzeb-po-kybernetickem-utoku-380849",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T16:47:12.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "J&T Banka obnovila část služeb po kyberútoku.",
+          "status": "supported"
+        },
+        {
+          "text": "Při útoku hackeři odčerpali peníze z účtů 51 klientů.",
+          "status": "supported"
+        },
+        {
+          "text": "Banka klientům peníze vrátila a vznikla jí škoda asi 32 milionů korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Útoky zasáhly také další finanční společnosti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "science-3de29ea289",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "Chicago",
+        "vesmír",
+        "fotografie"
+      ],
+      "hook": "Mezinárodní vesmírná stanice vyfotografovala zasněžené Chicago",
+      "body": "Záběr pořízený z oběžné dráhy ve výšce 259 mil zachycuje zimní krajinu v okolí Chicaga na jižním břehu Michiganského jezera. Snímek ukazuje také Malou Kankakee, která vypadá, jako by prorážela zasněženou půdu.",
+      "whyItMatters": "Ukazuje pohled na známá místa z oběžné dráhy.",
+      "sayIt": "Věděli jste, že Chicago bylo vyfoceno z vesmíru?",
+      "recap": "Snímek Chicaga vznikl na Mezinárodní vesmírné stanici.",
+      "tease": "Podívejte se na další vesmírné snímky.",
+      "publishedAt": "2026-12-30T16:33:12.000Z",
+      "firstSeenAt": "2026-12-31T02:01:25.255Z",
+      "verifiedAt": "2026-12-31T02:01:25.255Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+          "tier": "trusted",
+          "publishedAt": "2026-12-30T16:33:12.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mezinárodní vesmírná stanice vyfotografovala zasněžené Chicago.",
+          "status": "supported"
+        },
+        {
+          "text": "Snímek vznikl z výšky 259 mil nad Zemi.",
+          "status": "supported"
+        },
+        {
+          "text": "Na fotografii je zachycen jižní břeh Michiganského jezera.",
+          "status": "supported"
+        },
+        {
+          "text": "Malá Kankakee na snímku protíná zasněženou zem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
