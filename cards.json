@@ -1,8 +1,335 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:02:41.444Z",
+  "generatedAt": "2027-01-01T19:43:32.875Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-c450ce6e52",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "porodnost",
+        "rodina",
+        "peníze"
+      ],
+      "hook": "První děti roku 2027 dostanou vyšší příspěvek",
+      "body": "Rodiče novorozenců od ledna získávají rodičovský příspěvek zvýšený na 400 tisíc korun, což je o padesát tisíc více než dříve. Opatření má čelit klesající porodnosti. Statistici odhadují loňský počet novorozenců na 73 tisíc, což by znamenalo další pokles. Mezi lednem a zářím se narodilo 55 800 dětí, zatímco zemřelo 84 tisíc lidí.",
+      "whyItMatters": "Ukazuje, jak stát finančními bonusy reaguje na dlouhodobý pokles porodnosti a stárnutí obyvatelstva.",
+      "sayIt": "Rodičovský příspěvek stoupl na 400 tisíc korun kvůli klesající porodnosti.",
+      "recap": "Stát zvyšuje rodičovský příspěvek na 400 tisíc korun, přestože porodnost stále klesá.",
+      "publishedAt": "2027-01-01T19:07:35.000Z",
+      "firstSeenAt": "2027-01-01T19:40:39.767Z",
+      "verifiedAt": "2027-01-01T19:40:39.767Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prvni-miminka-noveho-roku-uz-dostanou-400-tisic-porodnost-presto-dal-pada-380890",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T19:07:35.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "První děti roku 2027 dostanou rodičovský příspěvek 400 tisíc korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Částka se zvýšila o padesát tisíc korun z předchozích 350 tisíc.",
+          "status": "supported"
+        },
+        {
+          "text": "Stát tímto krokem bojuje proti klesající porodnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Statistici odhadují loňský počet novorozenců na 73 tisíc.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi lednem a zářím se narodilo 55 800 dětí a zemřelo 84 tisíc lidí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-24a92879d8",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Česko",
+        "doprava",
+        "nehody",
+        "policie",
+        "statistika"
+      ],
+      "hook": "Při dopravních nehodách v Česku loni zemřelo 429 lidí",
+      "body": "Na českých silnicích vyhaslo v loňském roce 429 životů, což představuje meziroční nárůst o osm obětí. K těmto tragickým událostem dochází nejčastěji mimo obce. Mezi hlavní příčiny patří nepozornost za volantem a vysoká rychlost. Dopravní policie proto plánuje na riziková místa častěji instalovat úseková měření.",
+      "whyItMatters": "Statistika ukazuje, že nepozornost a rychlost na silnicích mimo obce stále vedou k největšímu počtu tragických následků.",
+      "sayIt": "Na českých silnicích loni zemřelo 429 lidí, nejčastěji kvůli nepozornosti mimo obce.",
+      "recap": "Loňské nehody v Česku stály život 429 lidí, nejčastěji mimo obec kvůli nepozornosti a vysoké rychlosti.",
+      "tease": "Co stojí za nárůstem obětí na českých silnicích?",
+      "publishedAt": "2027-01-01T18:59:36.000Z",
+      "firstSeenAt": "2027-01-01T19:42:11.790Z",
+      "verifiedAt": "2027-01-01T19:42:11.790Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pri-dopravnich-nehodach-v-cesku-loni-zemrelo-429-lidi-380886",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T18:59:36.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Loňské dopravní nehody v Česku si vyžádaly 429 lidských životů.",
+          "status": "supported"
+        },
+        {
+          "text": "Počet obětí dopravních nehod v Česku byl meziročně o osm vyšší.",
+          "status": "supported"
+        },
+        {
+          "text": "Tragické nehody se v Česku stávají nejčastěji mimo obec.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi hlavní příčiny tragických nehod patří nepozornost a vysoká rychlost.",
+          "status": "supported"
+        },
+        {
+          "text": "Dopravní policie chce na kritická místa častěji umisťovat úseková měření.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-da7ca82ec2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Francie",
+        "bouře Eric",
+        "počasí",
+        "Eiffelova věž",
+        "výpadek elektřiny"
+      ],
+      "hook": "Bouře Eric odstřihla ve Francii statisíce lidí od elektřiny",
+      "body": "Francii na Nový rok zasáhla bouře Eric s větrem o rychlosti až 130 kilometrů v hodině. Bez proudu skončilo 400 tisíc odběratelů. V Bretani a Normandii nejezdí vlaky, v mnoha městech se zavřely parky a veřejné zahrady. Nepřístupná zůstala i pařížská Eiffelova věž a letovisko Biarritz zrušilo tradiční novoroční koupání.",
+      "whyItMatters": "Rozmary zimního počasí dokážou během několika hodin ochromit dopravní síť a vyřadit dodávky energie pro stovky tisíc domácností.",
+      "sayIt": "Bouře Eric nechala ve Francii bez proudu 400 tisíc lidí a zavřela i Eiffelovu věž.",
+      "recap": "Bouře Eric zasáhla Francii, odřízla 400 tisíc lidí od elektřiny a zastavila vlaky i památky.",
+      "tease": "Co všechno musela Francie kvůli silnému větru uzavřít?",
+      "publishedAt": "2027-01-01T18:06:43.000Z",
+      "firstSeenAt": "2027-01-01T19:42:32.159Z",
+      "verifiedAt": "2027-01-01T19:42:32.159Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/francii-zasahla-boure-eric-statisice-lidi-jsou-bez-elektriny-vazne-doprava-380893",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T18:06:43.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Francii v první den roku zasáhla bouře Eric.",
+          "status": "supported"
+        },
+        {
+          "text": "Kvůli bouři Eric zůstalo ve Francii bez proudu přibližně 400 tisíc odběratelů.",
+          "status": "supported"
+        },
+        {
+          "text": "Vítr dosahoval rychlosti až 130 kilometrů za hodinu.",
+          "status": "supported"
+        },
+        {
+          "text": "V Bretani a Normandii nejezdily od pátečního poledne vlaky.",
+          "status": "supported"
+        },
+        {
+          "text": "Kvůli nepříznivému počasí byla uzavřena Eiffelova věž i městské parky.",
+          "status": "supported"
+        },
+        {
+          "text": "Bouře narušila tradiční novoroční koupání v letovisku Biarritz.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.35,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-236f889ffb",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "silvestr",
+        "francie",
+        "nizozemsko",
+        "pyrotechnika"
+      ],
+      "hook": "Výbuch při vatře v Montataire zranil 23 lidí",
+      "body": "Ve francouzské obci Montataire severně od Paříže nastal krátce před půlnocí výbuch během novoroční vatry, který zranil 23 lidí. Tragické následky měly i oslavy jinde. V Nizozemsku lidé odpalovali pyrotechniku navzdory zákazu a ve městě Oldenzaal zemřel čtyřicetiletý muž. Německá média hlásí během silvestrovské noci dva mrtvé a další zraněné.",
+      "whyItMatters": "Oslavy spojené s ohněm a pyrotechnikou každoročně přinášejí vážná zranění i úmrtí, přičemž úřední zákazy lidé v praxi často nerespektují.",
+      "sayIt": "Věděli jste, že ve francouzském Montataire zranil výbuch vatry 23 lidí a v Nizozemsku se střílelo i přes zákaz?",
+      "recap": "Příchod nového roku v evropských zemích provázely tragické nehody s vatrami a pyrotechnikou, které stály lidské životy.",
+      "publishedAt": "2027-01-01T17:29:12.000Z",
+      "firstSeenAt": "2027-01-01T19:43:08.640Z",
+      "verifiedAt": "2027-01-01T19:43:08.640Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-patku-1-ledna-380891",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T17:29:12.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při výbuchu novoroční vatry ve francouzské obci Montataire se zranilo 23 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Výbuch v obci Montataire severně od Paříže nastal ve čtvrtek krátce před půlnocí.",
+          "status": "supported"
+        },
+        {
+          "text": "V Nizozemsku lidé na Silvestra odpalovali pyrotechniku navzdory zákazu.",
+          "status": "supported"
+        },
+        {
+          "text": "V nizozemském městě Oldenzaal při oslavách zemřel čtyřicetiletý muž.",
+          "status": "supported"
+        },
+        {
+          "text": "Při silvestrovských oslavách v Německu zemřeli dva lidé a další byli zraněni.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-7e30b0a189",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "hory",
+        "laviny",
+        "Slovensko",
+        "Nízké Tatry",
+        "Chopok"
+      ],
+      "hook": "Laviny pod Chopkem zasypaly šest lidí",
+      "body": "V Lukové dolině pod horou Chopok strhly tři laviny šest lidí. Pět z nich se dokázalo vyhrabat samo. Jednoho zcela zasypaného Slováka našli záchranáři po třiceti minutách a během převozu do nemocnice ho museli kvůli zástavě oběhu oživovat. V oblasti platí kvůli vydatným srážkám třetí stupeň lavinového rizika.",
+      "whyItMatters": "Při návštěvě hor je nutné sledovat oficiální výstrahy, protože srážky mohou rychle vyvolat nebezpečné podmínky i v přístupných zónách.",
+      "sayIt": "V Nízkých Tatrách strhly tři laviny šest lidí a jednoho museli záchranáři oživovat.",
+      "recap": "Tři laviny v Nízkých Tatrách zasypaly šest lidí, jednoho záchranáři oživovali.",
+      "tease": "Jak dopadl zásah horské služby pod Chopkem?",
+      "publishedAt": "2027-01-01T16:47:43.000Z",
+      "firstSeenAt": "2027-01-01T19:43:23.742Z",
+      "verifiedAt": "2027-01-01T19:43:23.742Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/laviny-v-nizkych-tatrach-zasypaly-sest-lidi-jednoho-museli-zachranari-ozivovat-380892",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T16:47:43.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Lukové dolině pod horou Chopok spadly tři laviny.",
+          "status": "supported"
+        },
+        {
+          "text": "Laviny zasypaly celkem šest lidí, v každé dva.",
+          "status": "supported"
+        },
+        {
+          "text": "Pět lidí se zpod sněhu dostalo vlastními silami.",
+          "status": "supported"
+        },
+        {
+          "text": "Jednoho zcela zasypaného muže vyprostili záchranáři po půlhodině.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyproštěného muže záchranáři během převozu do nemocnice oživovali kvůli zástavě oběhu.",
+          "status": "supported"
+        },
+        {
+          "text": "V Nízkých Tatrách platil třetí stupeň lavinového nebezpečí kvůli srážkám.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-64ce20167a",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "politika",
+        "prezident",
+        "projev"
+      ],
+      "hook": "Opoziční politici hodnotili novoroční projev prezidenta Petra Pavla",
+      "body": "Zástupci opozice přijali novoroční projev hlavy státu převážně kladně a vyzdvihli jeho důraz na solidaritu. Někteří politici vyjádřili ochotu podpořit nutné a nepopulární kroky vlády, jiným v projevu chybělo výraznější zhodnocení mezinárodní situace nebo zmínka o míru. Odborníci označili vystoupení za solidní projev s důrazem na dlouhodobé priority.",
+      "whyItMatters": "Reakce politiků ukazují, jak různé strany vnímají aktuální výzvy a směřování státu.",
+      "sayIt": "Jak hodnotíš novoroční projev prezidenta ty?",
+      "recap": "Opozice kladně hodnotila projev prezidenta Pavla.",
+      "tease": "Podívej se na další politické reakce.",
+      "publishedAt": "2027-01-01T14:03:21.000Z",
+      "firstSeenAt": "2027-01-01T19:43:30.577Z",
+      "verifiedAt": "2027-01-01T19:43:30.577Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/opozicni-politici-kladne-hodnoti-pavlovy-apely-na-solidaritu-380884",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T14:03:21.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Opoziční politici hodnotí novoroční projev prezidenta Petra Pavla kladně.",
+          "status": "supported"
+        },
+        {
+          "text": "Politici vyzdvihli zejména jeho apely na solidaritu.",
+          "status": "supported"
+        },
+        {
+          "text": "Někteří politici vyjádřili ochotu podpořit nepopulární kroky.",
+          "status": "supported"
+        },
+        {
+          "text": "Karlu Havlíčkovi v projevu chybělo slovo mír.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "history-406ed977b2",
       "type": "text",
@@ -1707,6 +2034,56 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "science-e39ff4ee79",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "satelity",
+        "příroda",
+        "vesmír"
+      ],
+      "hook": "Satelity NASA zachytily na Zemi úkazy ve tvaru číslic",
+      "body": "V přírodě se objevují jevy připomínající čísla. Dva cyklóny v Indickém oceánu vytvořily tvar dvojky, kruhová struktura v Africe připomínala nulu a sníh v Severní Americe utvořil sedmičku.",
+      "whyItMatters": "Ukazuje to, jak satelity sledují planetu a jaké milníky satelitní mise v roce 2027 oslaví.",
+      "sayIt": "V přírodě se objevují tvary čísel, které fotí vesmírné satelity.",
+      "recap": "V přírodě lze najít úkazy ve tvaru čísel, které zachytily družice.",
+      "tease": "Chceš vědět víc o satelitech?",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T19:43:32.874Z",
+      "verifiedAt": "2027-01-01T19:43:32.874Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Satelity NASA zachytily na Zemi úkazy ve tvaru číslic.",
+          "status": "supported"
+        },
+        {
+          "text": "Dva cyklóny v Indickém oceánu vytvořily tvar dvojky.",
+          "status": "supported"
+        },
+        {
+          "text": "Kruhová struktura v Africe připomínala nulu.",
+          "status": "supported"
+        },
+        {
+          "text": "Sníh v Severní Americe utvořil sedmičku.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
