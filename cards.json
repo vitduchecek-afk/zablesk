@@ -1,8 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T22:51:45.470Z",
+  "generatedAt": "2027-01-01T03:37:45.729Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "science-7e364ede8f",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "Měsíc",
+        "vesmír"
+      ],
+      "hook": "Prezident Donald J. Trump podepsal NASA Authorization Act",
+      "body": "Prezident Donald J. Trump podepsal zákon o financování úřadu pro letectví a vesmír NASA na rok 2027. Norma podporuje návrat amerických astronautů na Měsíc, založení měsíční základny a lety k Marsu. Zákon také prodlužuje využívání Mezinárodní vesmírné stanice do roku 2032 a podporuje rozvoj vesmírného jaderného pohonu či experimentálních letadel.",
+      "whyItMatters": "Nový zákon udává směr a zajišťuje peníze pro americké vesmírné mise včetně návratu na Měsíc a využívání vesmírné stanice.",
+      "sayIt": "Americký vesmírný úřad získal nový zákon pro financování a směřování svých misí.",
+      "recap": "Zákon o NASA na rok 2027 podpoří lety na Měsíc a Mars.",
+      "publishedAt": "2027-01-01T03:02:03.000Z",
+      "firstSeenAt": "2027-01-01T03:37:10.857Z",
+      "verifiedAt": "2027-01-01T03:37:10.857Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T03:02:03.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Prezident Donald J. Trump podepsal zákon o financování NASA.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákon podporuje návrat astronautů na Měsíc a založení měsíční základny.",
+          "status": "supported"
+        },
+        {
+          "text": "Norma prodlužuje využívání Mezinárodní vesmírné stanice do roku 2032.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákon podporuje vývoj vesmírného jaderného pohonu a experimentálních letadel.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-9cb19dde07",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "ai",
+        "práce",
+        "ekonomika",
+        "historie"
+      ],
+      "hook": "Kniha What Do People Do All Day? ukazuje proměny práce",
+      "body": "Strach z toho, že umělá inteligence úplně zruší lidskou práci, vychází z neznalosti fungování reálného světa. Kniha What Do People Do All Day? ukazuje, že technologie sice proficie mění, ale lidská role a vzájemná důvěra v mnoha oblastech přetrvávají. Příkladem jsou lékaři, zubaři či realitní makléři, jejichž pozice přežily navzdory velkým technologickým změnám.",
+      "whyItMatters": "Ukazuje, že lidská práce nezmizí, protože ekonomické vztahy stojí na důvěře a reálných službách, nejen na čisté inteligenci.",
+      "sayIt": "Umělá inteligence nezničí veškerou práci, lidská role v ekonomice přetrvá.",
+      "recap": "Kniha What Do People Do All Day? vyvrací obavy z úplného zániku lidských pracovních míst.",
+      "tease": "Podívejte se, jak technologie mění svět profesí.",
+      "publishedAt": "2026-12-31T23:45:18.000Z",
+      "firstSeenAt": "2027-01-01T03:37:15.438Z",
+      "verifiedAt": "2027-01-01T03:37:15.438Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+          "tier": "general",
+          "publishedAt": "2026-12-31T23:45:18.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Obavy, že umělá inteligence zcela ukončí lidskou zaměstnanost, jsou přehnané.",
+          "status": "supported"
+        },
+        {
+          "text": "Kniha What Do People Do All Day? byla vydána v roce 1968.",
+          "status": "supported"
+        },
+        {
+          "text": "Profese jako zubaři, lékaři a realitní makléři přežily velké technologické změny.",
+          "status": "supported"
+        },
+        {
+          "text": "Role člověka v ekonomické transakci přesahuje pouhou inteligenci a odbornost.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-744f94567d",
       "type": "text",
@@ -1800,6 +1898,51 @@
       "lang": "cs"
     },
     {
+      "id": "ai-news-c6effd7a31",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "energetika",
+        "emise",
+        "datacentra"
+      ],
+      "hook": "Obří datacentra pro umělou inteligenci spouštějí hlad po energii",
+      "body": "Technologické firmy kvůli provozu náročných systémů umělé inteligence staví vlastní energetické zdroje a plynové elektrárny. Obrovská spotřeba elektřiny vede k růstu emisí, vyšším účtům za energie pro běžné domácnosti a obavám místních komunit, které proti rozvoji center bojují.",
+      "whyItMatters": "Rozmach umělé inteligence má přímý dopad na životní prostředí a peněženky obyvatel v USA.",
+      "sayIt": "Umělá inteligence spotřebovává tolik energie, že kvůli ní rostou účty za elektřinu běžným lidem.",
+      "recap": "Růst umělé inteligence zvyšuje spotřebu energie a emise.",
+      "tease": "Podívejte se, jak energetická krize mění pravidla hry.",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "firstSeenAt": "2027-01-01T03:37:23.132Z",
+      "verifiedAt": "2027-01-01T03:37:23.132Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "tier": "general",
+          "publishedAt": "2026-12-31T12:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Technologické firmy staví vlastní energetické zdroje kvůli umělé inteligenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Rostoucí spotřeba elektřiny zvyšuje emise a účty za energie pro domácnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Místní komunity a voliči v USA protestují proti výstavbě nových zařízení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "popculture-3e1e982800",
       "type": "text",
       "topic": "popculture",
@@ -2288,6 +2431,50 @@
       "lang": "cs"
     },
     {
+      "id": "ai-news-01594d8d16",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai-news",
+        "teorie informací",
+        "rozhodování"
+      ],
+      "hook": "Contextual Probability from Semantic Minimality zkoumá informace v rozhodování",
+      "body": "Nová vědecká práce analyzuje, jak požadavek na minimální význam omezuje pravděpodobnost v rozhodovacích systémech. Autoři propojují teorii informací s principem efektivního rozhodování a odvozují dvě nákladové funkce. Ty měří, kolik informací si systém musí uchovat. Zjištění pomáhají navrhovat systémy efektivně pracující s informacemi v různých situacích.",
+      "whyItMatters": "Pomáhá to lépe navrhovat systémy zpracovávající informace z více různých zdrojů.",
+      "sayIt": "Vědci popsali, jak systémy při rozhodování nakládají s informacemi.",
+      "recap": "Práce popisuje náklady na informace v rozhodovacích systémech.",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T03:37:25.354Z",
+      "verifiedAt": "2027-01-01T03:37:25.354Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.47203",
+          "tier": "general",
+          "publishedAt": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Práce Contextual Probability from Semantic Minimality zkoumá pravděpodobnost v rozhodovacích systémech.",
+          "status": "supported"
+        },
+        {
+          "text": "Autoři odvodili dvě nákladové funkce pro měření potřebných informací v klasické reprezentaci.",
+          "status": "supported"
+        },
+        {
+          "text": "Výsledky poskytují základ pro navrhování informačně efektivních systémů integrujících více kontextů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
       "id": "ai-news-a800c9458c",
       "type": "text",
       "topic": "ai-news",
@@ -2330,6 +2517,50 @@
         },
         {
           "text": "Efektivita a rychlost těchto výpočtů vyžaduje další zlepšení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-c45e795b89",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai",
+        "model",
+        "dory"
+      ],
+      "hook": "Jazykový model Dory2.0 se sám učí",
+      "body": "Nový hybridní model Dory2.0 využívá opakované průchody stejným blokem. S rostoucím počtem těchto opakování roste jeho přesnost, přičemž počet parametrů zůstává stejný. Výkonem se vyrovná modelům, které jsou výrazně větší, a navíc zkracuje délku odpovědí. Autoři také vydali váhy modelu ve třech formátech.",
+      "whyItMatters": "Dory2.0 ukazuje, že umělá inteligence může být chytřejší a efektivnější bez nutnosti zvětšovat svou velikost, což šetří výpočetní výkon.",
+      "sayIt": "Slyšels o Dory2.0? Je to umělá inteligence, která se učí sama tím, že opakovaně promýšlí odpověď.",
+      "recap": "Model Dory2.0 zlepšuje svou přesnost opakovanými průchody.",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T03:37:34.390Z",
+      "verifiedAt": "2027-01-01T03:37:34.390Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.CL",
+          "url": "https://arxiv.org/abs/2612.47240",
+          "tier": "general",
+          "publishedAt": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Dory2.0 je jazykový model, jehož přesnost roste s počtem opakování.",
+          "status": "supported"
+        },
+        {
+          "text": "Model má stejný počet parametrů a dosahuje výkonu srovnatelného s mnohem většími modely.",
+          "status": "supported"
+        },
+        {
+          "text": "Tvůrci uvolnili váhy modelu ve formátech BF16, NVFP4 a GGUF.",
           "status": "supported"
         }
       ],
@@ -5574,6 +5805,55 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-756dfa12d6",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "politika",
+        "zdraví",
+        "výzkum"
+      ],
+      "hook": "Výroky RFK Jr. o lécích prohloubily politické rozdělení",
+      "body": "Výzkumníci Bethany Albertson a Michael Shepherd zjistili, že vyjádření představitele administrativy RFK Jr. ohledně omezování antidepresiv zvětšila rozdíly v názorech mezi politickými stranami v USA. Přestože zhruba patnáct procent Američanů má s těmito léky osobní zkušenost nebo zná jejich uživatele, osobní zkušenost názory voličů nezměnila. Po připomenutí stanoviska politiků se postoje demokratů a republikánů ještě více vzdálily.",
+      "whyItMatters": "Ukazuje to, jak silně politika ovlivňuje vnímání ověřených medicínských témat bez ohledu na realitu.",
+      "sayIt": "Politické názory přebijí i vlastní zkušenost s léky.",
+      "recap": "Vyjádření politiků k antidepresivům prohlubují rozdělení voličů v USA.",
+      "tease": "Podívej se na další zajímavé souvislosti z vědy a techniky.",
+      "publishedAt": "2026-12-29T20:41:40.000Z",
+      "firstSeenAt": "2027-01-01T03:37:45.729Z",
+      "verifiedAt": "2027-01-01T03:37:45.729Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "tier": "general",
+          "publishedAt": "2026-12-29T20:41:40.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Výzkumníci Bethany Albertson a Michael Shepherd zkoumali vliv výroků RFK Jr. na názory na antidepresiva.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyjádření o omezování antidepresiv vedla k většímu rozdělení mezi demokraty a republikány.",
+          "status": "supported"
+        },
+        {
+          "text": "Osobní zkušenost s užíváním léků nezabránila tomuto politickému rozdělení.",
+          "status": "supported"
+        },
+        {
+          "text": "Antidepresiva v USA užívá zhruba patnáct procent populace.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.35,
       "lang": "cs"
     },
     {
