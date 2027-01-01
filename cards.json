@@ -1,8 +1,1142 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T12:11:40.917Z",
+  "generatedAt": "2027-01-01T13:02:41.444Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "history-406ed977b2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "letectví",
+        "usa"
+      ],
+      "hook": "St. Petersburg-Tampa Airboat Line zahájila pravidelné lety",
+      "body": "V roce 1914 zahájila provoz aerolinka St. Petersburg–Tampa Airboat Line na Floridě. Jednalo se o vůbec první pravidelnou leteckou linku v USA, která využívala letadlo s pevnými křídly. Spojovala města St. Petersburg a Tampa přes záliv dlouhý zhruba třicet sedm kilometrů a fungovala od ledna do května.",
+      "whyItMatters": "Ukazuje to úplné začátky pravidelné letecké dopravy pro lidi.",
+      "sayIt": "Věděli jste, že první pravidelná aerolinka v USA fungovala už v roce 1914?",
+      "recap": "První pravidelná letecká linka v USA fungovala na Floridě v roce 1914.",
+      "tease": "Chcete vědět, jaké bylo první letadlo na této lince?",
+      "publishedAt": "2027-01-01T13:02:41.444Z",
+      "firstSeenAt": "2027-01-01T13:02:41.444Z",
+      "verifiedAt": "2027-01-01T13:02:41.444Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "St. Petersburg-Tampa Airboat Line začala v roce 1914 jako první pravidelná aerolinka s pevnými křídly v USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Linka spojovala St. Petersburg a Tampu přes záliv o délce asi třicet sedm kilometrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Provoz aerolinky trval od ledna do května roku 1914.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e1437d4554",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "history",
+        "Sayfo",
+        "genocide"
+      ],
+      "hook": "Sayfo představovalo vyvražďování asyrských křesťanů",
+      "body": "Během první světové války proběhlo masové zabíjení a vyhnání asyrských křesťanů v jihovýchodní Anatolii a perské provincii Ázerbájdžán. Tuto akci provedly osmanské jednotky spolu s některými kurdskými kmeny. Události předcházelo stažení ruských vojsk ze severozápadního Íránu roku 1915, což umožnilo následný vpád osmanské armády.",
+      "whyItMatters": "Tato událost představuje temnou kapitolu pronásledování menšin během první světové války, která hluboce poznamenala asyrský národ.",
+      "sayIt": "Věděli jste, že Sayfo bylo masové zabíjení asyrských křesťanů za první světové války?",
+      "recap": "Sayfo bylo vyvražďování asyrských křesťanů osmanskými silami a kurdskými kmeny za první světové války.",
+      "tease": "Přečtěte si více o historii první světové války.",
+      "publishedAt": "2027-01-01T13:02:37.170Z",
+      "firstSeenAt": "2027-01-01T13:02:37.170Z",
+      "verifiedAt": "2027-01-01T13:02:37.170Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Sayfo",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1915 se Rusko stáhlo z okupace severozápadního Íránu.",
+          "status": "supported"
+        },
+        {
+          "text": "Stažení Ruska umožnilo osmanskou invazi a masakry asyrských a arménských obyvatel.",
+          "status": "supported"
+        },
+        {
+          "text": "Sayfo označuje masové zabíjení a deportace asyrských křesťanů.",
+          "status": "supported"
+        },
+        {
+          "text": "Akci prováděly osmanské síly a některé kurdské kmeny během první světové války.",
+          "status": "supported"
+        },
+        {
+          "text": "Události se odehrály v jihovýchodní Anatolii a perské provincii Ázerbájdžán.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-29e2cc7674",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "rozhlas",
+        "Irsko"
+      ],
+      "hook": "Stanice 2RN začala vysílat v Irsku",
+      "body": "První rozhlasová stanice v Irském svobodném státě s názvem 2RN zahájila provoz prvního ledna roku 1926. Provozoval ji irský poštovní úřad a mezi prvními mluvčími vystupovali Seamus Hughes a Sidney Gifford Czira. Provoz trval do roku 1933, kdy stanici nahradilo Radio Athlone.",
+      "whyItMatters": "Tato událost znamenala začátek rozhlasového vysílání v zemi.",
+      "sayIt": "Věděli jste, že první irská rozhlasová stanice začala vysílat v roce 1926?",
+      "recap": "Stanice 2RN zahájila vysílací provoz v Irsku roku 1926.",
+      "publishedAt": "2027-01-01T13:02:21.991Z",
+      "firstSeenAt": "2027-01-01T13:02:21.991Z",
+      "verifiedAt": "2027-01-01T13:02:21.991Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2RN",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Stanice 2RN byla první rozhlasovou stanicí v Irském svobodném státě.",
+          "status": "supported"
+        },
+        {
+          "text": "Vysílání začalo 1. ledna 1926.",
+          "status": "supported"
+        },
+        {
+          "text": "Provoz zajišťoval irský poštovní úřad.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi první mluvčí patřili Seamus Hughes a Sidney Gifford Czira.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1933 stanici nahradilo Radio Athlone.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-f702694a79",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Sovětský svaz",
+        "Stalin"
+      ],
+      "hook": "Boris Bazhanov utekl přes íránskou hranici",
+      "body": "V roce 1928 uprchl ze Sovětského svazu Boris Bazhanov, který pracoval jako osobní tajemník sovětského vůdce Josifa Stalina. Stalin stál v čele Sovětského svazu od konce dvacátých let dvacátého století až do své smrti v roce 1953.",
+      "whyItMatters": "Útěk blízkého spolupracovníka ukazuje na napjatou atmosféru uvnitř tehdejšího sovětského vedení.",
+      "sayIt": "Osobní tajemník Josifa Stalina utekl ze Sovětského svazu přes íránskou hranici.",
+      "recap": "Tajemník sovětského vůdce emigroval v roce 1928.",
+      "tease": "Co vedlo k tomuto riskantnímu kroku?",
+      "publishedAt": "2027-01-01T13:02:08.314Z",
+      "firstSeenAt": "2027-01-01T13:02:08.314Z",
+      "verifiedAt": "2027-01-01T13:02:08.314Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1928 překročil íránskou hranici Boris Bazhanov a utekl ze Sovětského svazu.",
+          "status": "supported"
+        },
+        {
+          "text": "Boris Bazhanov byl osobním tajemníkem Josifa Stalina.",
+          "status": "supported"
+        },
+        {
+          "text": "Josif Stalin vedl Sovětský svaz od konce dvacátých let do roku 1953.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-2bc5bf9929",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "doprava",
+        "britanie"
+      ],
+      "hook": "British Railways vznikly v roce 1948",
+      "body": "Státní podnik British Railways převzal provoz vlaků ve Velké Británii v roce 1948 po znárodnění čtyř velkých železničních společností. Od roku 1965 organizace užívala značku British Rail. Fungovala až do devadesátých let, kdy proběhla její privatizace, a v roce 1997 byla zcela zrušena.",
+      "whyItMatters": "Tato společnost po desetiletí řídila celou britskou železniční dopravu.",
+      "sayIt": "Věděli jste, že britské železnice byly státní od roku 1948?",
+      "recap": "Státní dráhy British Rail fungovaly v Británii od roku 1948 do konce tisíciletí.",
+      "publishedAt": "2027-01-01T13:01:56.267Z",
+      "firstSeenAt": "2027-01-01T13:01:56.267Z",
+      "verifiedAt": "2027-01-01T13:01:56.267Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/British_Rail",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "British Railways vznikly v roce 1948 po znárodnění čtyř velkých společností.",
+          "status": "supported"
+        },
+        {
+          "text": "Podnik používal název British Rail po roce 1965.",
+          "status": "supported"
+        },
+        {
+          "text": "Organizace byla privatizována v devadesátých letech a zanikla v roce 1997.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.27,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-922e2cef05",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Thajsko",
+        "historie",
+        "zákon"
+      ],
+      "hook": "Thajský trestní zákoník zpřísnil urážky panovníka",
+      "body": "Novela thajského trestního zákoníku začala roku 1957 považovat urážku panovníka za zločin proti státní bezpečnosti. Thajsko tak jako jediná konstituční monarchie světa své zákony na ochranu panovníka po druhé světové válce posílilo namísto jejich zjemnění.",
+      "whyItMatters": "Ukazuje to unikátní vývoj thajského právního systému v oblasti ochrany hlavy státu.",
+      "sayIt": "Věděl jsi, že Thajsko po válce své zákony na ochranu panovníka ještě přitvrdilo?",
+      "recap": "Thajský zákon z roku 1957 zařadil urážku panovníka mezi zločiny proti státu.",
+      "tease": "Jaké další tresty hrozí v Thajsku za urážku královské rodiny?",
+      "publishedAt": "2027-01-01T13:01:52.796Z",
+      "firstSeenAt": "2027-01-01T13:01:52.796Z",
+      "verifiedAt": "2027-01-01T13:01:52.796Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1957 vstoupil v platnost novelizovaný thajský trestní zákoník.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákon posílil postih za urážku panovníka a zařadil ji mezi zločiny proti státní bezpečnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Thajsko je jedinou konstituční monarhií světa, která po druhé světové válce tyto zákony zpřísnila.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-4e35c9409f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "zločin",
+        "velká británie"
+      ],
+      "hook": "Mohamed Ismail spáchal střelbu v hospodě East House",
+      "body": "Na Nový rok 1960 došlo k útoku v hospodě v anglickém Sheffieldu. Útočník usmrtil tři lidi a další dva zranil. Pachatel pocházel z Britského Somálska a střelbu provedl proto, že chtěl dosáhnout zatčení a následného trestu smrti, protože sebevraždu odmítal kvůli svému náboženství.",
+      "whyItMatters": "Případ ukazuje extrémní situaci, kdy strach z náboženského tabu o sebevraždě vedl člověka k plánovanému násilí na nevinných lidech kvůli získání trestu smrti.",
+      "sayIt": "Střelba v Sheffieldu nebyla běžným zločinem, útočník si tak chtěl vynutit trest smrti.",
+      "recap": "Útočník v sheffieldu zabíjel, aby ho soud odsoudil k trestu smrti.",
+      "publishedAt": "2027-01-01T13:01:43.203Z",
+      "firstSeenAt": "2027-01-01T13:01:43.203Z",
+      "verifiedAt": "2027-01-01T13:01:43.203Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/East_House_mass_shooting",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mohamed Ismail spáchal střelbu v hospodě East House.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok se stal na Nový rok 1960 v anglickém Sheffieldu.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočník usmrtil tři lidi a dva další zranil.",
+          "status": "supported"
+        },
+        {
+          "text": "Pachatel chtěl spáchat sebevraždu, ale bránilo mu v tom náboženství.",
+          "status": "supported"
+        },
+        {
+          "text": "Střílel proto, aby ho zatkli a britský soud ho odsoudil k trestu smrti.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-fd1a6eabb6",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Afghánistán",
+        "historie",
+        "politika"
+      ],
+      "hook": "Lidová demokratická strana Afghánistánu vznikla roku 1965",
+      "body": "Politická strana s marxisticko-leninskou orientací vznikla v lednu 1965 a později pomohla přeměnit zemi v republiku. Od června 1990 nesla název Vlastenecká strana. Po většinu doby se v ní objevovaly dvě hlavní skupiny, a sice radikální frakce Chalq a mírnější frakce Parcham. Ještě před plným zlegalizováním získali kandidáti této strany křesla v parlamentních volbách.",
+      "whyItMatters": "Tato politická organizace zásadně ovlivnila směřování státu a jeho přeměnu v republiku.",
+      "sayIt": "Lidová demokratická strana Afghánistánu se rozštěpila na dvě soupeřící frakce.",
+      "recap": "Vznik marxistické strany roku 1965 ovlivnil směřování Afghánistánu.",
+      "tease": "Zjistěte více o rozštěpení této politické síly.",
+      "publishedAt": "2027-01-01T13:01:38.197Z",
+      "firstSeenAt": "2027-01-01T13:01:38.197Z",
+      "verifiedAt": "2027-01-01T13:01:38.197Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Lidová demokratická strana Afghánistánu byla založena 1. ledna 1965.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana měla marxisticko-leninskou orientaci.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana pomohla Afghánistánu stát se republikou.",
+          "status": "supported"
+        },
+        {
+          "text": "Od června 1990 se strana jmenovala Vlastenecká strana.",
+          "status": "supported"
+        },
+        {
+          "text": "Organizace se dělila na radikální frakci Chalq a mírnou frakci Parcham.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ac422df561",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "letectví",
+        "historie",
+        "nehoda"
+      ],
+      "hook": "Air India Flight 855 se zřítil do moře",
+      "body": "Na Nový rok 1978 spadl letoun Boeing 747 do Arabského moře krátce po startu z Bombaje. Neštěstí nepřežilo všech dvě stě třináct lidí na palubě. Vyšetřování ukázalo, že hlavní příčinou byla pravděpodobně ztráta prostorové orientace kapitána po selhání přístroje.",
+      "whyItMatters": "Šlo o nejhorší leteckou katastrofu na Nový rok v historii a tehdy i nejtragičtější nehodu indických aerolinek.",
+      "sayIt": "Pilot ztratil po selhání přístroje orientaci a letadlo spadlo do moře.",
+      "recap": "Tragická nehoda letu Air India 855 si vyžádala dvě stě třináct obětí.",
+      "tease": "Přečtěte si o dalších historických událostech v aplikaci Záblesk.",
+      "publishedAt": "2027-01-01T13:01:29.549Z",
+      "firstSeenAt": "2027-01-01T13:01:29.549Z",
+      "verifiedAt": "2027-01-01T13:01:29.549Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Air_India_Flight_855",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Air India Flight 855 se zřítil do Arabského moře na Nový rok 1978.",
+          "status": "supported"
+        },
+        {
+          "text": "Při neštěstí zemřelo všech dvě stě třináct lidí na palubě.",
+          "status": "supported"
+        },
+        {
+          "text": "Příčinou byla pravděpodobně ztráta prostorové orientace kapitána po selhání přístroje.",
+          "status": "supported"
+        },
+        {
+          "text": "Šlo o nejhorší novoroční leteckou katastrofu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e675842aac",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "politika",
+        "historie",
+        "Mexiko"
+      ],
+      "hook": "Armáda Zapatovců zahájila ozbrojený konflikt v Chiapasu",
+      "body": "V roce dvanáctistého dvaadevadesátého čtvrtého roku spustili zapatističtí povstalci dvanáctidenní boj v mexickém státě Chiapas. Tento levicový politický směr sdružuje různé proudy jako anarchismus, socialismus nebo komunismus. Často usilují o společnost bez tříd a státu a vystupují proti kapitalismu.",
+      "whyItMatters": "Ukazuje to, jaké myšlenky a cíle tyto radikální levicové směry prosazují.",
+      "sayIt": "Radikální levice usiluje o společnost bez tříd a státu.",
+      "recap": "Zapatisté bojovali v Mexiku a prosazují antikapitalismus.",
+      "tease": "Chceš vědět víc o politických směrech?",
+      "publishedAt": "2027-01-01T13:01:09.802Z",
+      "firstSeenAt": "2027-01-01T13:01:09.802Z",
+      "verifiedAt": "2027-01-01T13:01:09.802Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Far-left_politics",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Zapatistická armáda národního osvobození zahájila dvanáctidenní ozbrojený konflikt v mexickém státě Chiapas.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento politický směr zahrnuje anarchismus, socialismus, marxismus a komunismus.",
+          "status": "supported"
+        },
+        {
+          "text": "Většina těchto skupin usiluje o beztřídní nebo bezstátní společnost a bojuje proti kapitalismu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-a35f88df92",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "obchod",
+        "historie",
+        "ekonomika"
+      ],
+      "hook": "Vznikla Světová obchodní organizace",
+      "body": "Světová obchodní organizace začala fungovat prvního ledna roku devadesát pět. Tato mezinárodní instituce dohlíží na světový obchod a nahradila dřívější dohodu o clech a obchodu z roku čtyřicet osm. Sídlo má v Ženevě a sdružuje obrovské množství členů, kteří tvoří naprostou většinu globální ekonomiky.",
+      "whyItMatters": "Organizacje reguluje globální obchod pokrývající téměř celý svět.",
+      "sayIt": "Věděli jste, že největší ekonomická organizace světa vznikla v polovině devadesátých let?",
+      "recap": "Světová obchodní organizace nahradila starší dohodu roku 1995.",
+      "tease": "Chcete vědět, kde sídlí?",
+      "publishedAt": "2027-01-01T13:00:59.921Z",
+      "firstSeenAt": "2027-01-01T13:00:59.921Z",
+      "verifiedAt": "2027-01-01T13:00:59.921Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Světová obchodní organizace začala fungovat 1. ledna 1995.",
+          "status": "supported"
+        },
+        {
+          "text": "Tato organizace nahradila dřívější dohodu o clech a obchodu z roku 1948.",
+          "status": "supported"
+        },
+        {
+          "text": "Sídlí v Ženevě ve Švýcarsku.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.27,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-dd022da348",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "fyzika",
+        "věda",
+        "Juan Maldacena",
+        "vesmír"
+      ],
+      "hook": "Juan Maldacena roku 1998 publikoval teorii AdS/CFT",
+      "body": "Argentinský fyzik Juan Maldacena představil přelomovou studii propojující teorii strun a kvantovou gravitaci. Jeho práce o takzvané AdS/CFT korespondenci využívá princip holografie k popisu vesmíru. Dnes působí jako profesor na prestižním institutu v Princetonu a odborníci ho považují za nejvýznamnějšího teoretického fyzika své generace.",
+      "whyItMatters": "Jeho objev zásadně ovlivnil naše chápání základních zákonů vesmíru a propojení různých fyzikálních teorií.",
+      "sayIt": "Maldacenův objev nám pomáhá lépe pochopit, jak funguje gravitace na kvantové úrovni.",
+      "recap": "Juan Maldacena v roce 1998 propojil teorii strun a kvantovou gravitaci skrze princip holografie.",
+      "publishedAt": "2027-01-01T13:00:53.323Z",
+      "firstSeenAt": "2027-01-01T13:00:53.323Z",
+      "verifiedAt": "2027-01-01T13:00:53.323Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Juan_Maldacena",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Juan Maldacena v roce 1998 publikoval studii o AdS/CFT korespondenci.",
+          "status": "supported"
+        },
+        {
+          "text": "Tato teorie propojuje teorii strun a kvantovou gravitaci.",
+          "status": "supported"
+        },
+        {
+          "text": "Maldacena je profesorem na institutu v Princetonu.",
+          "status": "supported"
+        },
+        {
+          "text": "Teorie využívá princip holografie.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-9da1313585",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vzsn",
+        "zdravotnictvi",
+        "historie"
+      ],
+      "hook": "Jeanna Giese přežila vzteklinu bez očkování",
+      "body": "Americká teenagerka Jeanna Giese byla v roce 2004 pokousána netopýrem. O měsíc později se u ní objevily příznaky a lékaři jí diagnostikovali vzteklinu. Lékaři v nemocnici v USA použili pokusnou léčbu. Uvedli ji do umělého spánku, aby její tělo vytvořilo protilátky. Po týdnu se probudila a v roce 2005 byla propuštěna domů.",
+      "whyItMatters": "Ukázalo se, že vzteklinu lze v určitých případech vyléčit i bez použití vakcíny.",
+      "sayIt": "Pacientka Jeanna Giese se stala prvním člověkem, který přežil vzteklinu bez očkování díky umělému spánku.",
+      "recap": "První člověk, který přežil vzteklinu bez vakcíny.",
+      "tease": "Jak přesně zabralo netradiční uspaní pacienta?",
+      "publishedAt": "2027-01-01T13:00:34.483Z",
+      "firstSeenAt": "2027-01-01T13:00:34.483Z",
+      "verifiedAt": "2027-01-01T13:00:34.483Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Jeanna_Giese",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Jeanna Giese byla v roce 2004 pokousána netopýrem.",
+          "status": "supported"
+        },
+        {
+          "text": "Lékaři jí diagnostikovali vzteklinu a použili pokusnou léčbu umělým spánkem.",
+          "status": "supported"
+        },
+        {
+          "text": "Stala se prvním známým člověkem, který přežil vzteklinu bez očkování.",
+          "status": "supported"
+        },
+        {
+          "text": "Z nemocnice byla propuštěna v roce 2005.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-18f0309310",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Pákistán",
+        "historie",
+        "terorismus",
+        "2010"
+      ],
+      "hook": "Sebevražedný útočník zabil 105 diváků při volejbalovém zápase",
+      "body": "Prvního ledna 2010 došlo v pákistánské vesnici Šáh Hasan Chel k tragickému útoku. Během sledování volejbalového utkání najel útočník do davu lidí svým vozidlem naloženým výbušninami. Následná exploze si vyžádala nejméně 105 obětí a více než stovku zraněných, z nichž mnozí utrpěli vážná zranění.",
+      "whyItMatters": "Tento útok představuje jeden z nejtragičtějších incidentů v regionu, který zasáhl civilní obyvatelstvo při běžné volnočasové aktivitě.",
+      "sayIt": "Při volejbalovém zápase v Pákistánu v roce 2010 zemřelo přes sto lidí po útoku autem s výbušninami.",
+      "recap": "Útok v Lakki Marwat v roce 2010 zabil 105 lidí při sledování volejbalového zápasu.",
+      "tease": "Jaké byly následky tohoto tragického útoku?",
+      "publishedAt": "2027-01-01T13:00:26.146Z",
+      "firstSeenAt": "2027-01-01T13:00:26.146Z",
+      "verifiedAt": "2027-01-01T13:00:26.146Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2010_Lakki_Marwat_suicide_bombing",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sebevražedný útočník zabil 105 lidí při volejbalovém zápase v Pákistánu.",
+          "status": "supported"
+        },
+        {
+          "text": "K útoku došlo 1. ledna 2010 ve vesnici Šáh Hasan Chel.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočník použil vozidlo naplněné výbušninami.",
+          "status": "supported"
+        },
+        {
+          "text": "Při explozi bylo zraněno více než 100 osob.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-e2d4f1f16f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Egypt",
+        "historie",
+        "útok",
+        "Alexandrie"
+      ],
+      "hook": "Atentát na kostel v Alexandrii usmrtil lidi",
+      "body": "Při útoku sebevražedného útočníka u koptovaného křesťanského chrámu v egyptské Alexandrii zemřelo dvacet tři lidí a dalších devadesát sedm utrpělo zranění. Událost se stala prvního ledna roku 2011 po novoroční bohoslužbě, když věřící vycházeli ven. Šlo o nejkrvavější útok proti egyptským koptům za deset let.",
+      "whyItMatters": "Tato událost představovala nejzávažnější násilný čin proti koptské menšině v Egyptě za celé desetiletí.",
+      "sayIt": "Výbuch u kostela v Egyptě si vyžádal desítky lidských životů.",
+      "recap": "Útok na křesťanský chrám v Egyptě roku 2011 zabil dvacet tři lidí.",
+      "tease": "Jaké měly útoky další dopady?",
+      "publishedAt": "2027-01-01T13:00:12.689Z",
+      "firstSeenAt": "2027-01-01T13:00:12.689Z",
+      "verifiedAt": "2027-01-01T13:00:12.689Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2011_Alexandria_bombing",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sebevražedný útok se odehrál u kostela v Alexandrii v Egyptě.",
+          "status": "supported"
+        },
+        {
+          "text": "Útok proběhl prvního ledna 2011 po novoroční bohoslužbě.",
+          "status": "supported"
+        },
+        {
+          "text": "Zemřelo dvacet tři lidí a devadesát sedm bylo zraněno.",
+          "status": "supported"
+        },
+        {
+          "text": "Šlo o nejsmrtelnější násilí proti egyptským koptům za deset let.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.27,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-dd26e49679",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Istanbul",
+        "útok",
+        "soud"
+      ],
+      "hook": "Útok v klubu Reina si vyžádal desítky obětí",
+      "body": "Při oslavách nového roku v istanbulském podniku došlo k masové střelbě. Útočník usmrtil desítky lidí a desítky dalších zranil. K činu se přihlásila tato organizace. Pachatel byl později dopaden v tomto tureckém městě a stanul před soudem spolu s desítkami dalších obviněných osob.",
+      "whyItMatters": "Tato tragická událost hluboce poznamenala bezpečnostní situaci během svátků a vedla k rozsádnému soudnímu procesu.",
+      "sayIt": "Během novoročních oslav zemřelo v Istanbulu mnoho nevinných lidí.",
+      "recap": "Útok v Istanbulu zabil 39 lidí, útočník byl zatčen.",
+      "tease": "Chcete vědět více o průběhu soudu?",
+      "publishedAt": "2027-01-01T13:00:05.708Z",
+      "firstSeenAt": "2027-01-01T13:00:05.708Z",
+      "verifiedAt": "2027-01-01T13:00:05.708Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Při útoku v klubu Reina v Istanbulu zemřelo 39 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Útočník zranil 79 dalších osob.",
+          "status": "supported"
+        },
+        {
+          "text": "K činu se přihlásil Islámský stát.",
+          "status": "supported"
+        },
+        {
+          "text": "Pachatel byl zatčen v Istanbulu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-f053f720e1",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "NASA",
+        "vesmír",
+        "historie"
+      ],
+      "hook": "Sonda New Horizons proletěla kolem tělesa Arrokoth",
+      "body": "Americká vládní agentura pro letectví a vesmír řídí civilní vesmírný program a výzkum od roku 1958. Vznikla během vesmírného závodu jako náhrada za dřívější poradní výbor a má desítku středisek ve Spojených státech. Stála za mnoha programy včetně letů na Měsíc nebo mezinárodní stanice.",
+      "whyItMatters": "Vesmírná agentura utváří výzkum vesmíru a letectví již po celá desetiletí.",
+      "sayIt": "Vesmírná agentura NASA vede americký civilní výzkum vesmíru od roku 1958.",
+      "recap": "NASA vede americký vesmírný program od roku 1958.",
+      "tease": "Chcete vědět více o dalších misích?",
+      "publishedAt": "2027-01-01T13:00:03.048Z",
+      "firstSeenAt": "2027-01-01T13:00:03.048Z",
+      "verifiedAt": "2027-01-01T13:00:03.048Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/NASA",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sonda New Horizons proletěla kolem tělesa Arrokoth v roce 2019.",
+          "status": "supported"
+        },
+        {
+          "text": "NASA je nezávislá vládní agentura Spojených států.",
+          "status": "supported"
+        },
+        {
+          "text": "Agentura vznikla v roce 1958.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-ecdfe314f6",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "království",
+        "Navarra"
+      ],
+      "hook": "Navarrský král Karel II. uhořel roku 1387",
+      "body": "Navarrské království, dříve známé jako Pamplonské království, vzniklo roku 824. Tehdy vůdce Íñigo Arista získal královský titul a ukončil nadvládu Franské říše. Prvním panovníkem užívajícím titul navarrského krále se roku 1162 stal Sancho VI. Většina někdejšího území dnes leží ve Španělsku a menší část patří Francii.",
+      "whyItMatters": "Ukazuje to proměny historických území a osudy panovníků v Evropě.",
+      "sayIt": "Věděl jsi, že Navarrské království vzniklo roku 824?",
+      "recap": "Království vzniklo v roce 824 a dnes leží ve Španělsku a Francii.",
+      "tease": "Podívej se na další historické milníky.",
+      "publishedAt": "2027-01-01T12:59:52.389Z",
+      "firstSeenAt": "2027-01-01T12:59:52.389Z",
+      "verifiedAt": "2027-01-01T12:59:52.389Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Navarrsk%C3%A9_kr%C3%A1lovstv%C3%AD",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Navarrský král Karel II. uhořel roku 1387.",
+          "status": "supported"
+        },
+        {
+          "text": "Navarrské království vzniklo roku 824.",
+          "status": "supported"
+        },
+        {
+          "text": "Většina území je dnes součástí Španělska a část patří Francii.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-f8c8dadaaf",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Chorvatsko",
+        "historie",
+        "Habsburkové"
+      ],
+      "hook": "Ferdinand Habsburský byl v Cetinu zvolen chorvatským králem",
+      "body": "Roku 1527 proběhlo na Cetinském hradě shromáždění chorvatského parlamentu. Tato volba reagovala na úmrtí Ludvíka II. a s ním spojenou krizi v sousedním Uherském království. Výsledkem bylo připojení Chorvatska k habsburské říši. Dokument stvrdilo svými pečeťmi šest šlechticů.",
+      "whyItMatters": "Tato událost vedla k začlenění Chorvatska do habsburského panství.",
+      "sayIt": "V roce 1527 si Chorvati zvolili za krále Ferdinanda Habsburského.",
+      "recap": "Chorvatsko se roku 1527 po volbě v Cetinu připojilo k Habsburkům.",
+      "publishedAt": "2027-01-01T12:59:45.044Z",
+      "firstSeenAt": "2027-01-01T12:59:45.044Z",
+      "verifiedAt": "2027-01-01T12:59:45.044Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Volba_v_Cetinu_1527",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roku 1527 byl Ferdinand Habsburský zvolen chorvatským králem.",
+          "status": "supported"
+        },
+        {
+          "text": "Volba se uskutečnila na Cetinském hradě.",
+          "status": "supported"
+        },
+        {
+          "text": "Událost následovala po smrti Ludvíka II. a krizi v Uherském království.",
+          "status": "supported"
+        },
+        {
+          "text": "Chorvatské království se v důsledku volby připojilo k habsburské monarchii.",
+          "status": "supported"
+        },
+        {
+          "text": "Listinu potvrdilo pečeťmi šest chorvatských šlechticů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c2e4a9122a",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Charta 77",
+        "historie",
+        "lidská práva"
+      ],
+      "hook": "V roce 1977 vznikla občanská iniciativa Charta 77",
+      "body": "Tento neformální spolek upozorňoval na porušování lidských i občanských práv tehdejším režimem. Československo se přitom zavázalo tato práva dodržovat při podpisu dohody v Helsinkách. Dokument dostal název podle data vydání z prvního ledna 1977. Hnutí fungovalo do roku 1992 a během let k němu připojilo tisíce lidí.",
+      "whyItMatters": "Upozornění na odvahu lidí, kteří se v totalitním režimu postavili za dodržování lidských práv.",
+      "sayIt": "Věděl jsi, že Charta 77 kritizovala mocné za nedodržování svobod?",
+      "recap": "Charta 77 kritizovala komunistický režim za porušování lidských práv.",
+      "publishedAt": "2027-01-01T12:59:33.238Z",
+      "firstSeenAt": "2027-01-01T12:59:33.238Z",
+      "verifiedAt": "2027-01-01T12:59:33.238Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Charta_77",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1977 byla sepsána Charta 77.",
+          "status": "supported"
+        },
+        {
+          "text": "Charta 77 byla neformální československá občanská iniciativa.",
+          "status": "supported"
+        },
+        {
+          "text": "Iniciativa kritizovala politickou a státní moc za nedodržování lidských a občanských práv.",
+          "status": "supported"
+        },
+        {
+          "text": "Iniciativa působila v letech 1977 až 1992.",
+          "status": "supported"
+        },
+        {
+          "text": "Do ledna 1990 se k dokumentu přihlásilo 1 898 signatářů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "popculture-e1ff979aa4",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "paliva",
+        "nafta",
+        "benzin",
+        "ceny"
+      ],
+      "hook": "Část českých pump zdražila naftu po konci regulace",
+      "body": "Některé čerpací stanice v Česku po skončení cenové regulace zvýšily cenu nafty zhruba o dvě koruny. To odpovídá nárůstu spotřební daně po konci vládní úlevy. Ceny benzinu se mezitím měnily minimálně, na některých místech se posunuly jen o haléře, jinde zůstaly zcela bez změn.",
+      "whyItMatters": "Konec vládních opatření proti drahým palivům se na českých čerpacích stanicích projevil hlavně u nafty, která v průměru zdražila kvůli návratu původní spotřební daně.",
+      "sayIt": "Po konci regulace ceny nafty na některých pumpách skokově vzrostly.",
+      "recap": "Nafta v Česku po konci regulace u části pump zdražila.",
+      "tease": "Podívejte se, jak se po Novém roce vyvíjely ceny paliv v regionech.",
+      "publishedAt": "2027-01-01T12:26:54.000Z",
+      "firstSeenAt": "2027-01-01T12:58:33.959Z",
+      "verifiedAt": "2027-01-01T12:58:33.959Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/u-casti-cerpacich-stanic-po-konci-regulace-zdrazila-nafta-odpovida-to-dani-380883",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T12:26:54.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Některé čerpací stanice v Česku zdražily po ukončení cenové regulace naftu zhruba o dvě koruny.",
+          "status": "supported"
+        },
+        {
+          "text": "Zvyšování cen odpovídá zvýšení spotřební daně po konci vládní úlevy.",
+          "status": "supported"
+        },
+        {
+          "text": "Ceny benzinu se oproti předchozímu dni změnily jen minimálně.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-5085c48145",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "robotika",
+        "umele-inteligence",
+        "amazon",
+        "drony"
+      ],
+      "hook": "Roboti a drony ovládli sklady i bojiště",
+      "body": "Autonomní stroje s umělou inteligencí loni masivně pronikly do logistiky, průmyslu i válečných konfliktů. Společnosti jako Amazon nasadily přes milion robotů k třídění balíků. Humanoidní stroje na sebe strhávají velkou pozornost, ale narážejí na technologické limity, výdrž baterie a bezpečnostní pravidla.",
+      "whyItMatters": "Rozmach autonomních strojů mění způsob práce ve skladech i podobu moderních vojenských operací.",
+      "sayIt": "Roboti už dnes pomáhají v logistice, ale lidský dohled stále potřebují.",
+      "recap": "Využití inteligentních strojů v praxi roste navzdory technickým a bezpečnostním překážkám.",
+      "tease": "Podívejte se na přehled klíčových trendů v oblasti robotiky pro tento rok.",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "firstSeenAt": "2027-01-01T12:58:54.217Z",
+      "verifiedAt": "2027-01-01T12:58:54.217Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T12:00:59.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Roboti a drony zažily v roce 2026 masivní nasazení v práci i ve válce.",
+          "status": "supported"
+        },
+        {
+          "text": "Amazon využívá přes milion robotů k podpoře balíkové logistiky.",
+          "status": "supported"
+        },
+        {
+          "text": "Humanoidní roboti čelí omezením v podobě kapacity baterie, výpočetního výkonu a bezpečnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Válečné konflikty na Ukrajině a v oblasti Hormuzského průlivu urychlily nasazení dronů a robotů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-3ab2b1f991",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "prezident",
+        "novoroční projev",
+        "Petr Pavel"
+      ],
+      "hook": "Prezident Petr Pavel přednesl čtvrtý novoroční projev",
+      "body": "Prezident Petr Pavel hovořil ve svém novoročním projevu o nutnosti reforem, odpovědného rozpočtu a vyšších výdajů na bezpečnost. Uvedl, že stát si musí dnešní spotřebu platit sám ze svých příjmů a nezatěžovat děti. Ocenil také loňské úspěchy českých sportovců, umělců a vědců.",
+      "whyItMatters": "Novoroční projev hlavy státu nastoluje témata, o nichž bude společnost vést debatu o budoucnosti země.",
+      "sayIt": "Dnešní spotřebu si musíme zaplatit sami z našich příjmů.",
+      "recap": "Prezident Pavel vyzval v novoročním projevu k odpovědnému rozpočtu.",
+      "tease": "Přečtěte si, co dalšího zaznělo.",
+      "publishedAt": "2027-01-01T11:58:24.000Z",
+      "firstSeenAt": "2027-01-01T12:58:39.719Z",
+      "verifiedAt": "2027-01-01T12:58:39.719Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/novorocni-projev-prezidenta-petra-pavla-380882",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T11:58:24.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Prezident Petr Pavel přednesl čtvrtý novoroční projev.",
+          "status": "supported"
+        },
+        {
+          "text": "Pavel vyzval k reformám, odpovědnému rozpočtu a vyšším výdajům na bezpečnost.",
+          "status": "supported"
+        },
+        {
+          "text": "Stát si musí dnešní spotřebu zaplatit ze svých příjmů a neočekávat to od dětí.",
+          "status": "supported"
+        },
+        {
+          "text": "Prezident ocenil úspěchy českých sportovců, umělců a vědců.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-d54976d5af",
       "type": "text",
@@ -95,6 +1229,55 @@
       "lang": "cs"
     },
     {
+      "id": "tech-5149b68ba3",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "bezpečnost",
+        "hračky",
+        "software"
+      ],
+      "hook": "Dětský telefon Kids Toys Smartphone obsahuje skrytý program",
+      "body": "Dětský telefon v dinosauřím obalu má v softwaru skrytý kód, který dokáže odesílat identifikační číslo SIM karty na server a posílat textové zprávy. Program čeká dvacet dní zapnutí a poté se hlásí každých deset hodin. Telefon však nemá slot pro SIM kartu ani anténu, takže k síti se připojit nedokáže.",
+      "whyItMatters": "Skrytý kód v dětské hračce ukazuje, že software starších zařízení se často kopíruje do nových produktů bez ohledu na to, zda hardware dané funkce vůbec podporuje.",
+      "sayIt": "Dětský telefon má v sobě skrytý program na odesílání dat, ale chybí mu slot na SIM kartu.",
+      "recap": "Dětská hračka obsahuje skrytý kód, který se bez SIM karty nedokáže připojit.",
+      "tease": "Přečtěte si, jak se podařilo vytáhnout firmware z dětské hračky.",
+      "publishedAt": "2027-01-01T08:13:18.000Z",
+      "firstSeenAt": "2027-01-01T12:59:00.749Z",
+      "verifiedAt": "2027-01-01T12:59:00.749Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+          "tier": "general",
+          "publishedAt": "2027-01-01T08:13:18.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Dětský telefon Kids Toys Smartphone obsahuje skrytý program.",
+          "status": "supported"
+        },
+        {
+          "text": "Program dokáže odesílat identifikační číslo SIM karty na server a posílat textové zprávy.",
+          "status": "supported"
+        },
+        {
+          "text": "Program čeká dvacet dní celkového zapnutí a poté se hlásí každých deset hodin.",
+          "status": "supported"
+        },
+        {
+          "text": "Telefon nemá slot pro SIM kartu ani anténu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "popculture-50445a03f2",
       "type": "text",
       "topic": "popculture",
@@ -145,6 +1328,53 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-32cc0a7aa8",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Codex",
+        "GitHub",
+        "bezpečnost",
+        "soukromí",
+        "analytika"
+      ],
+      "hook": "Codex Desktop odesílá analýzám surová data i při vypnutí",
+      "body": "Aplikace Codex Desktop posílá detailní data o změnách v kódu na servery i v případě, že uživatel v nastavení zakáže odesílání statistik a trénování modelu. Testy ukázaly, že se odesílají celé obsahy souborů, a to včetně citlivých údajů, jako jsou falešná hesla nebo přístupové klíče. K odesílání dochází dokonce i tehdy, když systémové hlášení potvrzuje, že jsou statistiky vypnuté.",
+      "whyItMatters": "Programátoři nemají jistotu, že vypnutí statistik v aplikaci skutečně zastaví odesílání jejich soukromého kódu a citlivých údajů.",
+      "sayIt": "Vypnuté statistiky v Codexu nezabrání odesílání surového kódu na server.",
+      "recap": "Codex Desktop odesílá surový kód na server i při vypnutých statistikách.",
+      "tease": "Podívej se na další bezpečnostní rizika vývojářských nástrojů.",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "firstSeenAt": "2027-01-01T12:59:14.078Z",
+      "verifiedAt": "2027-01-01T12:59:14.078Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "tier": "general",
+          "publishedAt": "2027-01-01T07:21:10.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Codex Desktop posílá data o změnách v kódu na servery i při zakázaných statistikách.",
+          "status": "supported"
+        },
+        {
+          "text": "Odesílají se celé obsahy souborů včetně citlivých údajů a přístupových klíčů.",
+          "status": "supported"
+        },
+        {
+          "text": "K odesílání dochází, přestože systémové hlášení potvrzuje vypnuté statistiky.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -337,6 +1567,146 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.7,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-53f01f9d4d",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai",
+        "databáze",
+        "regulace",
+        "evropská unie"
+      ],
+      "hook": "Databáze ZizkaDB hlídá pravidla pro umělou inteligenci",
+      "body": "Nová databáze ZizkaDB pomáhá firmám dodržovat pravidla pro umělou inteligenci podle evropských nařízení. Testy ukázaly, že dokáže mazat osobní data na požádání, kontrolovat záznamy akcí a včas zastavit problematické programy. Běžné platformy tyto úkoly nezvládají.",
+      "whyItMatters": "Pravidla pro umělou inteligenci vyžadují přísnou kontrolu, kterou běžné nástroje neumožňují.",
+      "sayIt": "ZizkaDB pomáhá firmám hlídat pravidla pro umělou inteligenci.",
+      "recap": "Databáze ZizkaDB splňuje přísná pravidla pro umělou inteligenci.",
+      "tease": "Chcete vědět víc o pravidlech pro umělou inteligenci?",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:59:24.721Z",
+      "verifiedAt": "2027-01-01T12:59:24.721Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "tier": "general",
+          "publishedAt": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Databáze ZizkaDB pomáhá firmám dodržovat pravidla pro umělou inteligenci podle evropských nařízení.",
+          "status": "supported"
+        },
+        {
+          "text": "Testy ověřily schopnost mazat osobní data a kontrolovat záznamy akcí.",
+          "status": "supported"
+        },
+        {
+          "text": "Běžné platformy Arize Phoenix a Langfuse takové kontroly nenabízejí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-ed8be17efa",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "ai",
+        "optimalizace",
+        "paměť"
+      ],
+      "hook": "SLMCoach zrychluje malé modely umělé inteligence",
+      "body": "Nástroj zvaný SLMCoach pomáhá malým jazykovým modelům běžet rychleji v zařízeních tím, že ukládá potřebná data do paměti a využívá je opakovaně při rozhovorech. Díky tomu se výrazně sníží množství přenášených dat i nároky na paměť grafické karty.",
+      "whyItMatters": "Tento přístup umožňuje provozovat umělou inteligenci efektivněji na běžných zařízeních bez ztráty kvality odpovědí.",
+      "sayIt": "SLMCoach šetří paměť při používání malých modelů umělé inteligence.",
+      "recap": "SLMCoach snižuje paměťové nároky malých modelů opakovaným využíváním dat.",
+      "tease": "Chcete vědět, jaké další novinky zrychlují umělou inteligenci?",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:59:19.858Z",
+      "verifiedAt": "2027-01-01T12:59:19.858Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "tier": "general",
+          "publishedAt": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "SLMCoach je rámec pro efektivní vícekrokové zpracování u malých jazykových modelů.",
+          "status": "supported"
+        },
+        {
+          "text": "Nástroj snižuje využití paměti grafické karty o 51,5 %.",
+          "status": "supported"
+        },
+        {
+          "text": "SLMCoach zmenšuje potřebný objem dat o 99,2 %.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-797961c174",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "EET",
+        "podnikání",
+        "daně"
+      ],
+      "hook": "EET 2.0 začala platit v Česku",
+      "body": "Nová elektronická evidence tržeb přináší řadu změn oproti předchozí verzi. Podnikatelé nyní nemusí povinně tisknout účtenky a státu posílají méně údajů. Systém nově zahrnuje i bezhotovostní platby. Malí živnostníci s příjmy do milionu korun mohou využít speciální výjimku v podobě režimu EET OFF.",
+      "whyItMatters": "Nový systém ovlivňuje povinnosti podnikatelů a způsob, jakým vykazují své tržby státu.",
+      "sayIt": "V Česku od ledna funguje nová elektronická evidence tržeb neboli EET 2.0.",
+      "recap": "EET 2.0 přináší volitelné tisknutí účtenek, evidenci bezhotovostních plateb a výjimky pro nejmenší.",
+      "tease": "Zjistěte, jaké pokladní zařízení můžete pro novou evidenci tržeb využít.",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:58:50.929Z",
+      "verifiedAt": "2027-01-01T12:58:50.929Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zacala-platit-eet-20-oproti-predchozi-verzi-prinasi-radu-zmen-380841",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nová elektronická evidence tržeb začala platit v pátek.",
+          "status": "supported"
+        },
+        {
+          "text": "Na rozdíl od původní verze není nutné tisknout účtenky.",
+          "status": "supported"
+        },
+        {
+          "text": "Nová EET eviduje méně údajů a zahrnuje i bezhotovostní platby.",
+          "status": "supported"
+        },
+        {
+          "text": "Živnostníci s příjmy do milionu korun mohou využít režim EET OFF.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
