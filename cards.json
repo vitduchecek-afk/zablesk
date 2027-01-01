@@ -1,8 +1,344 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T03:37:45.729Z",
+  "generatedAt": "2027-01-01T12:11:40.917Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-d54976d5af",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Tomio Okamura",
+        "novoroční projev",
+        "politika"
+      ],
+      "hook": "Tomio Okamura přednesl novoroční projev",
+      "body": "Předseda sněmovny popřál občanům v novoročním projevu hlavně mírový rok a ocenil úspěchy sportovců či vědců. Vyjádřil obavy z pět let klesajícího počtu narozených dětí a vyzval k vytvoření lepších podmínek pro mladé rodiny. Uvedl také, že politici by měli šetřit na zbraních a raději zachraňovat lidské životy. Oproti loňsku se ve svém vystoupení vůbec nezmínil o Ukrajině.",
+      "whyItMatters": "Novoroční projevy ústavních činitelů odrážejí aktuální politické priority a názory na směřování společnosti.",
+      "sayIt": "Tomio Okamura ve svém novoročním projevu varoval před klesající porodností a vyzval k mírovému roku.",
+      "recap": "Okamurův projev se zaměřil na porodnost a mír.",
+      "tease": "Přečtěte si, co dalšího zaznělo v novoročních projevech.",
+      "publishedAt": "2027-01-01T10:41:32.000Z",
+      "firstSeenAt": "2027-01-01T11:55:19.430Z",
+      "verifiedAt": "2027-01-01T11:55:19.430Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/okamura-v-novorocnim-projevu-popral-mirovy-rok-zminil-i-nizkou-porodnost-380881",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T10:41:32.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Tomio Okamura popřál občanům v novoročním projevu mírový rok.",
+          "status": "supported"
+        },
+        {
+          "text": "Vyjádřil obavy z klesající porodnosti v zemi.",
+          "status": "supported"
+        },
+        {
+          "text": "Oproti předchozímu roku se tentokrát nezmínil o Ukrajině.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-54af36817c",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ukrajina",
+        "Rusko",
+        "příměří",
+        "konflikt"
+      ],
+      "hook": "Novoroční příměří na Ukrajině: šest civilistů zemřelo při útocích",
+      "body": "Během novoročního příměří přišlo o život šest civilistů kvůli ruským útokům, uvedl ukrajinský generální štáb. Ukrajina obvinila Rusko z tisíců případů porušení klidu zbraní. Moskva naopak vinu odmítá a z porušování viní Kyjev.",
+      "whyItMatters": "Ukazuje to, jak křehká jsou sváteční příměří v probíhajícím konfliktu a jak obě strany války hlásí odlišná data.",
+      "sayIt": "Sváteční příměří na Ukrajině provázela vzájemná obvinění z porušování.",
+      "recap": "Během příměří zemřelo šest lidí a obě strany se obviňují z porušování klidu zbraní.",
+      "tease": "Podívejte se na další podrobnosti o průběhu svátečních příměří.",
+      "publishedAt": "2027-01-01T08:52:22.000Z",
+      "firstSeenAt": "2027-01-01T11:58:34.388Z",
+      "verifiedAt": "2027-01-01T11:58:34.388Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-obvinila-rusko-ze-zabiti-sesti-civilistu-behem-novorocniho-primeri-380879",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T08:52:22.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Během novoročního příměří zemřelo šest civilistů kvůli ruským útokům.",
+          "status": "supported"
+        },
+        {
+          "text": "Ukrajinský generální štáb obvinil Rusko z řady případů narušení klidu zbraní.",
+          "status": "supported"
+        },
+        {
+          "text": "Moskva viní z porušování příměří Kyjev.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-50445a03f2",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "GTA VI",
+        "popkultura",
+        "videohry"
+      ],
+      "hook": "Hra GTA VI formuje globální popkulturu",
+      "body": "Videohra GTA VI stála 1,5 miliardy dolarů a za den vydělala 3,8 miliardy. Podle vývojáře Jima Ashileviho přitahuje lidi s různými názory, od feministek po konzervativce. Hra odmítá ideologické zařazení, což zajistí její dlouhou popularitu. Nabízí i běžné aktivity jako cvičení nebo běhání místo neustálého zločinu.",
+      "whyItMatters": "Ukazuje, jak moderní videohry překračují hranice zábavy a stávají se vlivnými kulturními fenomény.",
+      "sayIt": "Videohra GTA VI oslovuje různé skupiny lidí a ovlivňuje celosvětovou kulturu.",
+      "recap": "GTA VI je kulturní fenomén oslovující různé skupiny.",
+      "tease": "Chceš vědět, jaké další rekordy tato hra překonala?",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:03:21.155Z",
+      "verifiedAt": "2027-01-01T12:03:21.155Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/videohry-dnes-formuji-globalni-popkulturu-rika-vyvojar-380868",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T08:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Videohra GTA VI stála přibližně 1,5 miliardy dolarů.",
+          "status": "supported"
+        },
+        {
+          "text": "Během prvních 24 hodin vydělala odhadem 3,8 miliardy dolarů.",
+          "status": "supported"
+        },
+        {
+          "text": "Hra přitahuje pozornost skupin s odlišnými ideologickými názory.",
+          "status": "supported"
+        },
+        {
+          "text": "Podle Jima Ashileviho odolnost vůči ideologickému zařazení zajistí její dlouhodobou přitažlivost.",
+          "status": "supported"
+        },
+        {
+          "text": "Hráči se v herním světě mohou věnovat běžným aktivitám, jako je cvičení nebo běhání.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-d40bf8eb98",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "automobily",
+        "USA",
+        "Čína",
+        "Donald Trump",
+        "obchod"
+      ],
+      "hook": "USA zakázaly čínská auta a Peking chystá odvetu",
+      "body": "Podle zprávy ČT24 podepsal americký prezident Donald Trump zákon, který zakazuje prodej čínských automobilů v USA nejméně do roku 2042 z důvodů národní bezpečnosti. Čínská ministerstva krok označila za protekcionistický a oznámila, že v reakci přijmou rozhodná odvetná protiopatření na ochranu své svrchovanosti, bezpečnosti i ekonomických zájmů.",
+      "whyItMatters": "Podle agentury Reuters jde o nejvýznamnější zásah do automobilového průmyslu za desítky let, který může na celou generaci zablokovat vstup čínských vozidel na americký trh.",
+      "sayIt": "Amerika zakázala prodej čínských vozů až do roku 2042 a Peking chystá protiúder.",
+      "recap": "Prezident Trump zakázal prodej čínských aut v USA do roku 2042, Čína slibuje odvetu.",
+      "tease": "Zákaz se dotkne i značek, které mají v Číně jen menšinový podíl.",
+      "publishedAt": "2027-01-01T07:03:42.000Z",
+      "firstSeenAt": "2027-01-01T12:04:51.902Z",
+      "verifiedAt": "2027-01-01T12:04:51.902Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/peking-slibil-odvetu-za-zakaz-prodeje-cinskych-aut-v-usa-380878",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T07:03:42.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Prezident Donald Trump podepsal zákon zakazující prodej čínských vozidel v USA nejméně do roku 2042.",
+          "status": "supported"
+        },
+        {
+          "text": "Čína oznámila, že na americký zákaz odpoví rozhodnými odvetnými opatřeními.",
+          "status": "supported"
+        },
+        {
+          "text": "Americké ministerstvo obchodu může zákaz opakovaně prodloužit kvůli národní bezpečnosti.",
+          "status": "supported"
+        },
+        {
+          "text": "Legislativa prodlužuje do roku 2032 i zákaz dovozu čínských nákladních aut a autobusů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.85,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-e6f50b21ea",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Deep Roy",
+        "Umpa-lumpa",
+        "Tim Burton",
+        "Karlík a továrna na čokoládu",
+        "film"
+      ],
+      "hook": "Herec Deep Roy ztvárnil všechny Umpa-lumpovovy postavy",
+      "body": "Britský herec a kaskadér Deep Roy měří sto třicet dva centimetrů a v oboru působí přes pětapadesát let. Objevil se ve Hvězdných válkách či v Nekonečném příběhu. Proslavil se jako představitel Umpa-lumpů v čokoládovém příběhu Tima Burtona, kde kvůli složitému tanci a zpěvu sám ztvárnil sto šedesát osm postav.",
+      "whyItMatters": "Deep Roy dokazuje, že s malou postavou lze dosáhnout velkého úspěchu v Hollywoodu a zanechat nesmazatelnou stopu v kultovních filmech.",
+      "sayIt": "Měl jsem velké štěstí, že jsem mohl spolupracovat s úžasnými režiséry.",
+      "recap": "Deep Roy ztvárnil Umpa-lumpu ve filmu Karlík a továrna na čokoládu.",
+      "tease": "Jak vypadalo natáčení s Timem Burtonem?",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:06:37.641Z",
+      "verifiedAt": "2027-01-01T12:06:37.641Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/nikomu-nic-nedokazuju-jen-sobe-rika-predstavitel-umpa-lumpu-380865",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T07:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Britský herec a kaskadér Deep Roy měří sto třicet dva centimetrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Deep Roy se objevil ve Hvězdných válkách, Star Treku i v Nekonečném příběhu.",
+          "status": "supported"
+        },
+        {
+          "text": "Deep Roy ztvárnil všechny Umpa-lumpovy ve filmu Karlík a továrna na čokoládu.",
+          "status": "supported"
+        },
+        {
+          "text": "Ve filmu Karlík a továrna na čokoládu vytvořil sám 168 jednotlivých Umpa-lumpů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-ea34afac2e",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "vedra",
+        "ekonomika",
+        "Evropa",
+        "klima"
+      ],
+      "hook": "Extrémní vedra stála Evropu miliardy eur",
+      "body": "Letní vedra v Evropě způsobila obrovské ekonomické ztráty a desetitisíce úmrtí. Studie ukazují, že dopady počasí sahají od zničené úrody až po narušené dodávky. Kvůli stárnoucí populaci a nepřipravené infrastruktuře se navíc situace zhoršuje.",
+      "whyItMatters": "Ukazuje to, jak velké škody mohou vlny veder napáchat i v bohatých oblastech světa.",
+      "sayIt": "Letní horka ohrožují ekonomiku i zdraví lidí v celé Evropě.",
+      "recap": "Vedra v Evropě přinášejí oběti a obří hospodářské škody.",
+      "tease": "Co bude dál?",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "firstSeenAt": "2027-01-01T12:08:22.964Z",
+      "verifiedAt": "2027-01-01T12:08:22.964Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/bilance-letnich-veder-v-evrope-desetitisice-mrtvych-a-astronomicke-ztraty-380873",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Letní vedra v Evropě způsobila ekonomické ztráty a desítky tisíc úmrtí.",
+          "status": "supported"
+        },
+        {
+          "text": "Ekonomické ztráty v Evropské unii dosáhly 112 miliard eur.",
+          "status": "supported"
+        },
+        {
+          "text": "Vlny veder si vyžádaly v evropských městech odhadem celkem 50 391 předčasných úmrtí.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "science-b9ec3b0922",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "astronomie",
+        "obloha"
+      ],
+      "hook": "Atlas jižní letní oblohy zachytil Mléčnou dráhu",
+      "body": "Panorama jižní oblohy spojuje slavné vesmírné objekty jako mlhoviny a obě Magelanova mračna. Snímek vznikl na skalnatém pobřeží Nového Zélandu během jedenácti hodin. Jasná hvězda Sírius se nachází nejblíže Zemi, zatímco mračna leží ve vzdálenosti přesahující sto tisíc světelných let.",
+      "whyItMatters": "Snímek přehledně ukazuje vzájemné měřítko a polohu vzdálených vesmírných objektů na jedné fotografii.",
+      "sayIt": "Podívej se na ten obří vesmírný atlas jižní oblohy.",
+      "recap": "Jedinečný panoramatický snímek mapuje vesmírné objekty nad Novým Zélandem.",
+      "publishedAt": "2027-01-01T05:05:00.000Z",
+      "firstSeenAt": "2027-01-01T12:11:40.917Z",
+      "verifiedAt": "2027-01-01T12:11:40.917Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Panorama jižní oblohy zachycuje Mléčnou dráhu a další objekty.",
+          "status": "supported"
+        },
+        {
+          "text": "Fotografie vznikla na Novém Zélandu za jedenáct hodin.",
+          "status": "supported"
+        },
+        {
+          "text": "Sírius je nejblíže Zemi a mračna jsou nejdále.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.7,
+      "lang": "cs"
+    },
     {
       "id": "science-7e364ede8f",
       "type": "text",
