@@ -1,8 +1,210 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T14:51:13.624Z",
+  "generatedAt": "2027-01-02T19:58:35.608Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "tech-a0c84d4d93",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "aplikace",
+        "kanada",
+        "bezpečnost"
+      ],
+      "hook": "Aplikace ElbowsApp ukládá vše bez mazání a šifrování",
+      "body": "Nová aplikace ElbowsApp je vytvořená pro Kanadu. Systém neprovádí žádné šifrování zpráv a žádná data se v něm nemažou.",
+      "whyItMatters": "Upozorňuje na aplikaci, která funguje zcela bez běžného zabezpečení soukromí a uchovává veškerou historii.",
+      "sayIt": "Slyšels o ElbowsApp v Kanadě? Vůbec nic tam nešifrují ani nemažou.",
+      "recap": "ElbowsApp v Kanadě nic nešifruje ani nemaže.",
+      "publishedAt": "2027-01-02T17:43:10.000Z",
+      "firstSeenAt": "2027-01-02T19:58:30.500Z",
+      "verifiedAt": "2027-01-02T19:58:30.500Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://elbowsapp.ca/",
+          "tier": "general",
+          "publishedAt": "2027-01-02T17:43:10.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Aplikace ElbowsApp je vytvořená pro Kanadu.",
+          "status": "supported"
+        },
+        {
+          "text": "Aplikace nic nešifruje.",
+          "status": "supported"
+        },
+        {
+          "text": "Aplikace nic nemaže.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.25,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-936d9835ad",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Írán",
+        "USA",
+        "Izrael",
+        "Blízký východ"
+      ],
+      "hook": "USA a Izrael zasáhly stovky cílů v Íránu",
+      "body": "Podle ČT24 podnikly Spojené státy a Izrael rozsáhlé údery na více než tisíc cílů v Íránu. Mezi oběťmi jsou íránští představitelé Saíd Džalílí a Alí Bágherí Kaní. Donald Trump navíc oznámil úmrtí Modžtaby Chameneího. Írán v odvetě zasáhl rafinerie v Saúdské Arábii i Emirátech a americká velvyslanectví v oblasti.",
+      "whyItMatters": "Vzájemné útoky si vyžádaly lidské životy a vedly k okamžitému omezení leteckého provozu.",
+      "sayIt": "USA a Izrael zasáhly v Íránu přes tisíc cílů, Teherán reagoval útoky v regionu.",
+      "recap": "Americko-izraelské údery v Íránu vyvolaly odvetné útoky na cíle v dalších státech Blízkého východu.",
+      "tease": "Co všechno zasáhly íránské odvetné údery?",
+      "publishedAt": "2027-01-02T17:28:00.000Z",
+      "firstSeenAt": "2027-01-02T19:57:55.300Z",
+      "verifiedAt": "2027-01-02T19:57:55.300Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/media/souhrn-zasadni-udalosti-soboty-2-ledna-380904",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T17:28:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "USA a Izrael zasáhly v Íránu více než tisíc cílů.",
+          "status": "supported"
+        },
+        {
+          "text": "Při útocích v Íránu zahynuli Saíd Džalílí a Alí Bágherí Kaní.",
+          "status": "supported"
+        },
+        {
+          "text": "Donald Trump uvedl, že zemřel Modžtaba Chameneí.",
+          "status": "supported"
+        },
+        {
+          "text": "Írán v odvetě zaútočil na rafinerie a velvyslanectví USA v regionu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.85,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-89f478c81d",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "public domain",
+        "dracula",
+        "frankenstein",
+        "film"
+      ],
+      "hook": "Filmy Dracula a Frankenstein z roku 1931 spadají do volného díla",
+      "body": "Americká autorská práva končí po pětadevadesáti letech. Díky tomu mohou lidé volně kopírovat a upravovat slavné hororové snímky režisérů Toda Browninga a Jamese Whalea z roku 1931 bez placení poplatků. Do volného oběhu přecházejí také staré disneyovky či první ilustrované knihy Dr. Seusse.",
+      "whyItMatters": "Každý může tyto klasické snímky legálně sdílet nebo tvořit vlastní nové verze bez nutnosti žádat o povolení.",
+      "sayIt": "Filmy Dracula a Frankenstein z roku 1931 už nechrání autorská práva.",
+      "recap": "Hororové klasiky Dracula a Frankenstein z roku 1931 jsou od roku 2027 volně přístupné veřejnosti.",
+      "tease": "Co všechno dalšího brzy ztratí autorskou ochranu?",
+      "publishedAt": "2027-01-02T17:01:50.000Z",
+      "firstSeenAt": "2027-01-02T19:58:35.607Z",
+      "verifiedAt": "2027-01-02T19:58:35.607Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://www.polygon.com/public-domain-list-2027/",
+          "tier": "general",
+          "publishedAt": "2027-01-02T17:01:50.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Filmy Dracula a Frankenstein z roku 1931 vstupují do volného díla.",
+          "status": "supported"
+        },
+        {
+          "text": "Americká autorská práva pro tyto snímky trvají pětadevadesát let.",
+          "status": "supported"
+        },
+        {
+          "text": "Lidé mohou tyto díla legálně sdílet a upravovat bez poplatků.",
+          "status": "supported"
+        },
+        {
+          "text": "Do volného oběhu se dostávají i staré animované kraťasy s Mickey Mousem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-b878477408",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Olomouc",
+        "UNESCO",
+        "vandalismus",
+        "policie"
+      ],
+      "hook": "Muž ulomil část plastiky ze Sloupu Nejsvětější Trojice",
+      "body": "Neznámý cizinec překonal plot kolem opraveného olomouckého sloupu chráněného UNESCO a násilím odlomil pozlacený plamen. V útěku mu zabránili všímaví kolemjdoucí, kteří mu kořist vytrhli a zavolali hlídku. Policie opilého muže se dvěma promile brzy dopadla. Hrozí mu až tři roky vězení za tři trestné činy.",
+      "whyItMatters": "Ukazuje to, jak mohou opilí vandalové poškodit cenné historické památky, ale také sílu pozorných občanů, kteří dokázali včas zasáhnout.",
+      "sayIt": "Ožralý chlap vylezl na olomoucký sloup a ulomil z něj pozlacenou ozdobu, ale lidi ho hned chytili.",
+      "recap": "Vandal ulomil část olomouckého sloupu UNESCO, svědci ho ale zastavili a policie ho zadržela.",
+      "tease": "Přečtěte si, co přesně muži hrozí.",
+      "publishedAt": "2027-01-02T15:31:48.000Z",
+      "firstSeenAt": "2027-01-02T19:58:13.098Z",
+      "verifiedAt": "2027-01-02T19:58:13.098Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/regiony/olomoucky-kraj/muz-ze-sloupu-unesco-v-olomouci-ulomil-pozlacenou-plastiku-zadrzeli-ho-svedci-380903",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T15:31:48.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Muž ulomil část pozlacené plastiky plamene ze Sloupu Nejsvětější Trojice v Olomouci.",
+          "status": "supported"
+        },
+        {
+          "text": "Pachatel překonal mobilní oplocení a plastiku silou odlomil.",
+          "status": "supported"
+        },
+        {
+          "text": "Svědkové muži plastiku vytrhli z ruky a přivolali strážníky.",
+          "status": "supported"
+        },
+        {
+          "text": "Policie cizince zadržela a měl téměř dvě promile alkoholu.",
+          "status": "supported"
+        },
+        {
+          "text": "Muži hrozí až tříletý trest odnětí svobody za výtržnictví, poškození cizí věci a krádež.",
+          "status": "supported"
+        },
+        {
+          "text": "Škoda na památce zapsané na seznamu UNESCO byla vyčíslena na deset tisíc korun.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "tech-6fd90c67f1",
       "type": "text",
@@ -926,6 +1128,51 @@
       "wowScore": 0.45,
       "lang": "cs",
       "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "popculture-5a2e00e35b",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Irán",
+        "Blízký východ",
+        "diplomacie"
+      ],
+      "hook": "Spojené státy a Izrael zahájily nové útoky na Írán",
+      "body": "Spojené státy a Izrael provedly útoky na Írán, na což Írán odpověděl útoky na americké a izraelské cíle. Světoví představitelé vyjadřují obavy z eskalace a vyzývají ke zdrženlivosti, návratu k diplomacii a ochraně mezinárodního práva. Evropské státy a Kanada požadují ukončení bojů.",
+      "whyItMatters": "Násilí na Blízkém východě ohrožuje mezinárodní bezpečnost, stabilitu v regionu i globální dodávky energetických surovin a obchodu.",
+      "sayIt": "Situace na Blízkém východě se vyhrotila po úderech na Írán.",
+      "recap": "Státy požadují přerušení násilí a návrat k mírovým jednáním.",
+      "tease": "Podívejte se na další podrobnosti o diplomatických krocích.",
+      "publishedAt": "2027-01-02T10:17:59.000Z",
+      "firstSeenAt": "2027-01-02T19:58:20.034Z",
+      "verifiedAt": "2027-01-02T19:58:20.034Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/svetovi-predstavitele-vyjadruji-znepokojeni-nad-novymi-udery-na-iran-380901",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T10:17:59.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spojené státy a Izrael zahájily útoky na Írán.",
+          "status": "supported"
+        },
+        {
+          "text": "Írán odpověděl útoky na americké a izraelské cíle v oblasti.",
+          "status": "supported"
+        },
+        {
+          "text": "Světoví představitelé vyzývají ke zdrženlivosti a návratu k diplomacii.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.3,
+      "lang": "cs"
     },
     {
       "id": "popculture-33f1c96506",
