@@ -1,8 +1,351 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T19:43:32.875Z",
+  "generatedAt": "2027-01-02T01:00:34.442Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-7e4226317b",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Iran",
+        "USA",
+        "Izrael",
+        "Konflikt"
+      ],
+      "hook": "USA a Izrael udeřily na Írán",
+      "body": "Spojené státy a Izrael provedly raketový a letecký útok na Írán. V Teheránu a Mašhadu byly slyšet exploze a útoky podle serveru Axios cílily na Modžtabu Chameneího. Írán odpověděl odvetnými údery na Izrael, kde se rozezněly sirény. Izrael, Irák a Sýrie uzavřely svůj vzdušný prostor. Američtí zákonodárci chtějí kvůli válce navrhnout odvolání prezidenta Trumpa.",
+      "whyItMatters": "Konflikt na Blízkém východě eskaloval rozsáhlými vojenskými útoky, což vyvolalo okamžitou odvetu, uzavření vzdušných prostorů a vážné politické spory v USA.",
+      "sayIt": "Slyšels, že USA a Izrael zaútočily na Írán a ten hned odpověděl raketami?",
+      "recap": "USA a Izrael zaútočily na Írán, který odpověděl raketami na Izrael.",
+      "tease": "Podívej se, co všechno tato eskalace přinesla.",
+      "publishedAt": "2027-01-01T23:08:56.000Z",
+      "firstSeenAt": "2027-01-02T01:00:05.354Z",
+      "verifiedAt": "2027-01-02T01:00:05.354Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-iranu-byly-slyset-exploze-podle-agentur-utoky-zahajily-usa-a-izrael-380896",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T23:08:56.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spojené státy a Izrael provedly útok na Írán.",
+          "status": "supported"
+        },
+        {
+          "text": "V Teheránu a Mašhadu byly slyšet exploze.",
+          "status": "supported"
+        },
+        {
+          "text": "Írán odpověděl odvetnými útoky na Izrael.",
+          "status": "supported"
+        },
+        {
+          "text": "Izrael, Irák a Sýrie uzavřely vzdušný prostor.",
+          "status": "supported"
+        },
+        {
+          "text": "Američtí zákonodárci chtějí navrhnout odvolání prezidenta Trumpa.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-97a6b4ff06",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Kuba",
+        "USA",
+        "konflikt",
+        "armáda"
+      ],
+      "hook": "USA chystají možnou další vlnu útoků proti Kubě",
+      "body": "Spojené státy podnikly letecké údery na loděnice v kubánské metropoli s cílem zasáhnout dronový program. Pentagon přesouvá do oblasti útočnou vojenskou výbavu pro případ dalších zásahů. Kuba v reakci přerušila diplomatické styky a označila akci za porušení práva.",
+      "whyItMatters": "Tento konflikt představuje největší eskalaci napětí a nejhlubší roztržku mezi oběma státy za mnoho desetiletí.",
+      "sayIt": "USA zvažují další údery na Kubu po nedávném bombardování loděnic.",
+      "recap": "USA chystají další údery na Kubu a přesouvají tam vojenskou výbavu.",
+      "publishedAt": "2027-01-01T22:05:24.000Z",
+      "firstSeenAt": "2027-01-02T01:00:09.115Z",
+      "verifiedAt": "2027-01-02T01:00:09.115Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-se-pripravuji-na-moznou-druhou-vlnu-utoku-proti-kube-pise-wsj-380895",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T22:05:24.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Spojené státy se připravují na možnou druhou vlnu útoků proti Kubě.",
+          "status": "supported"
+        },
+        {
+          "text": "Americké letectvo útočilo na vojenské loděnice v kubánském hlavním městě kvůli dronovému programu.",
+          "status": "supported"
+        },
+        {
+          "text": "Pentagon přesouvá k ostrovu útočné vojenské vybavení.",
+          "status": "supported"
+        },
+        {
+          "text": "Kuba přerušila diplomatické styky s USA a obvinila je z porušení mezinárodního práva.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "ai-news-51d23a277c",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "bezpečnost",
+        "únik dat",
+        "nahrávky"
+      ],
+      "hook": "Společnost Plaud přišla o nahrávky kvůli úniku dat",
+      "body": "Firma Plaud oznámila bezpečnostní incident. Neznámý útočník získal přístup k určitým nahrávkám, přepisům a souhrnům od některých zákazníků. Podnik nahlásil událost policii, uzavřel neoprávněný přístup a spolupracuje s experty na kybernetickou bezpečnost. Zasažení uživatelé dostanou zprávu přímo v aplikaci a navíc tříměsíční službu zdarma.",
+      "whyItMatters": "Únik soukromých hovorů a záznamů ohrožuje soukromí lidí, kteří zařízení používají nebo byli jejich prostřednictvím nahráváni.",
+      "sayIt": "Firma Plaud potvrdila únik nahrávek a přepisů uživatelů.",
+      "recap": "Útočník získal přístup k nahrávkám uživatelů zařízení Plaud.",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "firstSeenAt": "2027-01-02T01:00:17.398Z",
+      "verifiedAt": "2027-01-02T01:00:17.398Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "tier": "general",
+          "publishedAt": "2027-01-01T21:08:31.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Plaud oznámila bezpečnostní incident.",
+          "status": "supported"
+        },
+        {
+          "text": "Neznámý útočník získal přístup k nahrávkám, přepisům a souhrnům.",
+          "status": "supported"
+        },
+        {
+          "text": "Firma nahlásila událost policii a spolupracuje s experty.",
+          "status": "supported"
+        },
+        {
+          "text": "Zasažení uživatelé budou informováni v aplikaci a získají službu zdarma.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-16424d3f7c",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "audio",
+        "programovani",
+        "c",
+        "detekce-resi"
+      ],
+      "hook": "code-vad detekuje lidskou řeč bez umělé inteligence",
+      "body": "Nástroj s názvem code-vad pozná lidskou řeč v nahrávce čistě pomocí zdrojového kódu bez použití umělé inteligence. Má velikost necelých osmnáct kilobajtů a vejde se do tisíce pěti set řádků jazyka C. Běží velmi rychle a dosahuje stejné přesnosti jako velké moderní systémy, přičemž jeho fungování lze snadno zkontrolovat.",
+      "whyItMatters": "Ukazuje, že rozpoznávání řeči lze napsat jednoduše v kódu namísto složitých modelů.",
+      "sayIt": "Umělá inteligence není k rozpoznání hlasu vždy nutná.",
+      "recap": "Nástroj code-vad rozpoznává hlas v kódu bez umělé inteligence.",
+      "tease": "Podívejte se na další zajímavé novinky.",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "firstSeenAt": "2027-01-02T01:00:19.464Z",
+      "verifiedAt": "2027-01-02T01:00:19.464Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "tier": "general",
+          "publishedAt": "2027-01-01T20:54:03.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nástroj code-vad rozpoznává lidskou řeč bez použití umělé inteligence.",
+          "status": "supported"
+        },
+        {
+          "text": "Knihovna zabírá necelých osmnáct kilobajtů v jazyku C.",
+          "status": "supported"
+        },
+        {
+          "text": "Dosahuje srovnatelné přesnosti jako větší systémy založené na umělé inteligenci.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-72ae3dd8e1",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "e-knihy",
+        "Internet Archive",
+        "digitalizace",
+        "kultura"
+      ],
+      "hook": "Kniha The Joy of Cooking z roku 1931 má nové e-knihové vydání",
+      "body": "Internetová knihovna Internet Archive vytvořila padesát kvalitních elektronických knih ze sbírek, které nově spadají do volného obsahu. Mezi nimi je i původní vydání kuchařky The Joy of Cooking od Irmy S. Rombauer. Soubor v digitálním formátu pro elektronické čtečky zachovává původní obrázky, umožňuje měnit velikost písma a nabízí vyhledávání nebo užitečné odkazy.",
+      "whyItMatters": "Díky novému digitálnímu zpracování si staré knihy mohou pohodlně přečíst i lidé s poruchami zraku.",
+      "sayIt": "Stará kuchařka má konečně moderní podobu pro čtečky.",
+      "recap": "Internet Archive vydal padesát digitálních knih včetně kuchařky z roku 1931.",
+      "tease": "Chceš vědět, jaké další slavné tituly se dočkaly digitálního zpracování?",
+      "publishedAt": "2027-01-01T20:14:16.000Z",
+      "firstSeenAt": "2027-01-02T01:00:23.573Z",
+      "verifiedAt": "2027-01-02T01:00:23.573Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T20:14:16.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Internet Archive vytvořil padesát kvalitních elektronických knih ze sbírek vstupujících do volného obsahu.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi upravenými díly je také původní kuchařka The Joy of Cooking z roku 1931.",
+          "status": "supported"
+        },
+        {
+          "text": "Digitální vydání kuchařky zachovává původní ilustrace a nabízí funkce pro usnadnění čtení.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.25,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-50df0833a5",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Emmanuel Macron",
+        "Francie",
+        "Prezident",
+        "Marine Le Penová",
+        "David Lisnard"
+      ],
+      "hook": "Emmanuel Macron pronesl svůj poslední novoroční projev",
+      "body": "Francouzský prezident přiznal, že nesplnil všechny své cíle, a zemi předá ve složité finanční kondici. Dluh státu se blíží sto dvaceti procentům vůči HDP. O úřad hlavy státu se uchází Marine Le Penová a překvapivě také David Lisnard. Volby proběhnou v dubnu a atmosféru provázejí obavy z násilností.",
+      "whyItMatters": "Konec jedné politické éry ve Francii ovlivní ekonomiku a bezpečnost celé Evropy.",
+      "sayIt": "Kdo vystřídá francouzského prezidenta?",
+      "recap": "Emmanuel Macron končí a Francie hledá nového prezidenta.",
+      "tease": "Podívejte se na další politické změny.",
+      "publishedAt": "2027-01-01T19:49:56.000Z",
+      "firstSeenAt": "2027-01-02T01:00:12.075Z",
+      "verifiedAt": "2027-01-02T01:00:12.075Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/macron-zanecha-zemi-v-tezke-ekonomicke-situaci-boj-o-jeho-nastupce-je-otevreny-380889",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T19:49:56.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Emmanuel Macron pronesl svůj poslední novoroční projev ve funkci.",
+          "status": "supported"
+        },
+        {
+          "text": "Veřejný dluh Francie se blíží sto dvaceti procentům vůči HDP.",
+          "status": "supported"
+        },
+        {
+          "text": "Mezi kandidáty na nástupce patří Marine Le Penová a David Lisnard.",
+          "status": "supported"
+        },
+        {
+          "text": "První kolo prezidentských voleb proběhne 11. dubna.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-24eb9e6531",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Ústavní soud",
+        "Josef Baxa",
+        "politika"
+      ],
+      "hook": "Josef Baxa mluví o napadání nezávislosti Ústavního soudu",
+      "body": "Někteří politici podle předsedy Ústavního soudu Josefa Baxy dělají z této instituce terč a útočí na její nezávislost. Rozhodnutí hodnotí podle toho, zda se jim hodí. Baxa zdůraznil, že soud se neřídí politickou vhodností, nýbrž ústavním pořádkem. Důvěra veřejnosti v soud se pohybuje kolem dvou třetin.",
+      "whyItMatters": "Ukazuje to napětí mezi politickou scénou a nezávislými institucemi.",
+      "sayIt": "Politici by neměli útočit na nezávislost Ústavního soudu.",
+      "recap": "Ústavní soud čelí silné rétorice politiků, ale těší se důvěře veřejnosti.",
+      "tease": "Přečtěte si, co dalšího trápí šéfy našich institucí.",
+      "publishedAt": "2027-01-01T19:44:52.000Z",
+      "firstSeenAt": "2027-01-02T01:00:15.198Z",
+      "verifiedAt": "2027-01-02T01:00:15.198Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cast-politiku-si-z-ustavniho-soudu-udelala-terc-mini-jeho-predseda-baxa-380894",
+          "tier": "trusted",
+          "publishedAt": "2027-01-01T19:44:52.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Předseda Ústavního soudu Josef Baxa uvedl, že část politiků si z instituce udělala terč.",
+          "status": "supported"
+        },
+        {
+          "text": "Politici podle Baxy hodnotí rozhodnutí soudu podle toho, zda jim vyhovují.",
+          "status": "supported"
+        },
+        {
+          "text": "Soud neposuzuje politickou vhodnost, ale dodržování ústavního pořádku.",
+          "status": "supported"
+        },
+        {
+          "text": "Důvěra veřejnosti v Ústavní soud činí zhruba dvě třetiny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
     {
       "id": "popculture-c450ce6e52",
       "type": "text",
@@ -53,6 +396,56 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-1fdbdad862",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "fyzika",
+        "kvantova-mechanika",
+        "experiment",
+        "veda"
+      ],
+      "hook": "Mýdlová bublina napodobuje chování kvantových kapalin",
+      "body": "Vědci z univerzity Tsinghua zjistili, že tenký film mýdlové vody vykazuje stejné vlnové vzorce jako kvantové kapaliny. Pomocí laseru zahřívali mýdlový film, čímž vytvořili specifické obrazce známé jako Bogoljubovovy-Čerenkovovy vzory. Tyto útvary se běžně vyskytují pouze v extrémně chladných systémech. Mýdlový film tak slouží jako dostupný model pro studium složitých fyzikálních jevů, jako jsou kvantové víry.",
+      "whyItMatters": "Tento levný experiment umožňuje fyzikům snadněji zkoumat chování kvantových systémů, které jsou jinak velmi náročné na pozorování a vyžadují teploty blízké absolutní nule.",
+      "sayIt": "Obyčejná mýdlová voda může fungovat jako zrcadlo pro složitou kvantovou fyziku.",
+      "recap": "Vědci využili mýdlový film k simulaci kvantových vln, což usnadňuje výzkum chování částic a turbulence.",
+      "tease": "Mohly by v budoucnu podobné jednoduché experimenty nahradit drahé laboratorní vybavení?",
+      "publishedAt": "2027-01-01T19:01:50.000Z",
+      "firstSeenAt": "2027-01-02T01:00:34.441Z",
+      "verifiedAt": "2027-01-02T01:00:34.441Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T19:01:50.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mýdlový film vykazuje stejné vlnové vzorce jako kvantové kapaliny.",
+          "status": "supported"
+        },
+        {
+          "text": "Vědci k vytvoření vln využili laser k zahřátí mýdlového filmu.",
+          "status": "supported"
+        },
+        {
+          "text": "Mýdlový film slouží jako dostupný model pro studium kvantových vírů.",
+          "status": "supported"
+        },
+        {
+          "text": "Bogoljubovovy-Čerenkovovy vzory byly dříve považovány za unikátní pro kvantové systémy.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
