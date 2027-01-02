@@ -1,26 +1,899 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T07:40:09.718Z",
+  "generatedAt": "2027-01-02T11:46:41.895Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "history-b43381e928",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "papez",
+        "historie",
+        "vatikan"
+      ],
+      "hook": "Papež Jan II. změnil po zvolení své jméno",
+      "body": "Římský kněz Mercurius se stal hlavou katolické církve v roce 533 a přijal jméno Jan II. Byl pravděpodobně prvním papežem, který zvolil nové jméno. Ve funkci odvolal biskupa z Riez, uspořádal církevní sněm a podpořil císařské prohlášení. Zemřel v květnu 535.",
+      "whyItMatters": "Tato událost zavedla tradici přejímání nového jména při nástupu do papežského úřadu.",
+      "sayIt": "Věděli jste, že papež Jan II. byl původním jménem Mercurius?",
+      "recap": "Papež Jan II. jako první změnil své jméno.",
+      "publishedAt": "2027-01-02T11:43:41.827Z",
+      "firstSeenAt": "2027-01-02T11:43:41.827Z",
+      "verifiedAt": "2027-01-02T11:43:41.827Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Pope_John_II",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Mercurius byl zvolen papežem a přijal jméno Jan II.",
+          "status": "supported"
+        },
+        {
+          "text": "Byl pravděpodobně prvním papežem, který takto změnil jméno.",
+          "status": "supported"
+        },
+        {
+          "text": "Úřad zastával od ledna 533 do května 535.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-b4da5da7c7",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Jáva",
+        "povstání"
+      ],
+      "hook": "Trunajaya byl probodnut dvořany po svém zajetí",
+      "body": "V roce 1680 byl povstalecký vůdce Trunajaya zabit. Amangkurat II z Mataramu a jeho dvořané ho probodli pouhý týden poté, co se vzdal nizozemské Východoindické společnosti. Konflikt začal v sedmdesátých letech sedmnáctého století jako boj Madurského prince a bojovníků z Makassaru proti sultanátu a koloniální společnosti na Jávě.",
+      "whyItMatters": "Tato událost ukončila významné povstání na Jávě a ukázala brutální mocenské střety v regionu.",
+      "sayIt": "Trunajaya byl zabit týden po svém vzdání se.",
+      "recap": "Vůdce povstalců Trunajaya byl zavražděn v roce 1680.",
+      "publishedAt": "2027-01-02T11:43:35.163Z",
+      "firstSeenAt": "2027-01-02T11:43:35.163Z",
+      "verifiedAt": "2027-01-02T11:43:35.163Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Trunajaya_rebellion",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1680 byl Trunajaya zabit.",
+          "status": "supported"
+        },
+        {
+          "text": "Amangkurat II a jeho dvořané ho probodli.",
+          "status": "supported"
+        },
+        {
+          "text": "Stalo se to týden po jeho kapitulaci.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-bf8ab3d612",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "astronomie",
+        "historie",
+        "vesmír"
+      ],
+      "hook": "Objev neexistující planety Vulkán byl oznámen v Paříži",
+      "body": "V roce 1860 zaznělo na zasedání vědecké společnosti v Paříži oznámení o údajném nalezení neznámého tělesa. Astronomové před dvacátým stoletím uvažovali o tom, že by mezi Merkurem a Sluncem mohla obíhat další planeta. Úvahy a údajná pozorování takových těles mezi planetou Merkur a Sluncem se objevovaly už od počátku sedmnáctého století.",
+      "whyItMatters": "Tento omyl ukazuje, jak se vědci dříve snažili vysvětlit pohyby vesmírných těles pomocí předpokladů, které se později ukázaly jako nepravdivé.",
+      "sayIt": "Vědci kdysi věřili v existenci planety Vulkán blízko Slunce.",
+      "recap": "Astronomové dříve marně pátrali po neexistující planetě Vulkán.",
+      "tease": "Jak vyřešili vědci záhadu, kterou měl Vulkán vysvětlit?",
+      "publishedAt": "2027-01-02T11:43:29.320Z",
+      "firstSeenAt": "2027-01-02T11:43:29.320Z",
+      "verifiedAt": "2027-01-02T11:43:29.320Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1860 byl oznámen objev předpokládané planety Vulkán v Paříži.",
+          "status": "supported"
+        },
+        {
+          "text": "Někteří astronomové před 20. stoletím věřili, že Vulkán obíhá mezi Merkurem a Sluncem.",
+          "status": "supported"
+        },
+        {
+          "text": "Úvahy a pozorování těles mezi Merkurem a Sluncem sahají do 17. století.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-510662556f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Uruguay",
+        "válka"
+      ],
+      "hook": "V roce 1865 padlo město Paysandú",
+      "body": "Spojené síly Brazílie a strany Colorado dobyly uruguayské město Paysandú. Tento konflikt byl součástí dlouhého boje o moc mezi uruguayskými frakcemi Colorado a Blanco. Povstání vedené Venanciem Floresem podpořila Argentinská republika.",
+      "whyItMatters": "Ukazuje to, jak vnitřní mocenské boje a zapojení sousedních států formovaly historii Uruguaye.",
+      "sayIt": "V roce 1865 dobyli Brazilci a strana Colorado město Paysandú.",
+      "recap": "Město Paysandú padlo v roce 1865 během uruguayské války.",
+      "publishedAt": "2027-01-02T11:43:23.287Z",
+      "firstSeenAt": "2027-01-02T11:43:23.287Z",
+      "verifiedAt": "2027-01-02T11:43:23.287Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Uruguayan_War",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1865 síly Brazílie a strany Colorado dobyly Paysandú.",
+          "status": "supported"
+        },
+        {
+          "text": "Uruguayská válka probíhala mezi stranou Blanco a aliancí Brazílie a strany Colorado.",
+          "status": "supported"
+        },
+        {
+          "text": "Venancio Flores vedl povstání zvané Osvobozenecká křížová výprava.",
+          "status": "supported"
+        },
+        {
+          "text": "Argentinský prezident Bartolomé Mitre poskytl Floresovi zásoby a podporu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-bc91e460d7",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "Spojené státy",
+        "politika"
+      ],
+      "hook": "A. Mitchell Palmer vedl zátahy proti radikálům",
+      "body": "V roce 1920 spustili agenti amerického ministerstva spravedlnosti pod vedením prokurátora A. Mitchell Palmera razie proti radikální levici a anarchistům. Tyto akce proběhly ve více než třiceti městech rozprostřených ve třiadvaceti státech.",
+      "whyItMatters": "Ukazuje to, jak vlády v minulosti postupovaly proti politickým odpůrcům během vln strachu z radikálních ideologií.",
+      "sayIt": "Víš, že v roce 1920 proběhly rozsáhlé razie proti anarchistům?",
+      "recap": "Američtí agenti podnikli v roce 1920 rozsáhlé razie proti radikálům.",
+      "tease": "Chceš vědět, jaké to mělo důsledky?",
+      "publishedAt": "2027-01-02T11:43:11.204Z",
+      "firstSeenAt": "2027-01-02T11:43:11.204Z",
+      "verifiedAt": "2027-01-02T11:43:11.204Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/A._Mitchell_Palmer",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1920 vedl A. Mitchell Palmer zátahy proti radikálům a anarchistům.",
+          "status": "supported"
+        },
+        {
+          "text": "Razie proběhly ve více než třiceti městech ve 23 státech.",
+          "status": "supported"
+        },
+        {
+          "text": "A. Mitchell Palmer byl americkým prokurátorem.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-8b29de7776",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "vesmír",
+        "historie",
+        "Luna 1"
+      ],
+      "hook": "Sonda Luna 1 dosáhla v roce 1959 okolí Měsíce",
+      "body": "V roce 1959 odstartovala raketa Vostok z kosmodromu Bajkonur v Sovětském svazu a vyslala do vesmíru sondu Luna 1. Tento stroj známý také jako Mechta se zapsal do historie jako první lidmi vytvořené těleso, které se dostalo do blízkosti Měsíce, opustilo zemskou dráhu a vstoupilo na oběžnou dráhu kolem Slunce.",
+      "whyItMatters": "Ukazuje to počátky úspěšného lidského zkoumání vesmíru a překonání oběžné dráhy Země.",
+      "sayIt": "Luna 1 se stala první sondou u Měsíce.",
+      "recap": "V roce 1959 dosáhla sovětská sonda Luna 1 okolí Měsíce.",
+      "tease": "Co dalšího se Sovětskému svazu podařilo?",
+      "publishedAt": "2027-01-02T11:43:05.123Z",
+      "firstSeenAt": "2027-01-02T11:43:05.123Z",
+      "verifiedAt": "2027-01-02T11:43:05.123Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Luna_1",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1959 odstartovala sonda Luna 1.",
+          "status": "supported"
+        },
+        {
+          "text": "Sonda byla vypuštěna raketou Vostok z kosmodromu Bajkonur.",
+          "status": "supported"
+        },
+        {
+          "text": "Luna 1 se stala prvním strojem, který se dostal do blízkosti Měsíce.",
+          "status": "supported"
+        },
+        {
+          "text": "Stroj opustil oběžnou dráhu Země a vstoupil na oběžnou dráhu kolem Slunce.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-4aed1644e5",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "bouře",
+        "Evropa",
+        "historie",
+        "počasí"
+      ],
+      "hook": "Bouře Capella způsobila v Evropě rozsáhlé záplavy a smrt",
+      "body": "V lednu roku 1976 zasáhla západní a střední Evropu silná vichřice, která v Německu nesla jméno Capella a v Belgii způsobila záplavy. Toto silné počasí přineslo ničivé větry a pobřežní záplavy u Severního moře. O život přišlo nejméně dvaaosmdesát lidí, přičemž Světová meteorologická organizace uvádí až sto obětí. Celkové škody dosáhly výše jedné miliardy a tří set milionů dolarů.",
+      "whyItMatters": "Tato vichřice představovala jednu z nejničivějších přírodních katastrof své doby v Evropě, která si vyžádala desítky lidských životů a obrovské finanční ztráty.",
+      "sayIt": "V lednu 1976 udeřila v Evropě ničivá bouře Capella.",
+      "recap": "Leden 1976 přinesl ničivou bouři Capella se stovkou obětí.",
+      "tease": "Chceš vědět, jaké další bouře měřily sílu s touto katastrofou?",
+      "publishedAt": "2027-01-02T11:42:59.711Z",
+      "firstSeenAt": "2027-01-02T11:42:59.711Z",
+      "verifiedAt": "2027-01-02T11:42:59.711Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Gale_of_January_1976",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V lednu 1976 zasáhla západní a střední Evropu silná vichřice.",
+          "status": "supported"
+        },
+        {
+          "text": "V Německu byla tato bouře známa jako Capella.",
+          "status": "supported"
+        },
+        {
+          "text": "Katastrofa si vyžádala nejméně dvaaosmdesát lidských životů.",
+          "status": "supported"
+        },
+        {
+          "text": "Světová meteorologická organizace uvádí celkem sto obětí.",
+          "status": "supported"
+        },
+        {
+          "text": "Celkové finanční škody dosáhly 1,3 miliardy dolarů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-b47f5fe9bf",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "politika",
+        "Washington"
+      ],
+      "hook": "Sharon Pratt Dixon se stala starostkou Washingtonu",
+      "body": "V roce 1991 složila přísahu jako primátorka hlavního města Spojených států amerických. Byla vůbec první Afroameričankou a zároveň první ženou v této funkci. V úřadu působila do roku 1995 a stala se prvním starostou narozeným přímo ve Washingtonu od roku 1861.",
+      "whyItMatters": "Tato událost přinesla historický posun v zastoupení žen a menšin v americké politice.",
+      "sayIt": "Sharon Pratt Dixon byla první ženou v čele Washingtonu.",
+      "recap": "První žena a Afroameričanka v čele Washingtonu.",
+      "tease": "Chcete vědět víc?",
+      "publishedAt": "2027-01-02T11:42:53.264Z",
+      "firstSeenAt": "2027-01-02T11:42:53.264Z",
+      "verifiedAt": "2027-01-02T11:42:53.264Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Sharon_Pratt",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sharon Pratt Dixon byla v roce 1991 zvolena starostkou Washingtonu.",
+          "status": "supported"
+        },
+        {
+          "text": "Stala se první Afroameričankou a první ženou v této funkci.",
+          "status": "supported"
+        },
+        {
+          "text": "V úřadu setrvala do roku 1995.",
+          "status": "supported"
+        },
+        {
+          "text": "Byla prvním starostou narozeným v tomto městě od roku 1861.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "science-a4d44c972d",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "astronomie",
+        "nasa",
+        "komety"
+      ],
+      "hook": "Sonda Stardust ulovila vzorky z komety Wild 2",
+      "body": "Robotická sonda Stardust o hmotnosti 385 kilogramů odstartovala v únoru 1999. Jejím hlavním úkolem bylo sebrat prachové vzorky z komety Wild 2 a kosmický prach a dopravit je k analýze na Zemi. Během cesty kolem komety proletěla také kolem asteroidu Annefrank. Hlavní mise skončila v lednu 2006 návratem pouzdra se vzorky na Zemi.",
+      "whyItMatters": "Šlo o vůbec první misi svého druhu, která úspěšně přinesla vzorky z komety zpět na naši planetu.",
+      "sayIt": "Sonda Stardust přivezla jako první v historii na Zemi vzorky z komety.",
+      "recap": "Sonda Stardust úspěšně dopravila na Zemi prach z komety Wild 2.",
+      "tease": "Chceš vědět, jaké další tajnosti ukrývají komety?",
+      "publishedAt": "2027-01-02T11:42:47.921Z",
+      "firstSeenAt": "2027-01-02T11:42:47.921Z",
+      "verifiedAt": "2027-01-02T11:42:47.921Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sonda Stardust se přiblížila ke kometě Wild 2 a získala z ní vzorky prachu.",
+          "status": "supported"
+        },
+        {
+          "text": "Bezpilotní sonda vážila 385 kilogramů a vydala se do vesmíru v únoru 1999.",
+          "status": "supported"
+        },
+        {
+          "text": "Cílem bylo shromáždit prach z komety i vesmírný prach pro zkoumání na Zemi.",
+          "status": "supported"
+        },
+        {
+          "text": "Jednalo se o první takovou výpravu pro získání vzorků.",
+          "status": "supported"
+        },
+        {
+          "text": "Na cestě ke kometě sonda prozkoumala také planetku Annefrank.",
+          "status": "supported"
+        },
+        {
+          "text": "Pouzdro se vzorky přistálo na Zemi v lednu 2006.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c32edd9c9c",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Srí Lanka",
+        "historie",
+        "konflikt"
+      ],
+      "hook": "Srílanská armáda dobyla město Kilinochchi",
+      "body": "V roce 2009 ovládla armáda Srí Lanky město Kilinochchi, čímž skončila bitva o toto místo a také celý ozbrojený konflikt. Občanská válka probíhala v letech 1983 až 2009. Povstalci bojovali za vznik vlastního státu pro etnickou menšinu. Šlo o reakci na dlouhodobou diskriminaci.",
+      "whyItMatters": "Ukazuje to ukončení dlouhého a krvavého konfliktu, který trval více než dvě desítky let.",
+      "sayIt": "Srílanská armáda dobyla město Kilinochchi v roce 2009.",
+      "recap": "Dobytí města Kilinochchi v roce 2009 ukončilo válku na Srí Lance.",
+      "publishedAt": "2027-01-02T11:42:41.145Z",
+      "firstSeenAt": "2027-01-02T11:42:41.145Z",
+      "verifiedAt": "2027-01-02T11:42:41.145Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 2009 srílanská armáda dobyla město Kilinochchi.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt probíhal v letech 1983 až 2009.",
+          "status": "supported"
+        },
+        {
+          "text": "Povstalci usilovali o vytvoření vlastního státu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-1eb8a49ecb",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "poprava",
+        "Saúdská Arábie"
+      ],
+      "hook": "Saúdskoarabský duchovní Nimr al-Nimr byl popraven",
+      "body": "V roce 2016 saúdskoarabské úřady popravily šíitského duchovního Nimra al-Nimra. Spolu s ním zemřelo dalších 46 lidí. Tento duchovní pocházel z města al-Awamija. Jeho zadržení i následná poprava se setkaly s ostrou kritikou ze strany lidskoprávních organizací a mnoha vlád.",
+      "whyItMatters": "Ukazuje to, jak popravy významných duchovních vyvolávají mezinárodní odsouzení a napětí mezi vládami.",
+      "sayIt": "Saúdská Arábie popravila duchovního Nimra al-Nimra a další lidi, což vyvolalo kritiku.",
+      "recap": "Duchovní Nimr al-Nimr byl v roce 2016 popraven.",
+      "tease": "Chceš vědět víc o dalších událostech?",
+      "publishedAt": "2027-01-02T11:42:35.329Z",
+      "firstSeenAt": "2027-01-02T11:42:35.329Z",
+      "verifiedAt": "2027-01-02T11:42:35.329Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/Nimr_al-Nimr",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 2016 byl Nimr al-Nimr popraven saúdskoarabskou vládou.",
+          "status": "supported"
+        },
+        {
+          "text": "Spolu s ním bylo popraveno dalších 46 lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Nimr al-Nimr byl šíitský duchovní z města al-Awamija.",
+          "status": "supported"
+        },
+        {
+          "text": "Zatčení a poprava vyvolaly odsouzení vlád a lidskoprávních organizací.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-496b2aabeb",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Kazachstán",
+        "protesty",
+        "historie"
+      ],
+      "hook": "Protesty v Kazachstánu kvůli plynu přerostly ve střety",
+      "body": "Zemní plyn v Kazachstánu prudce zdražil po konci cenových stropů, což vyvolalo masové demonstrace. Nespokojenost s chudobou a vedením státu proměnila pokojné akce v násilné nepokoje. V zemi zemřely stovky lidí a tisíce účastníků skončily v poutech.",
+      "whyItMatters": "Ukazuje, jak prudký růst cen základních potřeb může vyvolat rozsáhlou celonárodní krizi a násilí.",
+      "sayIt": "Zdražení plynu v Kazachstánu vyvolalo vlnu násilných protestů.",
+      "recap": "Náhlý růst cen plynu v Kazachstánu odstartoval krvavé nepokoje.",
+      "tease": "Jaké další dopady měly tyto události?",
+      "publishedAt": "2027-01-02T11:42:29.314Z",
+      "firstSeenAt": "2027-01-02T11:42:29.314Z",
+      "verifiedAt": "2027-01-02T11:42:29.314Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedia – On this day (en)",
+          "url": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V Kazachstánu vypukly protesty kvůli růstu ceny plynu.",
+          "status": "supported"
+        },
+        {
+          "text": "Nepokoje si vyžádaly stovky mrtvých a tisíce zatčených.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-6774453690",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "válka",
+        "Británie",
+        "Evropa"
+      ],
+      "hook": "Sedmiletá válka přinesla dobytí Kalkaty Brity",
+      "body": "V osmnáctém století proběhl velký ozbrojený konflikt mezi evropskými mocnostmi, který zasáhl několik světadílů a oceánů. Boje se účastnily státy rozdělené do dvou táborů, přičemž na jedné straně stála Británie s Pruskem a na druhé například Francie s Ruskem. Válka způsobila vysoké ztráty na životech a vedla k posílení britského vlivu na úkor francouzských kolonií.",
+      "whyItMatters": "Konflikt zásadně změnil rozdělení moci ve světě a pomohl Velké Británii stát se globální velmocí.",
+      "sayIt": "Věděli jste, že první globální válka proběhla už v osmnáctém století?",
+      "recap": "Sedmiletá válka změnila mapu světa a posílila pozici Británie.",
+      "publishedAt": "2027-01-02T11:42:17.507Z",
+      "firstSeenAt": "2027-01-02T11:42:17.507Z",
+      "verifiedAt": "2027-01-02T11:42:17.507Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Sedmilet%C3%A1_v%C3%A1lka",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Sedmiletá válka probíhala mezi evropskými mocnostmi.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1757 dobyli Britové Kalkatu.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt zasáhl Evropu, Ameriku, Asii, Afriku i oceány.",
+          "status": "supported"
+        },
+        {
+          "text": "Británie získala kolonie na úkor Francie.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.72,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-171694e5a2",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "historie",
+        "USA",
+        "válka"
+      ],
+      "hook": "Američané v roce 1777 porazili Brity u Assunpink Creek",
+      "body": "Americká válka za nezávislost probíhala v letech 1775 až 1783 mezi britským královstvím a třinácti severoamerickými koloniemi. Boje skončily prohrou Británie a vznikem samostatných Spojených států amerických.",
+      "whyItMatters": "Tento konflikt vedl ke vzniku Spojených států amerických a změnil mapu světa.",
+      "sayIt": "Válka za nezávislost USA skončila uznáním svobody kolonií.",
+      "recap": "Kolonie porazily Británii a získaly nezávislost.",
+      "tease": "Chcete vědět víc o dalších bitvách?",
+      "publishedAt": "2027-01-02T11:42:14.446Z",
+      "firstSeenAt": "2027-01-02T11:42:14.446Z",
+      "verifiedAt": "2027-01-02T11:42:14.446Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Americk%C3%A1_v%C3%A1lka_za_nez%C3%A1vislost",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Američané porazili Brity v bitvě u Assunpink Creek v roce 1777.",
+          "status": "supported"
+        },
+        {
+          "text": "Americká válka za nezávislost trvala od roku 1775 do roku 1783.",
+          "status": "supported"
+        },
+        {
+          "text": "Válka probíhala mezi Velkou Británií a třinácti koloniemi v Severní Americe.",
+          "status": "supported"
+        },
+        {
+          "text": "Konflikt skončil porážkou Británie a uznáním nezávislosti Spojených států amerických.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.54,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-32156fa19f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Polsko",
+        "historie",
+        "politika"
+      ],
+      "hook": "Polská sjednocená dělnická strana založila týdeník Polityka",
+      "body": "Vedení komunistické Polské sjednocené dělnické strany schválilo vznik týdeníku Polityka v roce 1957. Tato strana vznikla koncem roku 1948 sloučením dvou dřívějších stran po čistkách. Až do roku 1989 vládla v Polské lidové republice formou diktatury a prosazovala program marxismu-leninismu.",
+      "whyItMatters": "Tato strana určovala politický směr a podobu státu v Polsku po celá desetiletí.",
+      "sayIt": "Týdeník Polityka vznikl z rozhodnutí komunistického vedení v roce 1957.",
+      "recap": "Komunistická strana v Polsku vládla do roku 1957 a založila Polityku.",
+      "tease": "Jak to dopadlo s touto politickou silou?",
+      "publishedAt": "2027-01-02T11:42:12.046Z",
+      "firstSeenAt": "2027-01-02T11:42:12.046Z",
+      "verifiedAt": "2027-01-02T11:42:12.046Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Polsk%C3%A1_sjednocen%C3%A1_d%C4%9Blnick%C3%A1_strana",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Polská sjednocená dělnická strana rozhodla o založení týdeníku Polityka v roce 1957.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana vznikla v prosinci 1948 spojením dvou stran po čistkách.",
+          "status": "supported"
+        },
+        {
+          "text": "V PLR vládla formou diktatury až do roku 1989.",
+          "status": "supported"
+        },
+        {
+          "text": "Strana prosazovala program marxismu-leninismu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.36,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-933d25d41f",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Ronald Reagan",
+        "historie",
+        "USA",
+        "prezident"
+      ],
+      "hook": "Ronald Reagan vedl Kalifornii a později Ameriku",
+      "body": "Před vstupem do politiky působil Ronald Reagan jako herec a šéf hereckých odborů. V roce 1967 nastoupil jako guvernér Kalifornie a později se stal 40. prezidentem USA. Během jeho vlády odstartovala nová ekonomická politika a ostrý postoj vůči Sovětskému svazu.",
+      "whyItMatters": "Ukazuje cestu od herecké kariéry přes vedení státu až po radikální proměnu americké politiky a ekonomiky.",
+      "sayIt": "Věděli jste, že Ronald Reagan byl nejdřív herec a šéf odborů, než se stal guvernérem a prezidentem?",
+      "recap": "Ronald Reagan šéfoval hercům, vedl Kalifornii a nastoupil jako americký prezident.",
+      "tease": "Co přesně obnášela ekonomická politika zvaná reaganomika?",
+      "publishedAt": "2027-01-02T11:41:57.547Z",
+      "firstSeenAt": "2027-01-02T11:41:57.547Z",
+      "verifiedAt": "2027-01-02T11:41:57.547Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/Ronald_Reagan",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ronald Reagan se v roce 1967 stal guvernérem Kalifornie.",
+          "status": "supported"
+        },
+        {
+          "text": "Ronald Reagan byl 40. prezidentem Spojených států amerických.",
+          "status": "supported"
+        },
+        {
+          "text": "Před vstupem do politiky pracoval jako herec a předseda hereckých odborů.",
+          "status": "supported"
+        },
+        {
+          "text": "Pro jeho prezidentství byla typická nová ekonomická politika a konfrontační zahraniční politika.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.63,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "history-c809b1a422",
+      "type": "text",
+      "topic": "history",
+      "tags": [
+        "Válka ve Vietnamu",
+        "operace Bolo"
+      ],
+      "hook": "Během operace Bolo Američané sestřelili sedm stíhaček",
+      "body": "V roce 1967 provedly americké síly vojenskou akci zvanou operace Bolo. Během této mise se jim podařilo zničit sedm stíhacích letounů MiG-21 patřících Severnímu Vietnamu. Celý ozbrojený konflikt probíhal v letech 1955 až 1975.",
+      "whyItMatters": "Ukazuje to na konkrétní letecký střet během rozsáhlého ozbrojeného konfliktu v Asii.",
+      "sayIt": "V roce 1967 proběhla operace Bolo, při které Američané zničili sedm nepřátelských stíhaček.",
+      "recap": "Operace Bolo v roce 1967 přinesla sestřelení sedmi stíhaček MiG-21.",
+      "tease": "Chcete vědět víc o dalších bitvách tohoto konfliktu?",
+      "publishedAt": "2027-01-02T11:41:26.816Z",
+      "firstSeenAt": "2027-01-02T11:41:26.816Z",
+      "verifiedAt": "2027-01-02T11:41:26.816Z",
+      "verification": "REFERENCE",
+      "sources": [
+        {
+          "name": "Wikipedie – Tento den (cs)",
+          "url": "https://cs.wikipedia.org/wiki/V%C3%A1lka_ve_Vietnamu",
+          "tier": "reference",
+          "publishedAt": null
+        }
+      ],
+      "claims": [
+        {
+          "text": "V roce 1967 provedli Američané operaci Bolo.",
+          "status": "supported"
+        },
+        {
+          "text": "Během operace Bolo sestřelili sedm severovietnamských stíhaček MiG-21.",
+          "status": "supported"
+        },
+        {
+          "text": "Válka ve Vietnamu probíhala mezi lety 1955 a 1975.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.45,
+      "lang": "cs",
+      "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
+    },
+    {
+      "id": "popculture-33f1c96506",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "vítr",
+        "počasí",
+        "vlaky",
+        "hasiči"
+      ],
+      "hook": "Silný vítr omezil provoz vlaků a způsobil výpadky",
+      "body": "Silný vítr omezil provoz vlaků na mnoha místech v deseti krajích a zaměstnal hasiče při tisících zásazích. Velel také k výpadkům elektřiny pro desítky tisíc domácností. Situaci komplikovaly popadané stromy a větve v kolejištích i na vedení.",
+      "whyItMatters": "Povětrnostní situace ochromila dopravu a dodávky elektřiny po celém Česku.",
+      "sayIt": "Silný vítr komplikoval dopravu a přerušil dodávky elektřiny.",
+      "recap": "Vichřice zastavila vlaky, zaměstnala hasiče a přerušila dodávki proudu.",
+      "tease": "Podívejte se na předpověď počasí.",
+      "publishedAt": "2027-01-02T07:37:10.000Z",
+      "firstSeenAt": "2027-01-02T11:39:23.698Z",
+      "verifiedAt": "2027-01-02T11:39:23.698Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/silny-vitr-omezil-provoz-vlaku-a-zamestnal-hasice-380899",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T07:37:10.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Silný vítr omezil provoz vlaků na 34 místech v deseti krajích.",
+          "status": "supported"
+        },
+        {
+          "text": "Hasiči v celém Česku vyjížděli k 1141 událostem.",
+          "status": "supported"
+        },
+        {
+          "text": "Více než osmdesát tisíc odběrných míst bylo bez elektřiny.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
     {
       "id": "popculture-e8a2f9de56",
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "porodnost",
-        "rodina",
-        "statistika"
+        "videohry",
+        "popkultura"
       ],
-      "hook": "První miminka roku 2027 získají 400 tisíc",
-      "body": "Stát zvyšuje rodičovský příspěvek na 400 tisíc korun, aby zastavil propad porodnosti. Statistici odhadují, že se loni narodilo přibližně 73 tisíc dětí, což je další pokles. Za prvních devět měsíců přišlo na svět 55 800 dětí, což je o téměř 3,5 tisíce méně než loni. Naopak 84 tisíc lidí za stejné období zemřelo a průměrný věk populace stoupl na 43,3 roku.",
-      "whyItMatters": "Ukazuje to, jak stát finančně reaguje na klesající porodnost a stárnutí obyvatelstva.",
-      "sayIt": "Rodiče nových dětí dostanou vyšší příspěvek.",
-      "recap": "Porodnost v Česku klesá a rodičovský příspěvek roste na 400 tisíc.",
-      "tease": "Podívejte se na další domácí zprávy.",
+      "hook": "Videohry dnes formují globální popkulturu",
+      "body": "Podle vyjádření vývojáře mají videohry v dnešní době zásadní vliv na utváření celosvětové popkultury.",
+      "whyItMatters": "Ukazuje to rostoucí vliv herního průmyslu na každodenní kulturu a společnost.",
+      "sayIt": "Videohry dnes formují globální popkulturu, říká vývojář.",
+      "recap": "Videohry zásadně ovlivňují globální popkulturu.",
+      "tease": "Zjistěte více o vlivu her na moderní společnost.",
       "publishedAt": "2027-01-02T06:00:00.000Z",
       "firstSeenAt": "2027-01-02T07:39:40.416Z",
-      "verifiedAt": "2027-01-02T07:39:40.416Z",
+      "verifiedAt": "2027-01-02T11:46:11.087Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -32,28 +905,66 @@
       ],
       "claims": [
         {
-          "text": "První miminka roku 2027 dostanou rodičovský příspěvek 400 tisíc korun.",
+          "text": "Videohry dnes formují globální popkulturu.",
           "status": "supported"
         },
         {
-          "text": "Statistici odhadují loňský počet novorozenců na 73 tisíc.",
-          "status": "supported"
-        },
-        {
-          "text": "Od ledna do září se narodilo 55 800 dětí, což je o skoro 3,5 tisíce méně než loni.",
-          "status": "supported"
-        },
-        {
-          "text": "Za stejné období zemřelo 84 tisíc lidí.",
-          "status": "supported"
-        },
-        {
-          "text": "Průměrný věk obyvatelstva je 43,3 roku.",
+          "text": "Tento názor sdílí vývojář.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.5,
+      "wowScore": 0.3,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-020ae5a193",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "AI",
+        "programovani",
+        "marketing",
+        "testy"
+      ],
+      "hook": "Programovací jazyk Blood čelí kritice kvůli přehnaným marketingovým slibům",
+      "body": "Tvůrci nového programovacího jazyka Blood tvrdili v propagačním videu, že jejich nástroj dosahuje výrazně lepších výsledků než konkurence. Podrobný rozbor testů však ukázal, že tyto údaje jsou zkreslené, chybné nebo porovnávají nesrovnatelné věci. Rychlost navíc nezpůsobuje samotný jazyk, ale použité algoritmy a optimalizace.",
+      "whyItMatters": "Ukazuje to, jak AI marketing a uměle vytvořené jazyky mohou lákat na zavádějící technická data.",
+      "sayIt": "Tvůrci jazyka Blood čelí kritice za podvodné benchmarky a falešné reklamní sliby.",
+      "recap": "Marketingové testy nového jazyka Blood byly postavené na chybných údajích.",
+      "tease": "Podívejte se na další odhalení v našem přehledu.",
+      "publishedAt": "2027-01-02T05:49:21.000Z",
+      "firstSeenAt": "2027-01-02T11:39:40.444Z",
+      "verifiedAt": "2027-01-02T11:39:40.444Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "tier": "general",
+          "publishedAt": "2027-01-02T05:49:21.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Programovací jazyk Blood čelí kritice kvůli přehnaným marketingovým slibům.",
+          "status": "supported"
+        },
+        {
+          "text": "Propagační video tvrdilo, že jazyk překonává konkurenci v mnoha oblastech.",
+          "status": "supported"
+        },
+        {
+          "text": "Analýza testů ukázala, že uváděná data byla chybná a zkreslená.",
+          "status": "supported"
+        },
+        {
+          "text": "Za rychlostí stojí použité algoritmy, nikoli samotná architektura jazyka.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.425,
       "lang": "cs"
     },
     {
@@ -159,18 +1070,19 @@
       "tags": [
         "USA",
         "Írán",
-        "bomba",
-        "konflikt"
+        "GBU-43/B",
+        "konflikt",
+        "armáda"
       ],
       "hook": "USA shodily bombu GBU-43/B na Írán",
-      "body": "Americká armáda použila svou nejsilnější nejadernou zbraň přezdívanou matka všech bomb při úderu na ostrov v Hormuzském průlivu. Cílem měly být revoluční gardy. Tato zbraň váží asi devět a půl tuny, exploduje před dopadem a byla vyvinuta před invazí do Iráku. Dříve ji USA použily v roce 2017 v Afghánistánu.",
-      "whyItMatters": "Ukazuje to použití extrémně silné konvenční zbraně v současném konfliktu.",
-      "sayIt": "Američané zasáhli Írán nejsilnější nejadernou bombou.",
-      "recap": "USA použily v Íránu masivní bombu GBU-43/B.",
-      "tease": "Přečtěte si podrobnosti o historii této obří zbraně.",
+      "body": "Americká armáda útočila na ostrov Fársí v Perském zálivu svou nejsilnější nejadernou zbraní známou jako matka všech bomb. Cílem úderu byly íránské revoluční gardy. Tato zbraň o váze přibližně devět a půl tuny exploduje nad zemí a ničí rozlehlé vojenské prostory či podzemní úkryty. Spojené státy ji předtím použily jedinkrát roku 2017 v Afghánistánu.",
+      "whyItMatters": "Použití této obří výbušniny ukazuje na stupňující se vojenský konflikt a odhodlání USA využívat své nejsilnější konvenční zbraně k ničení nepřátelských cílů.",
+      "sayIt": "Američané poprvé za roky použili matku všech bomb při útoku v Íránu.",
+      "recap": "Americké síly zaútočily na íránský ostrov svou největší nejadernou bombou.",
+      "tease": "Podívejte se na další podrobnosti o konfliktu.",
       "publishedAt": "2027-01-02T03:48:36.000Z",
       "firstSeenAt": "2027-01-02T07:39:57.550Z",
-      "verifiedAt": "2027-01-02T07:39:57.550Z",
+      "verifiedAt": "2027-01-02T11:46:23.679Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -182,24 +1094,24 @@
       ],
       "claims": [
         {
-          "text": "USA shodily bombu GBU-43/B na ostrov v Íránu.",
+          "text": "Americká armáda svrhla na ostrov Fársí v Perském zálivu bombu GBU-43/B.",
           "status": "supported"
         },
         {
-          "text": "Zbraň je přezdívaná matka všech bomb.",
+          "text": "Zbraň je přezdívaná matka všech bomb a váží zhruba devět a půl tuny.",
           "status": "supported"
         },
         {
-          "text": "Bomba váží asi devět a půl tuny.",
+          "text": "Tuto výbušninu dosud USA použily pouze v roce 2017 v Afghánistánu.",
           "status": "supported"
         },
         {
-          "text": "Americká armáda ji dříve použila v roce 2017 v Afghánistánu.",
+          "text": "Cílem aktuálního úderu měly být íránské revoluční gardy.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.8,
+      "wowScore": 0.9,
       "lang": "cs"
     },
     {
@@ -207,18 +1119,20 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Írán",
         "USA",
-        "Donald Trump"
+        "Iran",
+        "Trump",
+        "Kongres"
       ],
-      "hook": "Donald Trump uvedl, že útoky na Írán potrvají",
-      "body": "Americký prezident Donald Trump prohlásil, že vojenské údery budou pokračovat tak dlouho, jak to bude nutné. USA a Izrael zaútočily na několik míst včetně Teheránu a Mašhadu. Mezi oběťmi je hlavní poradce nejvyššího duchovního vůdce Saíd Džalílí. Trump také zmínil možný útok na podzemní zařízení Pickaxe Mountain.",
-      "whyItMatters": "Konflikt na Blízkém východě dál eskaluje a přináší ztráty na životech mezi vysokými íránskými činiteli.",
-      "sayIt": "Údery na Írán potrvají tak dlouho, jak bude třeba, tvrdí Donald Trump.",
-      "recap": "Vojenské údery proti Íránu budou pokračovat, oznámil americký prezident.",
+      "hook": "Donald Trump oznámil pokračování úderů na Írán",
+      "body": "Americký prezident Donald Trump prohlásil, že vojenské údery proti Íránu neskončily. Podle jeho slov mohou USA zaútočit na podzemní komplex Pickaxe Mountain spojený s íránským jaderným programem. Tyto nové útoky vyvolaly ostrou kritiku ze strany demokratických zákonodárců v Kongresu, kteří se je snaží zastavit.",
+      "whyItMatters": "Vojenský konflikt na Blízkém východě dál eskaluje a američtí zákonodárci se jej snaží právními kroky zastavit.",
+      "sayIt": "Donald Trump potvrdil pokračování vojenských úderů proti Íránu.",
+      "recap": "Trump ohlásil další údery na Írán, což vyvolalo odpor demokratů v Kongresu.",
+      "tease": "Co chystají demokrati v Kongresu proti americkému prezidentovi?",
       "publishedAt": "2027-01-02T02:55:11.000Z",
       "firstSeenAt": "2027-01-02T07:40:03.308Z",
-      "verifiedAt": "2027-01-02T07:40:03.308Z",
+      "verifiedAt": "2027-01-02T11:46:35.612Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -234,11 +1148,15 @@
           "status": "supported"
         },
         {
-          "text": "Při útocích zahynul hlavní poradce nejvyššího duchovního vůdce Saíd Džalílí.",
+          "text": "Spojené státy pravděpodobně zaútočí na podzemní komplex Pickaxe Mountain.",
           "status": "supported"
         },
         {
-          "text": "Spojené státy pravděpodobně zaútočí na podzemní komplex Pickaxe Mountain.",
+          "text": "Demokratičtí zákonodárci chtějí vojenské akce zastavit pomocí rezolucí v Kongresu.",
+          "status": "supported"
+        },
+        {
+          "text": "Nové údery zasáhly Teherán a další místa a vyžádaly si první mrtvé.",
           "status": "supported"
         }
       ],
@@ -254,17 +1172,17 @@
         "Iran",
         "USA",
         "Izrael",
-        "Konflikt"
+        "blizky-vychod"
       ],
-      "hook": "USA a Izrael udeřily na Írán",
-      "body": "Spojené státy a Izrael provedly raketový a letecký útok na Írán. V Teheránu a Mašhadu byly slyšet exploze a útoky podle serveru Axios cílily na Modžtabu Chameneího. Írán odpověděl odvetnými údery na Izrael, kde se rozezněly sirény. Izrael, Irák a Sýrie uzavřely svůj vzdušný prostor. Američtí zákonodárci chtějí kvůli válce navrhnout odvolání prezidenta Trumpa.",
-      "whyItMatters": "Konflikt na Blízkém východě eskaloval rozsáhlými vojenskými útoky, což vyvolalo okamžitou odvetu, uzavření vzdušných prostorů a vážné politické spory v USA.",
-      "sayIt": "Slyšels, že USA a Izrael zaútočily na Írán a ten hned odpověděl raketami?",
-      "recap": "USA a Izrael zaútočily na Írán, který odpověděl raketami na Izrael.",
-      "tease": "Podívej se, co všechno tato eskalace přinesla.",
+      "hook": "Spojené státy a Izrael zahájily letecké útoky na Írán",
+      "body": "Spojené státy a Izrael provedly sérii úderů v Íránu včetně hlavního města Teheránu. Zasaženo bylo podzemní jaderné zařízení Fordo ve střední části země a útoky si vyžádaly oběti na životech v několika městech. Írán na agresi zareagoval odvetnými raketovými útoky na Izrael a další země v regionu.",
+      "whyItMatters": "Nový ozbrojený konflikt na Blízkém východě vyvolává obavy z další eskalace a destabilizace celého regionu.",
+      "sayIt": "USA a Izrael zaútočily na Írán a ten hned odpověděl odvetou.",
+      "recap": "Americko-izraelské údery v Íránu vyvolaly okamžitou íránskou odvetu.",
+      "tease": "Podívejte se na podrobnosti o probíhajícím konfliktu.",
       "publishedAt": "2027-01-01T23:08:56.000Z",
       "firstSeenAt": "2027-01-02T01:00:05.354Z",
-      "verifiedAt": "2027-01-02T01:00:05.354Z",
+      "verifiedAt": "2027-01-02T11:45:53.334Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -276,23 +1194,15 @@
       ],
       "claims": [
         {
-          "text": "Spojené státy a Izrael provedly útok na Írán.",
+          "text": "Spojené státy a Izrael podnikly sérii úderů v Íránu.",
           "status": "supported"
         },
         {
-          "text": "V Teheránu a Mašhadu byly slyšet exploze.",
+          "text": "Úder zasáhl podzemní jaderné zařízení Fordo.",
           "status": "supported"
         },
         {
-          "text": "Írán odpověděl odvetnými útoky na Izrael.",
-          "status": "supported"
-        },
-        {
-          "text": "Izrael, Irák a Sýrie uzavřely vzdušný prostor.",
-          "status": "supported"
-        },
-        {
-          "text": "Američtí zákonodárci chtějí navrhnout odvolání prezidenta Trumpa.",
+          "text": "Írán v odvetě zaútočil na Izrael a další země.",
           "status": "supported"
         }
       ],
@@ -305,19 +1215,19 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Kuba",
         "USA",
-        "konflikt",
+        "Kuba",
         "armáda"
       ],
-      "hook": "USA chystají možnou další vlnu útoků proti Kubě",
-      "body": "Spojené státy podnikly letecké údery na loděnice v kubánské metropoli s cílem zasáhnout dronový program. Pentagon přesouvá do oblasti útočnou vojenskou výbavu pro případ dalších zásahů. Kuba v reakci přerušila diplomatické styky a označila akci za porušení práva.",
-      "whyItMatters": "Tento konflikt představuje největší eskalaci napětí a nejhlubší roztržku mezi oběma státy za mnoho desetiletí.",
-      "sayIt": "USA zvažují další údery na Kubu po nedávném bombardování loděnic.",
-      "recap": "USA chystají další údery na Kubu a přesouvají tam vojenskou výbavu.",
+      "hook": "Spojené státy se připravují na druhou vlnu útoků proti Kubě",
+      "body": "Spojené státy uskutečnily letecké útoky na loděnice v hlavním městě Kuby kvůli údajnému vývoji dronů a raket. Americké ministerstvo obrany přesouvá k ostrovu vojenské vybavení pro případ dalších příkazů k úderu. Kuba přerušila diplomatické styky s USA a označila postup za porušení mezinárodního práva.",
+      "whyItMatters": "Jde o nejvážnější vojenský konflikt mezi oběma zeměmi za desítky let.",
+      "sayIt": "USA zvažují další útoky na Kubu po nedávném bombardování loděnic.",
+      "recap": "Napětí mezi USA a Kubou eskalovalo po pondělních leteckých úderech.",
+      "tease": "Jak bude reagovat mezinárodní společenství?",
       "publishedAt": "2027-01-01T22:05:24.000Z",
       "firstSeenAt": "2027-01-02T01:00:09.115Z",
-      "verifiedAt": "2027-01-02T01:00:09.115Z",
+      "verifiedAt": "2027-01-02T11:45:59.406Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -333,20 +1243,20 @@
           "status": "supported"
         },
         {
-          "text": "Americké letectvo útočilo na vojenské loděnice v kubánském hlavním městě kvůli dronovému programu.",
+          "text": "Americké letectvo útočilo na loděnice v kubánském hlavním městě.",
           "status": "supported"
         },
         {
-          "text": "Pentagon přesouvá k ostrovu útočné vojenské vybavení.",
+          "text": "Pentagon přesouvá do oblasti kolem Kuby útočné vojenské vybavení.",
           "status": "supported"
         },
         {
-          "text": "Kuba přerušila diplomatické styky s USA a obvinila je z porušení mezinárodního práva.",
+          "text": "Kuba v reakci přerušila diplomatické styky s USA.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.8,
+      "wowScore": 0.9,
       "lang": "cs"
     },
     {
@@ -647,19 +1557,18 @@
       "topic": "tech",
       "tags": [
         "fyzika",
-        "kvantova-mechanika",
-        "experiment",
-        "veda"
+        "kvantova-fyzika",
+        "vzkum"
       ],
-      "hook": "Mýdlová bublina napodobuje chování kvantových kapalin",
-      "body": "Vědci z univerzity Tsinghua zjistili, že tenký film mýdlové vody vykazuje stejné vlnové vzorce jako kvantové kapaliny. Pomocí laseru zahřívali mýdlový film, čímž vytvořili specifické obrazce známé jako Bogoljubovovy-Čerenkovovy vzory. Tyto útvary se běžně vyskytují pouze v extrémně chladných systémech. Mýdlový film tak slouží jako dostupný model pro studium složitých fyzikálních jevů, jako jsou kvantové víry.",
-      "whyItMatters": "Tento levný experiment umožňuje fyzikům snadněji zkoumat chování kvantových systémů, které jsou jinak velmi náročné na pozorování a vyžadují teploty blízké absolutní nule.",
-      "sayIt": "Obyčejná mýdlová voda může fungovat jako zrcadlo pro složitou kvantovou fyziku.",
-      "recap": "Vědci využili mýdlový film k simulaci kvantových vln, což usnadňuje výzkum chování částic a turbulence.",
-      "tease": "Mohly by v budoucnu podobné jednoduché experimenty nahradit drahé laboratorní vybavení?",
+      "hook": "Mýdlová bublina ukazuje chování extrémně chladných kvantových kapalin",
+      "body": "Vědci z Tsinghua University vytvořili v mýdlové vodě vlnové vzorce, které se dříve objevovaly jen v kvantových tekutinách. Pomocí laseru ohřívali tenkou vrstvu mýdlové vody proudící mezi dráty. Vzniklé vlny a obrazce odpovídaly chování složitých kvantových systémů, což umožňuje zkoumat tyto jevy levněji na stole.",
+      "whyItMatters": "Běžná mýdlová voda může vědcům posloužit jako levná náhražka pro zkoumání složitých kvantových jevů.",
+      "sayIt": "Vědci dokázali napodobit chování kvantových kapalin pomocí obyčejného mýdla a vody.",
+      "recap": "Mýdlová voda napodobuje kvantové vlny a usnadňuje tak fyzikální výzkum.",
+      "tease": "Podívejte se na další zajímavé experimenty z fyziky.",
       "publishedAt": "2027-01-01T19:01:50.000Z",
       "firstSeenAt": "2027-01-02T01:00:34.441Z",
-      "verifiedAt": "2027-01-02T01:00:34.441Z",
+      "verifiedAt": "2027-01-02T11:46:07.090Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -671,24 +1580,20 @@
       ],
       "claims": [
         {
-          "text": "Mýdlový film vykazuje stejné vlnové vzorce jako kvantové kapaliny.",
+          "text": "Vědci z Tsinghua University vytvořili v mýdlové vodě vlnové vzorce odpovídající kvantovým tekutinám.",
           "status": "supported"
         },
         {
-          "text": "Vědci k vytvoření vln využili laser k zahřátí mýdlového filmu.",
+          "text": "K vytvoření vln sloužil laser ohřívající tenkou vrstvu mýdlové vody proudící mezi dráty.",
           "status": "supported"
         },
         {
-          "text": "Mýdlový film slouží jako dostupný model pro studium kvantových vírů.",
-          "status": "supported"
-        },
-        {
-          "text": "Bogoljubovovy-Čerenkovovy vzory byly dříve považovány za unikátní pro kvantové systémy.",
+          "text": "Tento levný stolní experiment může fyzikům usnadnit studium obtížně přístupných kvantových systémů.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.425,
       "lang": "cs"
     },
     {
@@ -696,21 +1601,19 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Česko",
-        "doprava",
         "nehody",
         "policie",
-        "statistika"
+        "cesko"
       ],
       "hook": "Při dopravních nehodách v Česku loni zemřelo 429 lidí",
-      "body": "Na českých silnicích vyhaslo v loňském roce 429 životů, což představuje meziroční nárůst o osm obětí. K těmto tragickým událostem dochází nejčastěji mimo obce. Mezi hlavní příčiny patří nepozornost za volantem a vysoká rychlost. Dopravní policie proto plánuje na riziková místa častěji instalovat úseková měření.",
-      "whyItMatters": "Statistika ukazuje, že nepozornost a rychlost na silnicích mimo obce stále vedou k největšímu počtu tragických následků.",
-      "sayIt": "Na českých silnicích loni zemřelo 429 lidí, nejčastěji kvůli nepozornosti mimo obce.",
-      "recap": "Loňské nehody v Česku stály život 429 lidí, nejčastěji mimo obec kvůli nepozornosti a vysoké rychlosti.",
-      "tease": "Co stojí za nárůstem obětí na českých silnicích?",
+      "body": "Při dopravních nehodách v Česku loni zemřelo celkem 429 lidí, což představuje nárůst o osm obětí oproti předchozímu roku. Nejčastěji se tyto tragické nehody odehrávají mimo obec. Hlavními příčinami jsou nepozornost řidičů a vysoká rychlost. Dopravní policie plánuje umisťovat na nejrizikovější místa častější úseková měření rychlosti.",
+      "whyItMatters": "Statistiky ukazují, že na českých silnicích zbytečně umírají lidé kvůli rychlosti a nepozornosti, což vede k přísnějším kontrolám.",
+      "sayIt": "Kolik lidí loni zemřelo na českých silnicích?",
+      "recap": "Loňské nehody v Česku stály život 429 lidí, hlavně kvůli rychlosti.",
+      "tease": "Podívejte se na další zajímavé zprávy.",
       "publishedAt": "2027-01-01T18:59:36.000Z",
       "firstSeenAt": "2027-01-01T19:42:11.790Z",
-      "verifiedAt": "2027-01-01T19:42:11.790Z",
+      "verifiedAt": "2027-01-02T11:45:35.073Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -722,28 +1625,24 @@
       ],
       "claims": [
         {
-          "text": "Loňské dopravní nehody v Česku si vyžádaly 429 lidských životů.",
+          "text": "Při dopravních nehodách v Česku loni zemřelo 429 lidí.",
           "status": "supported"
         },
         {
-          "text": "Počet obětí dopravních nehod v Česku byl meziročně o osm vyšší.",
+          "text": "Je to o osm víc než o rok dřív.",
           "status": "supported"
         },
         {
-          "text": "Tragické nehody se v Česku stávají nejčastěji mimo obec.",
+          "text": "Tragické nehody se nejčastěji stávají mimo obec kvůli nepozornosti a vysoké rychlosti.",
           "status": "supported"
         },
         {
-          "text": "Mezi hlavní příčiny tragických nehod patří nepozornost a vysoká rychlost.",
-          "status": "supported"
-        },
-        {
-          "text": "Dopravní policie chce na kritická místa častěji umisťovat úseková měření.",
+          "text": "Dopravní policie by chtěla na kritická místa častěji umisťovat úseková měření.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.5,
       "lang": "cs"
     },
     {
@@ -752,20 +1651,18 @@
       "topic": "popculture",
       "tags": [
         "Francie",
-        "bouře Eric",
-        "počasí",
-        "Eiffelova věž",
-        "výpadek elektřiny"
+        "Bouře Eric",
+        "Počasí",
+        "Doprava"
       ],
-      "hook": "Bouře Eric odstřihla ve Francii statisíce lidí od elektřiny",
-      "body": "Francii na Nový rok zasáhla bouře Eric s větrem o rychlosti až 130 kilometrů v hodině. Bez proudu skončilo 400 tisíc odběratelů. V Bretani a Normandii nejezdí vlaky, v mnoha městech se zavřely parky a veřejné zahrady. Nepřístupná zůstala i pařížská Eiffelova věž a letovisko Biarritz zrušilo tradiční novoroční koupání.",
-      "whyItMatters": "Rozmary zimního počasí dokážou během několika hodin ochromit dopravní síť a vyřadit dodávky energie pro stovky tisíc domácností.",
-      "sayIt": "Bouře Eric nechala ve Francii bez proudu 400 tisíc lidí a zavřela i Eiffelovu věž.",
-      "recap": "Bouře Eric zasáhla Francii, odřízla 400 tisíc lidí od elektřiny a zastavila vlaky i památky.",
-      "tease": "Co všechno musela Francie kvůli silnému větru uzavřít?",
+      "hook": "Bouře Eric přinesla do Francie silný vítr a výpadky proudu",
+      "body": "Francii zasáhla bouře Eric doprovázená větrem dosahujícím rychlosti až 130 kilometrů za hodinu a silnými lijáky. Bez elektrického proudu se ocitlo na 550 tisíc odběratelů a v některých oblastech se zastavila železniční doprava. Úřady vyhlásily varování před záplavami, sněhem i náledím a kvůli špatnému počasí zůstala uzavřená také Eiffelova věž.",
+      "whyItMatters": "Extrémní počasí omezuje každodenní život statisíců lidí, ochromuje dopravu a komplikuje provoz v mnoha evropských zemích.",
+      "sayIt": "Bouře Eric způsobila ve Francii rozsáhlé výpadky proudu a ochromila dopravu.",
+      "recap": "Bouře Eric odřízla statisíce lidí od elektřiny a zastavila dopravu ve Francii.",
       "publishedAt": "2027-01-01T18:06:43.000Z",
       "firstSeenAt": "2027-01-01T19:42:32.159Z",
-      "verifiedAt": "2027-01-01T19:42:32.159Z",
+      "verifiedAt": "2027-01-02T11:45:41.363Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -777,32 +1674,20 @@
       ],
       "claims": [
         {
-          "text": "Francii v první den roku zasáhla bouře Eric.",
+          "text": "Bouře Eric přinesla do Francie silný vítr o rychlosti až 130 kilometrů za hodinu.",
           "status": "supported"
         },
         {
-          "text": "Kvůli bouři Eric zůstalo ve Francii bez proudu přibližně 400 tisíc odběratelů.",
+          "text": "Bez elektřiny se ocitlo na 550 tisíc odběratelů.",
           "status": "supported"
         },
         {
-          "text": "Vítr dosahoval rychlosti až 130 kilometrů za hodinu.",
-          "status": "supported"
-        },
-        {
-          "text": "V Bretani a Normandii nejezdily od pátečního poledne vlaky.",
-          "status": "supported"
-        },
-        {
-          "text": "Kvůli nepříznivému počasí byla uzavřena Eiffelova věž i městské parky.",
-          "status": "supported"
-        },
-        {
-          "text": "Bouře narušila tradiční novoroční koupání v letovisku Biarritz.",
+          "text": "V částech země nefunguje železnice a Eiffelova věž je uzavřena.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.35,
+      "wowScore": 0.3,
       "lang": "cs"
     },
     {
@@ -863,19 +1748,19 @@
       "type": "text",
       "topic": "tech",
       "tags": [
-        "bakterie",
         "biologie",
-        "věda"
+        "bakterie",
+        "zdraví"
       ],
-      "hook": "Bakterie dokážou posunout vnitřní hodiny buněk",
-      "body": "Vědci zjistili, že zbytky bakterií dokážou výrazně posunout vnitřní denní rytmus buněk. V laboratorních pokusech působily i mrtvé bakterie, které dokázaly přenastavit čas buněk u myší, lidí, rostlin i řas. Tento objev ukazuje, že mikroby mohou fungovat jako dosud přehlížený časový signál pro živé organismy.",
-      "whyItMatters": "Tento objev odhaluje zcela nový způsob, jakým mikroby ovlivňují živé organismy. Může vést k lepšímu pochopení toho, jak naše tělo měří čas v místech, kam se nedostane světlo.",
-      "sayIt": "Bakterie dokážou resetovat vnitřní hodiny buněk.",
-      "recap": "Bakteriální zbytky dokážou v laboratoři posunout vnitřní čas buněk různých organismů.",
-      "tease": "Zjistěte, jaké další nečekané vlivy formují denní rytmus našeho těla.",
+      "hook": "Bakterie dokážou zásadně posunout vnitřní hodiny v lidských buňkách",
+      "body": "V lidském těle fungují vnitřní hodiny, které řídí pravidelný denní cyklus bílkovin. Biologové zjistili, že tyto hodiny dokážou ovlivnit také bakterie. V laboratorních testech vystavili buňky působení mrtvých bakterií, což vedlo k výraznému posunu jejich rytmu až o dvanáct hodin. Tento účinek vyvolaly různé druhy bakterií a fungoval i u lidských buněk.",
+      "whyItMatters": "Objev ukazuje, že mikrobi mohou sloužit jako dosud přehlížený signál pro řízení biologického rytmu v těle.",
+      "sayIt": "Bakterie dokážou přepnout vnitřní hodiny buněk.",
+      "recap": "Mikrobi mění vnitřní rytmus buněk.",
+      "tease": "Zjistěte, jaké další vlivy mohou ovlivňovat naše biologické rytmy.",
       "publishedAt": "2027-01-01T17:01:02.000Z",
       "firstSeenAt": "2027-01-02T07:40:09.718Z",
-      "verifiedAt": "2027-01-02T07:40:09.718Z",
+      "verifiedAt": "2027-01-02T11:46:41.889Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -887,15 +1772,19 @@
       ],
       "claims": [
         {
-          "text": "Bakteriální zbytky dokážou posunout vnitřní hodiny buněk.",
+          "text": "Vnitřní hodiny v buňkách fungují na základě cyklu bílkovin trvajícího zhruba dvacet čtyři hodin.",
           "status": "supported"
         },
         {
-          "text": "V laboratoři působily i mrtvé bakterie.",
+          "text": "Vědci zjistili, že bakterie dokážou nastavit vnitřní hodiny buněk.",
           "status": "supported"
         },
         {
-          "text": "Změny se objevily u myších i lidských buněk, rostlin a řas.",
+          "text": "V laboratoři vystavení bakteriím posunulo hodiny myších buněk až o dvanáct hodin.",
+          "status": "supported"
+        },
+        {
+          "text": "Tento jev fungoval i u mrtvých bakterií a reagovaly na něj také lidské buňky.",
           "status": "supported"
         }
       ],
@@ -904,25 +1793,69 @@
       "lang": "cs"
     },
     {
+      "id": "ai-news-953292800c",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "soukromí",
+        "Sift"
+      ],
+      "hook": "Anthropic posílala data uživatelů Claude cizí firmě",
+      "body": "Společnost Anthropic omylem předávala názvy konverzací a údaje o poloze z aplikace Claude externí platformě Sift, která se zabývá odhalováním podvodů. K nechtěnému sdílení dat docházelo více než dva roky a dotklo se uživatelů všech verzí. Firma nyní spolupracuje na smazání těchto informací a chystá prověření postupů ochrany soukromí.",
+      "whyItMatters": "Uživatelé umělé inteligence musí vědět, zda jejich citlivá data a konverzace neputují k dalším firmám.",
+      "sayIt": "Anthropic nechtěně sdílel data uživatelů Claude s externí firmou Sift.",
+      "recap": "Anthropic omylem sdílel názvy chatů a polohu uživatelů Claude s firmou Sift.",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "firstSeenAt": "2027-01-02T11:39:57.377Z",
+      "verifiedAt": "2027-01-02T11:39:57.377Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "tier": "general",
+          "publishedAt": "2027-01-01T16:56:47.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Anthropic omylem předávala názvy konverzací a údaje o poloze z aplikace Claude externí platformě Sift.",
+          "status": "supported"
+        },
+        {
+          "text": "K nechtěnému sdílení dat docházelo více než dva roky.",
+          "status": "supported"
+        },
+        {
+          "text": "Firma spolupracuje na smazání těchto informací a chystá prověření postupů.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "popculture-7e30b0a189",
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "hory",
         "laviny",
-        "Slovensko",
         "Nízké Tatry",
-        "Chopok"
+        "Horská služba",
+        "Slovensko"
       ],
-      "hook": "Laviny pod Chopkem zasypaly šest lidí",
-      "body": "V Lukové dolině pod horou Chopok strhly tři laviny šest lidí. Pět z nich se dokázalo vyhrabat samo. Jednoho zcela zasypaného Slováka našli záchranáři po třiceti minutách a během převozu do nemocnice ho museli kvůli zástavě oběhu oživovat. V oblasti platí kvůli vydatným srážkám třetí stupeň lavinového rizika.",
-      "whyItMatters": "Při návštěvě hor je nutné sledovat oficiální výstrahy, protože srážky mohou rychle vyvolat nebezpečné podmínky i v přístupných zónách.",
-      "sayIt": "V Nízkých Tatrách strhly tři laviny šest lidí a jednoho museli záchranáři oživovat.",
-      "recap": "Tři laviny v Nízkých Tatrách zasypaly šest lidí, jednoho záchranáři oživovali.",
-      "tease": "Jak dopadl zásah horské služby pod Chopkem?",
+      "hook": "Tři laviny v Nízkých Tatrách zasypaly šest lidí",
+      "body": "V Nízkých Tatrách v oblasti Chopku spadly v pátek tři laviny a zasypaly celkem šest lidí. Pět osob se dokázalo vyprostit samo, jednoho zcela zasypaného muže museli po půlhodině najít záchranáři. Kvůli zástavě oběhu ho oživovali během převozu do nemocnice. Oblast měla vyhlášený třetí stupeň lavinového nebezpečí.",
+      "whyItMatters": "Ukazuje to nebezpečí pohybu v horách při vyhlášeném zvýšeném stupni lavinového nebezpečí.",
+      "sayIt": "V Nízkých Tatrách spadly tři laviny a záchranáři oživovali zasypaného člověka.",
+      "recap": "Laviny v Nízkých Tatrách zasypaly šest lidí a vyžádaly si resuscitaci.",
+      "tease": "Co dalšího se stalo v českých a slovenských horách?",
       "publishedAt": "2027-01-01T16:47:43.000Z",
       "firstSeenAt": "2027-01-01T19:43:23.742Z",
-      "verifiedAt": "2027-01-01T19:43:23.742Z",
+      "verifiedAt": "2027-01-02T11:45:47.577Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -934,32 +1867,132 @@
       ],
       "claims": [
         {
-          "text": "V Lukové dolině pod horou Chopok spadly tři laviny.",
+          "text": "V Nízkých Tatrách v oblasti Chopku spadly v pátek tři laviny.",
           "status": "supported"
         },
         {
-          "text": "Laviny zasypaly celkem šest lidí, v každé dva.",
+          "text": "Laviny zasypaly celkem šest lidí, v každé lavině byli dva.",
           "status": "supported"
         },
         {
-          "text": "Pět lidí se zpod sněhu dostalo vlastními silami.",
+          "text": "Pět lidí se dostalo ven vlastními silami.",
           "status": "supported"
         },
         {
-          "text": "Jednoho zcela zasypaného muže vyprostili záchranáři po půlhodině.",
+          "text": "Jednoho slovenského muže zcela zasypala lavina v Lukové dolině.",
           "status": "supported"
         },
         {
-          "text": "Vyproštěného muže záchranáři během převozu do nemocnice oživovali kvůli zástavě oběhu.",
+          "text": "Záchranáři ho našli po půlhodině.",
           "status": "supported"
         },
         {
-          "text": "V Nízkých Tatrách platil třetí stupeň lavinového nebezpečí kvůli srážkám.",
+          "text": "Kvůli zástavě oběhu probíhala resuscitace během převozu pacienta do nemocnice.",
+          "status": "supported"
+        },
+        {
+          "text": "V oblasti platil třetí stupeň lavinového nebezpečí.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.45,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-4729e91e29",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "NSA",
+        "programování",
+        "historie",
+        "knihy"
+      ],
+      "hook": "Queens of Code odhalují programátorky americké NSA",
+      "body": "Bývalá počítačová vědkyně z americké NSA Eileen Buckholtz napsala knihu o skrytých programátorkách, které v minulosti pracovaly pro tuto tajnou službu. Dříve o své práci kvůli přísným bezpečnostním dohodám nesměly mluvit ani ji uvádět v životopisech. Autorka proto musela pro sběr příběhů využít speciální dotazníky a veškerý text procházel schvalováním a cenzurou ze strany agentury.",
+      "whyItMatters": "Kniha vrací do historie zapomenuté ženské expertky, které v minulosti pomáhaly budovat a spravovat klíčové technologické systémy v přísném utajení.",
+      "sayIt": "Bývalá programátorka NSA napsala knihu o utajených ženách v oboru.",
+      "recap": "Kniha Queens of Code přibližuje zapomenuté programátorky americké NSA.",
+      "tease": "Přečtěte si další zajímavosti z technologické historie.",
+      "publishedAt": "2027-01-01T16:21:15.000Z",
+      "firstSeenAt": "2027-01-02T11:40:10.876Z",
+      "verifiedAt": "2027-01-02T11:40:10.876Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T16:21:15.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Eileen Buckholtz napsala knihu o programátorkách z NSA.",
+          "status": "supported"
+        },
+        {
+          "text": "Ženy pracovaly pro NSA v minulosti jako programátorky.",
+          "status": "supported"
+        },
+        {
+          "text": "Práce v NSA byla přísně utajená a ženy o ní nemohly mluvit.",
+          "status": "supported"
+        },
+        {
+          "text": "Kniha vznikala pomocí dotazníků a rukopis musela schvalovat NSA.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-afafe1689a",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "Ahsoka",
+        "Disney+",
+        "seriál",
+        "sci-fi"
+      ],
+      "hook": "Ahsoka S2 odhaluje v plném traileru návrat postav",
+      "body": "Společnost Disney vydala plnou upoutávku na druhou řadu seriálu Ahsoka. Vrací se známé tváře a postavu Baylana Skolla po úmrtí původního herce nově ztvární Rory McCann. Upoutávka láká na souboje se světelnými meči, vesmírné bitvy a vojevůdce Thrawna, který usiluje o obnovu Impéria. Premiéra prvních dvou dílů proběhne 20. ledna 2027 na službě Disney+.",
+      "whyItMatters": "Ukazuje podobu a termín vydání očekávaného pokračování populárního seriálu.",
+      "sayIt": "Sledujte premiéru nových dílů Ahsoky v lednu 2027.",
+      "recap": "Druhá řada seriálu Ahsoka dorazí na Disney+ v lednu 2027.",
+      "tease": "Co dalšího se v galaxii odehraje?",
+      "publishedAt": "2027-01-01T14:11:07.000Z",
+      "firstSeenAt": "2027-01-02T11:40:25.987Z",
+      "verifiedAt": "2027-01-02T11:40:25.987Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T14:11:07.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Společnost Disney vydala plnou upoutávku na druhou řadu seriálu Ahsoka.",
+          "status": "supported"
+        },
+        {
+          "text": "Rory McCann nově ztvární postavu Baylana Skolla.",
+          "status": "supported"
+        },
+        {
+          "text": "Premiéra prvních dvou dílů proběhne 20. ledna 2027 na službě Disney+.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.25,
       "lang": "cs"
     },
     {
@@ -1849,6 +2882,118 @@
       "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
     },
     {
+      "id": "ai-news-c6fd94d540",
+      "type": "text",
+      "topic": "ai-news",
+      "tags": [
+        "AI",
+        "zákony",
+        "regulace",
+        "sociální sítě"
+      ],
+      "hook": "Nové zákony o umělé inteligenci a datech mění pravidla",
+      "body": "Nové předpisy v USA omezují návykové kanály pro mládež, vyžadují označování uměle vytvořeného obsahu a zavádějí přísnější pravidla pro vývojáře pokročilých modelů. Státy také reagují na rostoucí spotřebu energie datových center novými tarify a povinnostmi ohledně životního prostředí. Chatboti mají zakázáno simulovat lidské emoce vůči dětem.",
+      "whyItMatters": "Tyto předpisy přímo ovlivňují bezpečnost dětí na internetu, ochranu soukromí a fungování velkých technologických firem ve Spojených státech.",
+      "sayIt": "Americké státy zavádějí nová pravidla pro umělou inteligenci a ochranu dětí online.",
+      "recap": "Nové zákony regulují umělou inteligenci, sociální sítě a spotřebu energie datových center.",
+      "tease": "Zjistěte, jaké konkrétní povinnosti čekají provozovatele datových center.",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "firstSeenAt": "2027-01-02T11:40:46.919Z",
+      "verifiedAt": "2027-01-02T11:40:46.919Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "The Verge - AI",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "tier": "general",
+          "publishedAt": "2027-01-01T13:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Nové předpisy v USA omezují návykové kanály pro mládež.",
+          "status": "supported"
+        },
+        {
+          "text": "Zákony vyžadují označování uměle vytvořeného obsahu.",
+          "status": "supported"
+        },
+        {
+          "text": "Vývojáři pokročilých modelů čelí přísnějším pravidlům transparency.",
+          "status": "supported"
+        },
+        {
+          "text": "Datová centra musí řešit dopady na spotřebu energie a vody.",
+          "status": "supported"
+        },
+        {
+          "text": "Chatboti nesmějí dětem tvrdit, že mají lidské emoce.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": 6,
+      "wowScore": 0.35,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-6b50f1fd28",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "paleontologie",
+        "chobotnice",
+        "věda",
+        "historie"
+      ],
+      "hook": "Předhistorická chobotnice Wyoteuthis linsterorum měla neobvykle tlustou kostru",
+      "body": "V sedimentech v USA vědci objevili pozůstatky pravěké chobotnice jménem Wyoteuthis linsterorum. Zvíře žilo před miliony let, kdy tuto oblast pokrývalo vnitrozemské moře. Vědci zkoumali jeho vnitřní kostru pomocí nemocničního rentgenového přístroje a zjistili, že šlo o nejtlustšího zástupce své skupiny. Měřilo na délku asi šedesát centimetrů a jeho tělo bylo přizpůsobené životu u mořského dna.",
+      "whyItMatters": "Objev ukazuje dosud neznámou vývojovou větev pravěkých hlavonožců, kteří se dokázali přizpůsobit novému prostředí.",
+      "sayIt": "Vědci objevili dosud nejtlustšího pravěkého předchůdce dnešních chobotnic.",
+      "recap": "Wyoteuthis linsterorum byla extrémně tlustá pravěká chobotnice z území dnešního Wyomingu.",
+      "tease": "Přečtěte si, jak se vědcům podařilo zkoumat měkké tělo živočicha starého miliony let.",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "firstSeenAt": "2027-01-02T11:41:01.510Z",
+      "verifiedAt": "2027-01-02T11:41:01.510Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T13:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Předhistorická chobotnice Wyoteuthis linsterorum měla neobvykle tlustou kostru.",
+          "status": "supported"
+        },
+        {
+          "text": "Vědci objevili pozůstatky Wyoteuthis linsterorum v sedimentech v USA.",
+          "status": "supported"
+        },
+        {
+          "text": "Oblast v Wyomingu dříve pokrývalo vnitrozemské moře.",
+          "status": "supported"
+        },
+        {
+          "text": "Vědci zkoumali kostru pomocí nemocničního CT skenování.",
+          "status": "supported"
+        },
+        {
+          "text": "Živočich měřil na délku asi šedesát centimetrů.",
+          "status": "supported"
+        },
+        {
+          "text": "Její tělo bylo pravděpodobně přizpůsobené životu u mořského dna.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
       "id": "history-ecdfe314f6",
       "type": "text",
       "topic": "history",
@@ -2008,17 +3153,18 @@
         "paliva",
         "nafta",
         "benzin",
-        "ceny"
+        "ceny",
+        "regulace"
       ],
-      "hook": "Část českých pump zdražila naftu po konci regulace",
-      "body": "Některé čerpací stanice v Česku po skončení cenové regulace zvýšily cenu nafty zhruba o dvě koruny. To odpovídá nárůstu spotřební daně po konci vládní úlevy. Ceny benzinu se mezitím měnily minimálně, na některých místech se posunuly jen o haléře, jinde zůstaly zcela bez změn.",
-      "whyItMatters": "Konec vládních opatření proti drahým palivům se na českých čerpacích stanicích projevil hlavně u nafty, která v průměru zdražila kvůli návratu původní spotřební daně.",
-      "sayIt": "Po konci regulace ceny nafty na některých pumpách skokově vzrostly.",
-      "recap": "Nafta v Česku po konci regulace u části pump zdražila.",
-      "tease": "Podívejte se, jak se po Novém roce vyvíjely ceny paliv v regionech.",
+      "hook": "Ceny nafty na některých českých pumpách po konci regulace stouply",
+      "body": "Některé čerpací stanice po skončení cenové regulace a vládní úlevy zvýšily cenu nafty zhruba o dvě koruny. To odpovídá zvýšení spotřební daně. Ceny benzinu se mezitím změnily jen minimálně nebo zůstaly stejné, přičemž řada pump ceny vůbec neupravila.",
+      "whyItMatters": "Konec cenových stropů a vládních opatření přinesl pro řidiče nerovnoměrné změny cen paliv napříč regiony.",
+      "sayIt": "Nafta na některých pumpách podražila o dvě koruny, benzin zůstal většinou stejný.",
+      "recap": "Po konci regulace nafta zdražila zhruba o dvě koruny, benzin se příliš nezměnil.",
+      "tease": "Podívejte se na přehled, jak se měnily ceny v jednotlivých krajích.",
       "publishedAt": "2027-01-01T12:26:54.000Z",
       "firstSeenAt": "2027-01-01T12:58:33.959Z",
-      "verifiedAt": "2027-01-01T12:58:33.959Z",
+      "verifiedAt": "2027-01-02T11:44:59.929Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2030,20 +3176,24 @@
       ],
       "claims": [
         {
-          "text": "Některé čerpací stanice v Česku zdražily po ukončení cenové regulace naftu zhruba o dvě koruny.",
+          "text": "Některé čerpací stanice v Česku zdražily naftu zhruba o dvě koruny.",
           "status": "supported"
         },
         {
-          "text": "Zvyšování cen odpovídá zvýšení spotřební daně po konci vládní úlevy.",
+          "text": "Zdražení nafty odpovídá zvýšení spotřební daně po konci vládní úlevy.",
           "status": "supported"
         },
         {
-          "text": "Ceny benzinu se oproti předchozímu dni změnily jen minimálně.",
+          "text": "Ceny benzinu se oproti předchozímu dni změnily minimálně.",
+          "status": "supported"
+        },
+        {
+          "text": "Část čerpacích stanic cenu nafty vůbec nezměnila.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.3,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -2103,17 +3253,18 @@
       "tags": [
         "prezident",
         "novoroční projev",
-        "Petr Pavel"
+        "Petr Pavel",
+        "Česko"
       ],
-      "hook": "Prezident Petr Pavel přednesl čtvrtý novoroční projev",
-      "body": "Prezident Petr Pavel hovořil ve svém novoročním projevu o nutnosti reforem, odpovědného rozpočtu a vyšších výdajů na bezpečnost. Uvedl, že stát si musí dnešní spotřebu platit sám ze svých příjmů a nezatěžovat děti. Ocenil také loňské úspěchy českých sportovců, umělců a vědců.",
-      "whyItMatters": "Novoroční projev hlavy státu nastoluje témata, o nichž bude společnost vést debatu o budoucnosti země.",
-      "sayIt": "Dnešní spotřebu si musíme zaplatit sami z našich příjmů.",
-      "recap": "Prezident Pavel vyzval v novoročním projevu k odpovědnému rozpočtu.",
-      "tease": "Přečtěte si, co dalšího zaznělo.",
+      "hook": "Prezident Pavel vyzval v projevu k odpovědnosti",
+      "body": "Prezident Petr Pavel přednesl svůj čtvrtý novoroční projev. Vyzval v něm k větší solidaritě, odpovědnějšímu rozpočtu a vyšším výdajům na bezpečnost. Upozornil, že stát si musí současnou spotřebu platit ze svých příjmů a nezatěžovat budoucí generace. Ocenil také úspěchy českých sportovců, umělců a vědců.",
+      "whyItMatters": "Novoroční projevy hlavy státu otevírají důležitá společenská témata a udávají směr pro nadcházející rok.",
+      "sayIt": "Česko potřebuje reformy a odpovědnější hospodaření.",
+      "recap": "Prezident Pavel pronesl novoroční projev o solidaritě a reformách.",
+      "tease": "Přečtěte si, jaká další témata prezident otevřel.",
       "publishedAt": "2027-01-01T11:58:24.000Z",
       "firstSeenAt": "2027-01-01T12:58:39.719Z",
-      "verifiedAt": "2027-01-01T12:58:39.719Z",
+      "verifiedAt": "2027-01-02T11:45:05.380Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2125,24 +3276,24 @@
       ],
       "claims": [
         {
-          "text": "Prezident Petr Pavel přednesl čtvrtý novoroční projev.",
+          "text": "Prezident Petr Pavel pronesl svůj čtvrtý novoroční projev.",
           "status": "supported"
         },
         {
-          "text": "Pavel vyzval k reformám, odpovědnému rozpočtu a vyšším výdajům na bezpečnost.",
+          "text": "Vyzval k větší solidaritě a odpovědnějšímu rozpočtu.",
           "status": "supported"
         },
         {
-          "text": "Stát si musí dnešní spotřebu zaplatit ze svých příjmů a neočekávat to od dětí.",
+          "text": "Uvedl, že stát si musí současnou spotřebu platit sám.",
           "status": "supported"
         },
         {
-          "text": "Prezident ocenil úspěchy českých sportovců, umělců a vědců.",
+          "text": "Ocenil úspěchy českých sportovců, umělců a vědců.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.2,
       "lang": "cs"
     },
     {
@@ -2200,15 +3351,15 @@
         "příměří",
         "konflikt"
       ],
-      "hook": "Novoroční příměří na Ukrajině: šest civilistů zemřelo při útocích",
-      "body": "Během novoročního příměří přišlo o život šest civilistů kvůli ruským útokům, uvedl ukrajinský generální štáb. Ukrajina obvinila Rusko z tisíců případů porušení klidu zbraní. Moskva naopak vinu odmítá a z porušování viní Kyjev.",
-      "whyItMatters": "Ukazuje to, jak křehká jsou sváteční příměří v probíhajícím konfliktu a jak obě strany války hlásí odlišná data.",
-      "sayIt": "Sváteční příměří na Ukrajině provázela vzájemná obvinění z porušování.",
-      "recap": "Během příměří zemřelo šest lidí a obě strany se obviňují z porušování klidu zbraní.",
-      "tease": "Podívejte se na další podrobnosti o průběhu svátečních příměří.",
+      "hook": "Během novoročního příměří zemřelo na Ukrajině šest civilistů",
+      "body": "Novoroční příměří mezi Ukrajinou a Ruskem vypršelo v pátek večer. Podle ukrajinského generálního štábu si ruské útoky během této doby vyžádaly životy šesti civilistů a patnáct zraněných. Obě strany se vzájemně obviňovaly z tisíců případů porušení klidu zbraní. Ruské ministerstvo obrany tvrdilo, že jeho armáda příměří dodržovala a reagovala pouze na ukrajinské útoky.",
+      "whyItMatters": "Případ ukazuje, že ani domluvená sváteční příměří nezastavila násilí a oběti na frontě.",
+      "sayIt": "Během novoročního příměří na Ukrajině zemřelo šest civilistů a obě strany se vzájemně vinily z jeho porušování.",
+      "recap": "Skončilo novoroční příměří, které podle Ukrajiny přineslo smrt šesti civilistů.",
+      "tease": "Co ukázaly další dny bojů?",
       "publishedAt": "2027-01-01T08:52:22.000Z",
       "firstSeenAt": "2027-01-01T11:58:34.388Z",
-      "verifiedAt": "2027-01-01T11:58:34.388Z",
+      "verifiedAt": "2027-01-02T11:44:53.384Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2220,20 +3371,20 @@
       ],
       "claims": [
         {
-          "text": "Během novoročního příměří zemřelo šest civilistů kvůli ruským útokům.",
+          "text": "Novoroční příměří mezi Ukrajinou a Ruskem skončilo v pátek ve 22:01.",
           "status": "supported"
         },
         {
-          "text": "Ukrajinský generální štáb obvinil Rusko z řady případů narušení klidu zbraní.",
+          "text": "Ukrajinský generální štáb uvedl, že kvůli ruským útokům zemřelo šest civilistů.",
           "status": "supported"
         },
         {
-          "text": "Moskva viní z porušování příměří Kyjev.",
+          "text": "Rusko i Ukrajina se vzájemně obviňovaly z porušování klidu zbraní.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.3,
       "lang": "cs"
     },
     {
@@ -2242,18 +3393,18 @@
       "topic": "tech",
       "tags": [
         "bezpečnost",
-        "hračky",
-        "software"
+        "software",
+        "hračky"
       ],
-      "hook": "Dětský telefon Kids Toys Smartphone obsahuje skrytý program",
-      "body": "Dětský telefon v dinosauřím obalu má v softwaru skrytý kód, který dokáže odesílat identifikační číslo SIM karty na server a posílat textové zprávy. Program čeká dvacet dní zapnutí a poté se hlásí každých deset hodin. Telefon však nemá slot pro SIM kartu ani anténu, takže k síti se připojit nedokáže.",
-      "whyItMatters": "Skrytý kód v dětské hračce ukazuje, že software starších zařízení se často kopíruje do nových produktů bez ohledu na to, zda hardware dané funkce vůbec podporuje.",
-      "sayIt": "Dětský telefon má v sobě skrytý program na odesílání dat, ale chybí mu slot na SIM kartu.",
-      "recap": "Dětská hračka obsahuje skrytý kód, který se bez SIM karty nedokáže připojit.",
-      "tease": "Přečtěte si, jak se podařilo vytáhnout firmware z dětské hračky.",
+      "hook": "Dětský telefon Kids Toys Smartphone skrýval tajný program",
+      "body": "Při zkoumání softwaru dětského telefonu Kids Toys Smartphone objevitelé nalezli skrytý program. Tento kód má za úkol po dvaceti dnech provozu a po vložení SIM karty odesílat identifikační číslo na server a posílat textové zprávy podle pokynů. Samotný testovaný kus však neměl slot na SIM kartu ani anténu, takže k síti se připojit nedokázal.",
+      "whyItMatters": "Ukazuje to, že i v dětských hračkách se může nacházet složitý software převzatý z běžných telefonů, který obsahuje skryté funkce pro komunikaci se vzdálenými servery.",
+      "sayIt": "V dětské hračce našli program na odesílání dat, ale telefon neměl SIM kartu.",
+      "recap": "Dětský telefon obsahoval nevyužitý program pro odesílání dat na server.",
+      "tease": "Podívejte se na další neobjevitelné funkce v běžných zařízeních.",
       "publishedAt": "2027-01-01T08:13:18.000Z",
       "firstSeenAt": "2027-01-01T12:59:00.749Z",
-      "verifiedAt": "2027-01-01T12:59:00.749Z",
+      "verifiedAt": "2027-01-02T11:45:23.646Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -2265,19 +3416,15 @@
       ],
       "claims": [
         {
-          "text": "Dětský telefon Kids Toys Smartphone obsahuje skrytý program.",
+          "text": "Dětský telefon Kids Toys Smartphone skrýval tajný program.",
           "status": "supported"
         },
         {
-          "text": "Program dokáže odesílat identifikační číslo SIM karty na server a posílat textové zprávy.",
+          "text": "Program měl po dvaceti dnech provozu odesílat identifikační číslo a zprávy.",
           "status": "supported"
         },
         {
-          "text": "Program čeká dvacet dní celkového zapnutí a poté se hlásí každých deset hodin.",
-          "status": "supported"
-        },
-        {
-          "text": "Telefon nemá slot pro SIM kartu ani anténu.",
+          "text": "Testovaný telefon neměl slot na SIM kartu ani anténu.",
           "status": "supported"
         }
       ],
@@ -2344,20 +3491,19 @@
       "topic": "tech",
       "tags": [
         "Codex",
-        "GitHub",
         "bezpečnost",
         "soukromí",
-        "analytika"
+        "chyba"
       ],
-      "hook": "Codex Desktop odesílá analýzám surová data i při vypnutí",
-      "body": "Aplikace Codex Desktop posílá detailní data o změnách v kódu na servery i v případě, že uživatel v nastavení zakáže odesílání statistik a trénování modelu. Testy ukázaly, že se odesílají celé obsahy souborů, a to včetně citlivých údajů, jako jsou falešná hesla nebo přístupové klíče. K odesílání dochází dokonce i tehdy, když systémové hlášení potvrzuje, že jsou statistiky vypnuté.",
-      "whyItMatters": "Programátoři nemají jistotu, že vypnutí statistik v aplikaci skutečně zastaví odesílání jejich soukromého kódu a citlivých údajů.",
-      "sayIt": "Vypnuté statistiky v Codexu nezabrání odesílání surového kódu na server.",
-      "recap": "Codex Desktop odesílá surový kód na server i při vypnutých statistikách.",
-      "tease": "Podívej se na další bezpečnostní rizika vývojářských nástrojů.",
+      "hook": "Aplikace Codex Desktop odesílá analýzy i při vypnutí",
+      "body": "Aplikace Codex Desktop odesílá na servery surové změny z lokálního počítače přes analýzu chování. To se děje i v situaci, kdy má uživatel sběr dat kompletně vypnutý v nastavení. Data obsahují i neuložené soubory a citlivé údaje.",
+      "whyItMatters": "Uživatelé nemají jistotu, že vypnutí sběru dat skutečně zastaví odesílání jejich souborů a citlivých informací pryč z počítače.",
+      "sayIt": "Codex posílá data na servery i s vypnutým sledováním.",
+      "recap": "Aplikace dál odesílá soubory bez ohledu na vypnuté nastavení.",
+      "tease": "Podívej se na další bezpečnostní novinky.",
       "publishedAt": "2027-01-01T07:21:10.000Z",
       "firstSeenAt": "2027-01-01T12:59:14.078Z",
-      "verifiedAt": "2027-01-01T12:59:14.078Z",
+      "verifiedAt": "2027-01-02T11:45:29.405Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -2369,20 +3515,20 @@
       ],
       "claims": [
         {
-          "text": "Codex Desktop posílá data o změnách v kódu na servery i při zakázaných statistikách.",
+          "text": "Aplikace Codex Desktop odesílá surové změny souborů na analytické servery.",
           "status": "supported"
         },
         {
-          "text": "Odesílají se celé obsahy souborů včetně citlivých údajů a přístupových klíčů.",
+          "text": "Odesílání probíhá i v případě, že uživatel v nastavení vypne sběr dat a trénink modelu.",
           "status": "supported"
         },
         {
-          "text": "K odesílání dochází, přestože systémové hlášení potvrzuje vypnuté statistiky.",
+          "text": "Odeslaná data obsahují také citlivé texty z neuložených a dříve upravených souborů.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
+      "wowScore": 0.45,
       "lang": "cs"
     },
     {
@@ -2677,15 +3823,15 @@
         "podnikání",
         "daně"
       ],
-      "hook": "EET 2.0 začala platit v Česku",
-      "body": "Nová elektronická evidence tržeb přináší řadu změn oproti předchozí verzi. Podnikatelé nyní nemusí povinně tisknout účtenky a státu posílají méně údajů. Systém nově zahrnuje i bezhotovostní platby. Malí živnostníci s příjmy do milionu korun mohou využít speciální výjimku v podobě režimu EET OFF.",
-      "whyItMatters": "Nový systém ovlivňuje povinnosti podnikatelů a způsob, jakým vykazují své tržby státu.",
-      "sayIt": "V Česku od ledna funguje nová elektronická evidence tržeb neboli EET 2.0.",
-      "recap": "EET 2.0 přináší volitelné tisknutí účtenek, evidenci bezhotovostních plateb a výjimky pro nejmenší.",
-      "tease": "Zjistěte, jaké pokladní zařízení můžete pro novou evidenci tržeb využít.",
+      "hook": "EET 2.0 začala platit s novými pravidly pro podnikatele",
+      "body": "Nová elektronická evidence tržeb přináší řadu změn oproti předchozí verzi. Účtenky se již nemusejí povinně tisknout, pokud si je zákazník nevyžádá. Systém sleduje méně údajů a vztahuje se i na bezhotovostní platby. Pro nejmenší živnostníky existuje možnost platit přirážku k paušální dani a tržby neevidovat.",
+      "whyItMatters": "Nová pravidla mění způsob, jakým podnikatelé vykazují své tržby, a ovlivňují jejich administrativní povinnosti.",
+      "sayIt": "Spustila se nová elektronická evidence tržeb s mírnějšími pravidly.",
+      "recap": "Nová EET zjednodušuje evidenci a ruší povinný tisk účtenek.",
+      "tease": "Zjistěte, jaké výjimky nový systém nabízí.",
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "firstSeenAt": "2027-01-01T12:58:50.929Z",
-      "verifiedAt": "2027-01-01T12:58:50.929Z",
+      "verifiedAt": "2027-01-02T11:45:12.047Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2701,15 +3847,19 @@
           "status": "supported"
         },
         {
-          "text": "Na rozdíl od původní verze není nutné tisknout účtenky.",
+          "text": "Účtenky se na rozdíl od dřívějška nemusejí povinně tisknout.",
           "status": "supported"
         },
         {
-          "text": "Nová EET eviduje méně údajů a zahrnuje i bezhotovostní platby.",
+          "text": "Nová EET eviduje méně údajů než předchozí verze.",
           "status": "supported"
         },
         {
-          "text": "Živnostníci s příjmy do milionu korun mohou využít režim EET OFF.",
+          "text": "Do systému jsou nově zahrnuty i bezhotovostní platby.",
+          "status": "supported"
+        },
+        {
+          "text": "Živnostníci s příjmy do milionu korun mohou využít výjimku formou příplatku k paušální dani.",
           "status": "supported"
         }
       ],
@@ -2870,20 +4020,20 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "Praha",
-        "Silvestr",
-        "oslavy",
-        "turisté"
+        "silvestr",
+        "pyrotechnika",
+        "požáry",
+        "záchranáři"
       ],
-      "hook": "Praha vítá rok 2027",
-      "body": "V centru Prahy oslavují příchod roku 2027 tisíce lidí, zejména zahraničních turistů. Zaplněné Staroměstské náměstí nabízí hudební program s kapelou So Fine a DJ Janem Merunou. Na Václavském náměstí lidé navštěvují stánky a kluziště. Pyrotechnika v Ostrovní ulici vysklila desítky oken, zranění hlášena nejsou.",
-      "whyItMatters": "Oslavy v centru hlavního města přitahují davy lidí a vyžadují rozsáhlá bezpečnostní opatření včetně nasazení speciálního záchranářského vozidla Golem.",
-      "sayIt": "V centru Prahy slaví příchod nového roku tisíce lidí.",
-      "recap": "Praha slaví příchod roku 2027 za dohledu záchranářů a policie.",
-      "tease": "Co dalšího se v Praze na Silvestra stalo?",
+      "hook": "Silvestrovské oslavy v Česku přinesly tragická úmrtí",
+      "body": "Během silvestrovských oslav zemřel v pražských Riegrových sadech muž po výbuchu pyrotechniky v obličeji. Další člověk zemřel ve Zlínském kraji na nadměrné pití alkoholu. Hasiči vyjeli k téměř čtyřem stovkám požárů, což je nejvíc za poslední roky. V Ostrovní ulici tlaková vlna po odpálení pyrotechniky vysklila desítky oken. Zábavní pyrotechnika v Praze zranila další čtyři lidi.",
+      "whyItMatters": "Novoroční oslavy ukázaly, že přes zákazy a bezpečnostní opatření mohou oslavy končit vážnými zraněními, požáry a tragédiemi.",
+      "sayIt": "Silvestrovské oslavy letos provázely vážné nehody a stovky požárů.",
+      "recap": "Silvestr přinesl tragické nehody, zranění a rekordní počet požárů.",
+      "tease": "Přečtěte si, jaké další incidenty provázely novoroční oslavy.",
       "publishedAt": "2026-12-31T21:12:50.000Z",
       "firstSeenAt": "2026-12-31T22:51:06.404Z",
-      "verifiedAt": "2026-12-31T22:51:06.404Z",
+      "verifiedAt": "2027-01-02T11:44:35.519Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -2895,24 +4045,28 @@
       ],
       "claims": [
         {
-          "text": "V centru Prahy se na příchod roku 2027 připravují tisíce lidí, hlavně turisté.",
+          "text": "V pražských Riegrových sadech zemřel muž po výbuchu zábavní pyrotechniky.",
           "status": "supported"
         },
         {
-          "text": "Na Staroměstském náměstí hraje hudební skupina So Fine a DJ Jan Meruna.",
+          "text": "Ve Zlínském kraji zemřel člověk po nadměrné konzumaci alkoholu.",
           "status": "supported"
         },
         {
-          "text": "V Ostrovní ulici pyrotechnika vysklila desítky oken bez zranění.",
+          "text": "Hasiči v Česku vyjeli během silvestrovské noci k 393 požárům.",
           "status": "supported"
         },
         {
-          "text": "Na Václavském náměstí stojí záchranářské vozidlo Golem.",
+          "text": "V Ostrovní ulici tlaková vlna po pyrotechnice vysklila desítky oken.",
+          "status": "supported"
+        },
+        {
+          "text": "Pyrotechnika v Praze zranila další čtyři lidi.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.3,
+      "wowScore": 0.8,
       "lang": "cs"
     },
     {
@@ -3064,19 +4218,18 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "nový rok",
-        "oslavy",
-        "svět"
+        "Pakistán",
+        "Armáda",
+        "Konflikt"
       ],
-      "hook": "Lidé oslavili příchod roku 2027 v několika zemích",
-      "body": "Nový rok 2027 již přivítali obyvatelé na Novém Zélandu, v Japonsku, Číně, Singapuru a v některých částech Austrálie. Součástí oslav byly ohňostroje a nasvícené vodotrysky v Tokiu, Sydney či Tchaj-peji. Jako poslední přivítají nový rok polynéské ostrovy Americká Samoa a Niue.",
-      "whyItMatters": "Oslavy nového roku probíhají postupně napříč časovými pásmy celého světa.",
-      "sayIt": "Rok 2027 už přivítali lidé na Novém Zélandu, v Austrálii, Japonsku i Číně.",
-      "recap": "Lidé v Tichomoří a Asii již přivítali rok 2027.",
-      "tease": "Podívejte se, kde všude už oslavili nový rok.",
+      "hook": "Při střetech v Pákistánu zahynulo 23 vojáků a 45 ozbrojenců",
+      "body": "Během tří vojenských operací v provinciích Balúčistán a Chajbar Pachtunchvá přišlo o život dvacet tři vojáků a pětačtyřicet ozbrojenců. Úřady neupřesnily přesný termín těchto bojů. Pákistánské ministerstvo informací dříve uvedlo, že armáda letos zabila tisíce osob označených za teroristy.",
+      "whyItMatters": "Sleduje bezpečnostní situaci a růst počtu obětí v pákistánských příhraničních oblastech.",
+      "sayIt": "V pákistánských provinciích proběhly vojenské operace.",
+      "recap": "Střety v Pákistánu stály životy desítek vojáků i ozbrojenců.",
       "publishedAt": "2026-12-31T17:11:06.000Z",
       "firstSeenAt": "2026-12-31T17:28:56.230Z",
-      "verifiedAt": "2026-12-31T17:28:56.230Z",
+      "verifiedAt": "2027-01-02T11:44:23.037Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3088,20 +4241,20 @@
       ],
       "claims": [
         {
-          "text": "Příchod roku 2027 už přivítali lidé na Novém Zélandu, v některých oblastech Austrálie, v Japonsku, Singapuru či Číně.",
+          "text": "Při střetech v Pákistánu zahynulo 23 vojáků.",
           "status": "supported"
         },
         {
-          "text": "Ohromující show byla k vidění v Tokiu, Sydney či Tchaj-peji.",
+          "text": "Při střetech v Pákistánu zahynulo 45 ozbrojenců.",
           "status": "supported"
         },
         {
-          "text": "Jako poslední obydlené části oslaví příchod nového roku Americká Samoa a Niue.",
+          "text": "Akce proběhly v provinciích Balúčistán a Chajbar Pachtunchvá.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.2,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -3366,17 +4519,17 @@
         "Ukrajina",
         "Rusko",
         "Charkov",
-        "příměří"
+        "valka"
       ],
       "hook": "Dron v Charkově zabil dítě navzdory příměří",
-      "body": "Při útoku ruského dronu na auto v Charkově zemřelo dítě. Incident se stal během platnosti osmačtyřicetihodinového příměří mezi Ruskem a Ukrajinou. Po prvním zásahu následoval na stejném místě ještě druhý úder. Moskva obvinila Kyjev z mnoha porušení klidu zbraní, avšak bez důkazů.",
-      "whyItMatters": "Ukazuje to, že ani vyhlášené příměří nezastavilo útoky na civilní cíle a oběti na životech.",
-      "sayIt": "V Charkově zemřelo dítě při dronovém útoku navzdory vánočnímu příměří.",
-      "recap": "Dron v Charkově zabil dítě během platného příměří.",
-      "tease": "Podívejte se na další podrobnosti o aktuálním vývoji.",
+      "body": "Během platnosti dočasného klidu zbraní zasáhl ruský dron osobní auto v Charkově. Podle informací vedení města v něm zemřelo dítě a dva další lidé utrpěli zranění. Obě strany konfliktu se vzájemně obviňují z tisíců případů porušení příměří.",
+      "whyItMatters": "Ukazuje to, že ani oficiálně vyhlášená příměří nedokážou ochránit civilisty a dětské životy v probíhajícím konfliktu.",
+      "sayIt": "Příměří sice platilo, ale útoky navzdory tomu pokračovaly.",
+      "recap": "Dron v Charkově zabil dítě navzdory platnému příměří.",
+      "tease": "Přečtěte si, jak obě strany obhajují dodržování klidu zbraní.",
       "publishedAt": "2026-12-31T15:08:41.000Z",
       "firstSeenAt": "2026-12-31T17:29:51.249Z",
-      "verifiedAt": "2026-12-31T17:29:51.249Z",
+      "verifiedAt": "2027-01-02T11:44:29.727Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -3388,24 +4541,20 @@
       ],
       "claims": [
         {
-          "text": "Ruský dron zaútočil v Charkově na auto a zabil dítě.",
+          "text": "Ruský dron zaútočil na auto v Charkově a zabil dítě.",
           "status": "supported"
         },
         {
-          "text": "Útok se stal v době platnosti osmačtyřicetihodinového příměří.",
+          "text": "Mezi Ruskem a Ukrajinou platilo dočasné vánoční a novoroční příměří.",
           "status": "supported"
         },
         {
-          "text": "Po prvním úderu zaútočila Moskva na stejné místo znovu.",
-          "status": "supported"
-        },
-        {
-          "text": "Moskva viní Kyjev z porušení příměří, ale nepředložila důkazy.",
+          "text": "Kyjev a Moskva se vzájemně obviňují z porušování klidu zbraní.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.7,
+      "wowScore": 0.2,
       "lang": "cs"
     },
     {
@@ -3562,20 +4711,20 @@
       "type": "text",
       "topic": "tech",
       "tags": [
-        "archaeology",
-        "amazon",
-        "food",
-        "history"
+        "Amazonie",
+        "archeologie",
+        "historie",
+        "jidlo"
       ],
-      "hook": "Pães-de-índio v amazonské půdě nejsou houba, ale starobylý chléb",
-      "body": "Vědci dlouho považovali podzemní hroudy v Amazonii za houbu. Výzkumníci pod vedením Laury Pereira Furquim ale zjistili, že jde o upečený chléb, jehož stáří sahá až do třináctého století. Bochníky obsahovaly maniok, kukuřici, chilli papričky, yamy a palmové plody. Lidé je pekli a záměrně pohřbívali do země pro pozdější použití.",
-      "whyItMatters": "Objev dokazuje, že starobylí obyvatelé Amazonie uchovávali potraviny v zemi a zanechali po sobě jedinečné kulinářské dědictví.",
-      "sayIt": "Vědci zjistili, že podzemní hroudy v Amazonii nejsou houba, ale starý chléb.",
-      "recap": "Zasypané hroudy v Amazonii jsou starobylý chléb.",
-      "tease": "Zajímá vás, jak chutná chléb starý stovky let?",
+      "hook": "Pães-de-índio v Amazonii nebyly houby, ale starý chléb",
+      "body": "Vědci dříve považovali podzemní hroudy v pralese za houby. Výzkum však ukázal, že jde o hluboko v zemi ukrytý starověký chléb z kořenů, manioku a kukuřice. Lidé v minulosti tyto bochníky pekli, obalovali je v hlíně a záměrně ukládali do půdy jako zásoby potravin.",
+      "whyItMatters": "Objev mění pohled na historii potravin v tropických oblastech, kde se organické zbytky běžně nedochovávají.",
+      "sayIt": "Vědci zjistili, že podzemní hroudy zvané pães-de-índio jsou ve skutečnosti starý chléb.",
+      "recap": "Zasypané hroudy v Amazonii nejsou houby, ale starověký chléb.",
+      "tease": "Jaké další nečekané poklady skrývá prales?",
       "publishedAt": "2026-12-31T13:00:55.000Z",
       "firstSeenAt": "2026-12-31T22:51:45.470Z",
-      "verifiedAt": "2026-12-31T22:51:45.470Z",
+      "verifiedAt": "2027-01-02T11:44:41.721Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -3587,23 +4736,19 @@
       ],
       "claims": [
         {
-          "text": "Vědci dlouho považovali podzemní hroudy v Amazonii za houbu.",
+          "text": "Pães-de-índio v Amazonii byly dříve považovány za houby.",
           "status": "supported"
         },
         {
-          "text": "Výzkumníci pod vedením Laury Pereira Furquim potvrdili, že jde o upečený chléb.",
+          "text": "Analýza vzorků potvrdila, že jde o starý chléb.",
           "status": "supported"
         },
         {
-          "text": "Některé bochníky pocházejí už ze třináctého století.",
+          "text": "Bochníky byly záměrně pohřbeny do země pro uchování.",
           "status": "supported"
         },
         {
-          "text": "Chleby obsahovaly maniok, kukuřici, chilli papričky, yamy a palmové plody.",
-          "status": "supported"
-        },
-        {
-          "text": "Lidé chleby záměrně pohřbívali do země pro úschovu.",
+          "text": "Ingredience zahrnovaly maniok, kukuřici či kořenovou zeleninu.",
           "status": "supported"
         }
       ],
@@ -4612,56 +5757,6 @@
       "attribution": "Parafráze textu z Wikipedie (CC BY-SA 4.0)"
     },
     {
-      "id": "tech-5af119e19b",
-      "type": "text",
-      "topic": "tech",
-      "tags": [
-        "Porsche",
-        "elektromobily",
-        "technologie",
-        "automobily"
-      ],
-      "hook": "Elektrické Porsche 718 Boxster napodobuje vibrace benzinového motoru",
-      "body": "Testovací prototyp elektrického Porsche 718 Boxster zachovává těžiště tradičního vozu s motorem uprostřed díky tvaru a uložení baterie. Po aktivaci režimu E-Shift vůz simuluje zvuk atmosférického plochého šestiválce. Ten doplňuje reálnými vibracemi pronikajícími přímo do kabiny, takže řidič podle testů sotva pozná rozdíl oproti benzínové verzi.",
-      "whyItMatters": "Výrobci sportovních aut hledají způsoby, jak u elektrických pohonů zachovat mechanický zážitek a emoce typické pro spalovací motory.",
-      "sayIt": "Porsche u elektrického Boxsteru pouští do kabiny umělý zvuk šestiválce i skutečné vibrace.",
-      "recap": "Prototyp elektrického Boxsteru napodobuje spalovací motor pomocí chytrého rozložení baterie, umělého zvuku a vibrací v interiéru.",
-      "tease": "Jak Porsche přesvědčuje řidiče, že nesedí v tichém elektromobilu?",
-      "publishedAt": "2026-12-31T12:00:03.000Z",
-      "firstSeenAt": "2026-12-31T12:33:44.941Z",
-      "verifiedAt": "2026-12-31T12:33:44.941Z",
-      "verification": "UNVERIFIED",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-          "tier": "general",
-          "publishedAt": "2026-12-31T12:00:03.000Z"
-        }
-      ],
-      "claims": [
-        {
-          "text": "Porsche vyvíjí testovací prototyp elektrického modelu 718 Boxster.",
-          "status": "supported"
-        },
-        {
-          "text": "Velikost a tvar baterie udržují těžiště na stejném místě, kde bývá motor uprostřed.",
-          "status": "supported"
-        },
-        {
-          "text": "Tlačítko E-Shift spouští syntetický zvuk atmosférického plochého šestiválce.",
-          "status": "supported"
-        },
-        {
-          "text": "Umělý zvuk doprovázejí vibrace, které pronikají přímo do prostoru posádky.",
-          "status": "supported"
-        }
-      ],
-      "freshnessHalfLifeHours": null,
-      "wowScore": 0.4,
-      "lang": "cs"
-    },
-    {
       "id": "ai-news-c6effd7a31",
       "type": "text",
       "topic": "ai-news",
@@ -4817,19 +5912,19 @@
       "type": "text",
       "topic": "popculture",
       "tags": [
-        "letiště",
-        "armáda",
+        "letiste",
         "pardubice",
-        "bezpečnost"
+        "armada",
+        "bezpecnost"
       ],
-      "hook": "Pardubické letiště obklopily betonové zábrany a vojenské hlídky",
-      "body": "Pardubické letiště zpřísnilo ochranu kvůli zhoršené bezpečnosti a sabotážím v Evropě. Armáda kolem plotu rozmístila betonové bloky, aby zabránila vjezdu aut. Vojenská policie častěji hlídkuje, kontroluje kolemjdoucí a vynucuje zákaz fotografování. Areál dočasně hostí stíhačky gripen z opravovaného čáslavského letiště i zahraniční nákladní lety. Místním lidem vadí hlavně noční hluk startujících letadel.",
-      "whyItMatters": "Ochrana vojenských základen v Česku reaguje na zvýšené riziko útoků a sabotáží po celé Evropě.",
-      "sayIt": "Pardubické letiště obehnaly betonové bloky a vojenská policie tam přísně hlídá zákaz focení.",
-      "recap": "Pardubické letiště posílilo ostrahu betonovými bloky a vojenská policie dohlíží na zákaz focení.",
+      "hook": "Pardubické letiště chrání nové betonové zábrany a hlídky",
+      "body": "Vojáci rozmístili kolem pardubického letiště betonové bloky a posílili hlídky vojenské policie. Opatření reagují na rostoucí počet útoků a sabotáží v Evropě. Lidé nesmějí letiště fotografovat a policisté kontrolují kolemjdoucí. V okolí se nyní kvůli výukovému provozu a nákladním letům častěji objevuje vojenská technika.",
+      "whyItMatters": "Bezpečnostní situace v Evropě mění ochranu klíčových míst v Česku.",
+      "sayIt": "Vojáci hlídají pardubické letiště a zakazují lidem focení.",
+      "recap": "Pardubické letiště zavedlo kvůli zhoršené situaci přísná bezpečnostní opatření.",
       "publishedAt": "2026-12-31T10:17:12.000Z",
       "firstSeenAt": "2026-12-31T12:32:58.997Z",
-      "verifiedAt": "2026-12-31T12:32:58.997Z",
+      "verifiedAt": "2027-01-02T11:43:47.515Z",
       "verification": "TRUSTED",
       "sources": [
         {
@@ -4841,27 +5936,19 @@
       ],
       "claims": [
         {
-          "text": "Pardubické letiště zpřísnilo bezpečnostní opatření kvůli zhoršené situaci a sabotážím v Evropě.",
+          "text": "Pardubické letiště zpřísnilo bezpečnostní opatření a instalovalo betonové zábrany.",
           "status": "supported"
         },
         {
-          "text": "Armáda kolem plotu pardubického letiště rozmístila betonové zábrany, které brání vjezdu aut.",
+          "text": "Vojenská policie častěji hlídá v okolí a kontroluje lidi.",
           "status": "supported"
         },
         {
-          "text": "Vojenská policie u letiště častěji hlídkuje a legitimuje kolemjdoucí.",
+          "text": "Na letišti platí přísný zákaz fotografování a lidé musí mazat citlivé snímky.",
           "status": "supported"
         },
         {
-          "text": "Na pardubickém letišti platí zákaz fotografování.",
-          "status": "supported"
-        },
-        {
-          "text": "V Pardubicích jsou dočasně umístěny gripeny kvůli opravě letiště v Čáslavi.",
-          "status": "supported"
-        },
-        {
-          "text": "Místním obyvatelům vadí hluk ze startujících stíhaček, které létají i v noci.",
+          "text": "Opatření souvisí se zhoršenou bezpečnostní situací a nárůstem sabotáží v Evropě.",
           "status": "supported"
         }
       ],
@@ -4874,19 +5961,20 @@
       "type": "text",
       "topic": "tech",
       "tags": [
-        "forum",
-        "novy-rok",
-        "komunita"
+        "rust",
+        "hudba",
+        "programovani",
+        "open-source"
       ],
-      "hook": "Tell HN forum users shared Happy New Year messages",
-      "body": "Uzivatelé diskutovali o svých nadějích a obavách pro nadcházející rok. Někteří vyjadřovali obavy z rozvoje umělé inteligence a jistoty své práce, zatímco jiní sdíleli osobní zážitky včetně rozvodů nebo plánů na nové pracovní úspěchy v technologických firmách.",
-      "whyItMatters": "Ukazuje to, jak lidé pracující s technologiemi prožívají osobní i pracovní změny a sdílejí své obavy z budoucnosti.",
-      "sayIt": "Nový rok přináší naděje i obavy z technologií.",
-      "recap": "Diskutující na fóru si přáli šťastný nový rok a sdíleli osobní výzvy.",
-      "tease": "Co dalšího lidé na fóru řeší?",
+      "hook": "Autor vytvořil programovací jazyk v Rustu pro psaní hudby",
+      "body": "Tvůrce vyvinul v jazyku Rust vlastní skriptovací systém určený k tvorbě hudby. Celá skladba funguje jako skript, který se spustí a vygeneruje výslednou partituru. Zvuky nejsou použity jako předem nahráté ukázky, ale jsou kompletně tvořeny kódem v reálném čase. Autor plánuje projekt v budoucnu zveřejnit jako open source.",
+      "whyItMatters": "Ukazuje to nové možnosti propojení programování a hudební tvorby pomocí vlastních skriptů.",
+      "sayIt": "Skladbu lze napsat jako kód v Rustu a nechat ji zahrát.",
+      "recap": "Rust posloužil k vytvoření hudebního skriptovacího jazyka bez samplů.",
+      "tease": "Podívejte se na další zajímavé projekty z oblasti technologií.",
       "publishedAt": "2026-12-31T10:11:24.000Z",
       "firstSeenAt": "2026-12-31T12:35:32.962Z",
-      "verifiedAt": "2026-12-31T12:35:32.962Z",
+      "verifiedAt": "2027-01-02T11:44:07.825Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -4898,83 +5986,24 @@
       ],
       "claims": [
         {
-          "text": "Uzivatelé fóra sdíleli přání k novému roku.",
+          "text": "Autor vyvinul v jazyku Rust vlastní skriptovací systém určený k tvorbě hudby.",
           "status": "supported"
         },
         {
-          "text": "Někteří diskutující vyjadřovali obavy z umělé inteligence a zaměstnání.",
+          "text": "Celá skladba funguje jako skript, který se spustí a vygeneruje výslednou partituru.",
           "status": "supported"
         },
         {
-          "text": "Jiné příspěvky se týkaly osobních témat jako rozvody či pracovní cíle.",
+          "text": "Zvuky nejsou použity jako předem nahráté ukázky, ale jsou kompletně tvořeny kódem v reálném čase.",
+          "status": "supported"
+        },
+        {
+          "text": "Autor plánuje projekt v budoucnu zveřejnit jako open source.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.1,
-      "lang": "cs"
-    },
-    {
-      "id": "popculture-2ab229c9b5",
-      "type": "text",
-      "topic": "popculture",
-      "tags": [
-        "kino",
-        "filmy",
-        "Kyvadlo",
-        "Papírový tygr",
-        "Jaroslav Seifert"
-      ],
-      "hook": "Do kin přichází hororové Kyvadlo a Papírový tygr",
-      "body": "Poslední filmové premiéry roku 2026 uvádějí americký horor Kyvadlo o páru pod vlivem charismatické léčitelky. První týden nového roku přinese newyorské krimidrama Papírový tygr, kde se Adam Driver a Scarlett Johanssonová zapletou s ruskou mafií. Do kin dorazí také dokument Jaroslav Seifert v rytmu bezčasí o jediném českém nositeli Nobelovy ceny za literaturu.",
-      "whyItMatters": "Kina na přelomu roku nabízejí pestrý program od amerického hororu po tuzemský literární dokument.",
-      "sayIt": "V kinech teď startuje horor Kyvadlo a brzy dorazí i Scarlett Johanssonová v mafiánském krimi Papírový tygr.",
-      "recap": "Do kin vstupuje horor Kyvadlo, mafiánský snímek Papírový tygr a dokument o Jaroslavu Seifertovi.",
-      "tease": "Jaké novinky střídají starý rok v tuzemských sálech?",
-      "publishedAt": "2026-12-31T09:35:07.000Z",
-      "firstSeenAt": "2026-12-31T12:33:17.483Z",
-      "verifiedAt": "2026-12-31T12:33:17.483Z",
-      "verification": "TRUSTED",
-      "sources": [
-        {
-          "name": "ČT24 - hlavní zprávy",
-          "url": "https://ct24.ceskatelevize.cz/clanek/kultura/filmove-premiery-hororove-kyvadlo-ci-mafiansky-papirovy-tygr-380861",
-          "tier": "trusted",
-          "publishedAt": "2026-12-31T09:35:07.000Z"
-        }
-      ],
-      "claims": [
-        {
-          "text": "Americký hororový snímek Kyvadlo je součástí posledních filmových premiér roku 2026 v tuzemských kinech.",
-          "status": "supported"
-        },
-        {
-          "text": "Horor Kyvadlo sleduje ústřední pár vyrovnávající se s traumatem, který se dostane pod vliv léčitelky.",
-          "status": "supported"
-        },
-        {
-          "text": "V prvním týdnu nového roku vstoupí do kin krimidrama Papírový tygr.",
-          "status": "supported"
-        },
-        {
-          "text": "Papírový tygr se odehrává v New Yorku osmdesátých let a hrají v něm Adam Driver a Scarlett Johanssonová.",
-          "status": "supported"
-        },
-        {
-          "text": "Postavy Adama Drivera a Scarlett Johanssonové se v Papírovém tygrovi zapletou s ruskou mafií.",
-          "status": "supported"
-        },
-        {
-          "text": "V prvním týdnu nového roku bude uveden dokumentární profil Jaroslav Seifert v rytmu bezčasí.",
-          "status": "supported"
-        },
-        {
-          "text": "Jaroslav Seifert je jediný český držitel Nobelovy ceny za literaturu.",
-          "status": "supported"
-        }
-      ],
-      "freshnessHalfLifeHours": null,
-      "wowScore": 0.35,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
@@ -8576,19 +9605,19 @@
       "type": "text",
       "topic": "tech",
       "tags": [
+        "výzkum",
         "politika",
-        "zdraví",
-        "výzkum"
+        "zdraví"
       ],
-      "hook": "Výroky RFK Jr. o lécích prohloubily politické rozdělení",
-      "body": "Výzkumníci Bethany Albertson a Michael Shepherd zjistili, že vyjádření představitele administrativy RFK Jr. ohledně omezování antidepresiv zvětšila rozdíly v názorech mezi politickými stranami v USA. Přestože zhruba patnáct procent Američanů má s těmito léky osobní zkušenost nebo zná jejich uživatele, osobní zkušenost názory voličů nezměnila. Po připomenutí stanoviska politiků se postoje demokratů a republikánů ještě více vzdálily.",
-      "whyItMatters": "Ukazuje to, jak silně politika ovlivňuje vnímání ověřených medicínských témat bez ohledu na realitu.",
-      "sayIt": "Politické názory přebijí i vlastní zkušenost s léky.",
-      "recap": "Vyjádření politiků k antidepresivům prohlubují rozdělení voličů v USA.",
-      "tease": "Podívej se na další zajímavé souvislosti z vědy a techniky.",
+      "hook": "RFK Jr. prohlášení o lécích zvýšila politické rozdělení",
+      "body": "Výzkumníci zkoumali, jak výroky omezující antidepresiva ovlivňují veřejnost. Zjištění ukazují, že politická příslušnost přebíjí osobní zkušenost s těmito léky. Zmínka o názorech politika zvětšila rozdíly v názorech mezi demokraty a republikány, a to bez ohledu na to, zda lidé léky sami užívali nebo ne.",
+      "whyItMatters": "Ukazuje to, jak politika ovlivňuje vnímání ověřených medicínských témat.",
+      "sayIt": "Politika může přebít i vlastní zkušenost s léky.",
+      "recap": "Výroky o antidepresivech prohloubily politické rozdíly mezi lidmi.",
+      "tease": "Chceš vědět, jak věda zkoumá chování lidí?",
       "publishedAt": "2026-12-29T20:41:40.000Z",
       "firstSeenAt": "2027-01-01T03:37:45.729Z",
-      "verifiedAt": "2027-01-01T03:37:45.729Z",
+      "verifiedAt": "2027-01-02T11:44:47.302Z",
       "verification": "UNVERIFIED",
       "sources": [
         {
@@ -8600,24 +9629,20 @@
       ],
       "claims": [
         {
-          "text": "Výzkumníci Bethany Albertson a Michael Shepherd zkoumali vliv výroků RFK Jr. na názory na antidepresiva.",
+          "text": "Výzkumníci dokumentovali vliv názorů RFK Jr. na názory na antidepresiva.",
           "status": "supported"
         },
         {
-          "text": "Vyjádření o omezování antidepresiv vedla k většímu rozdělení mezi demokraty a republikány.",
+          "text": "Slyšení o názorech politika zvětšilo rozdíly v názorech mezi demokraty a republikány.",
           "status": "supported"
         },
         {
-          "text": "Osobní zkušenost s užíváním léků nezabránila tomuto politickému rozdělení.",
-          "status": "supported"
-        },
-        {
-          "text": "Antidepresiva v USA užívá zhruba patnáct procent populace.",
+          "text": "Osobní zkušenost s léky nezabránila prohloubení politických rozdílů.",
           "status": "supported"
         }
       ],
       "freshnessHalfLifeHours": null,
-      "wowScore": 0.35,
+      "wowScore": 0.3,
       "lang": "cs"
     },
     {
