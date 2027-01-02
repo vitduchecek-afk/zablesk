@@ -1,8 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T11:46:41.895Z",
+  "generatedAt": "2027-01-02T14:51:13.624Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "tech-6fd90c67f1",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "AI",
+        "modely",
+        "lokální-AI",
+        "Qwen"
+      ],
+      "hook": "Model Ajax vylepšuje práci s webem na vlastním hardwaru",
+      "body": "Ajax je upravená verze modelu Qwen 3.5 9B. Díky nástroji Odysseus lépe vyhledává na internetu, čte soubory a ovládá aplikace. Celý systém běží přímo na vašem počítači, aniž by potřeboval cloud. Ve výkonnostních testech GAIA dosáhl skóre 54,7 %, přičemž existuje i úspornější čtyřbitová verze s minimální ztrátou kvality.",
+      "whyItMatters": "Umožňuje provozovat pokročilého asistenta schopného práce s webem lokálně, což zvyšuje soukromí a nezávislost na externích serverech.",
+      "sayIt": "Ajax je chytrý pomocník, kterého si nainstalujete přímo do svého počítače.",
+      "recap": "Ajax je lokálně běžící model vycházející z Qwen 3.5, který exceluje v práci s internetem a nástroji.",
+      "tease": "Zajímá vás, jak si ho stáhnout?",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "firstSeenAt": "2027-01-02T14:51:13.623Z",
+      "verifiedAt": "2027-01-02T14:51:13.623Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Hacker News (body nad 100)",
+          "url": "https://data.pewdiepie.com/",
+          "tier": "general",
+          "publishedAt": "2027-01-02T11:58:16.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Ajax je upravený model Qwen 3.5 9B.",
+          "status": "supported"
+        },
+        {
+          "text": "Model běží kompletně na vlastním hardwaru uživatele.",
+          "status": "supported"
+        },
+        {
+          "text": "Ajax využívá rozhraní Odysseus pro práci s webem a soubory.",
+          "status": "supported"
+        },
+        {
+          "text": "V testech GAIA dosáhl model výsledku 54,7 %.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-49bf7b93e9",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "historie",
+        "druhá světová válka",
+        "kanada",
+        "osudy"
+      ],
+      "hook": "Jozef Cipin přežil nacistické tábory a emigroval do Kanady",
+      "body": "Jozef Cipin prožil dětství v pracovním táboře v Novákách, vězení gestapa a terezínském ghettu. Navzdory výslechům nic neprozradil a přežil válku, ačkoliv ho rodina považovala za mrtvého. Po studiu chemie a fyziky a událostech roku 1968 emigroval do Kanady.",
+      "whyItMatters": "Příběh ukazuje mimořádnou odolnost člověka, který navzdory ztrátě rodinných příslušníků a útrapám holokaustu našel sílu vybudovat nový život.",
+      "sayIt": "Tu největší loterii už jsem vyhrál – můj život.",
+      "recap": "Jozef Cipin přežil holokaust a dnes žije v Kanadě.",
+      "tease": "Přečtěte si o dalších pamětnících těžkých dob minulého století.",
+      "publishedAt": "2027-01-02T11:45:06.000Z",
+      "firstSeenAt": "2027-01-02T14:50:50.431Z",
+      "verifiedAt": "2027-01-02T14:50:50.431Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/tu-nejvetsi-loterii-uz-jsem-vyhral-muj-zivot-rika-jozef-cipin-380726",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T11:45:06.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Jozef Cipin prošel pracovním táborem v Novákách, vězením gestapa a terezínským ghettem.",
+          "status": "supported"
+        },
+        {
+          "text": "Rodina ho považovala za mrtvého, ale pronásledování přežil.",
+          "status": "supported"
+        },
+        {
+          "text": "V roce 1968 emigroval a dnes žije v Kanadě.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "history-b43381e928",
       "type": "text",
