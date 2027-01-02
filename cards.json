@@ -1,8 +1,251 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:00:34.442Z",
+  "generatedAt": "2027-01-02T07:40:09.718Z",
   "lang": "cs",
   "cards": [
+    {
+      "id": "popculture-e8a2f9de56",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "porodnost",
+        "rodina",
+        "statistika"
+      ],
+      "hook": "První miminka roku 2027 získají 400 tisíc",
+      "body": "Stát zvyšuje rodičovský příspěvek na 400 tisíc korun, aby zastavil propad porodnosti. Statistici odhadují, že se loni narodilo přibližně 73 tisíc dětí, což je další pokles. Za prvních devět měsíců přišlo na svět 55 800 dětí, což je o téměř 3,5 tisíce méně než loni. Naopak 84 tisíc lidí za stejné období zemřelo a průměrný věk populace stoupl na 43,3 roku.",
+      "whyItMatters": "Ukazuje to, jak stát finančně reaguje na klesající porodnost a stárnutí obyvatelstva.",
+      "sayIt": "Rodiče nových dětí dostanou vyšší příspěvek.",
+      "recap": "Porodnost v Česku klesá a rodičovský příspěvek roste na 400 tisíc.",
+      "tease": "Podívejte se na další domácí zprávy.",
+      "publishedAt": "2027-01-02T06:00:00.000Z",
+      "firstSeenAt": "2027-01-02T07:39:40.416Z",
+      "verifiedAt": "2027-01-02T07:39:40.416Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pro-petileteho-jindricha-bojujiciho-s-leukemii-se-nasel-darce-380888",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T06:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "První miminka roku 2027 dostanou rodičovský příspěvek 400 tisíc korun.",
+          "status": "supported"
+        },
+        {
+          "text": "Statistici odhadují loňský počet novorozenců na 73 tisíc.",
+          "status": "supported"
+        },
+        {
+          "text": "Od ledna do září se narodilo 55 800 dětí, což je o skoro 3,5 tisíce méně než loni.",
+          "status": "supported"
+        },
+        {
+          "text": "Za stejné období zemřelo 84 tisíc lidí.",
+          "status": "supported"
+        },
+        {
+          "text": "Průměrný věk obyvatelstva je 43,3 roku.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "science-c7ab1a6603",
+      "type": "text",
+      "topic": "science",
+      "tags": [
+        "vesmír",
+        "astronomie",
+        "ISS",
+        "Mléčná dráha"
+      ],
+      "hook": "Astronaut Don Pettit zachytil Mléčnou dráhu z vesmíru",
+      "body": "Astronaut Don Pettit vyfotografoval zářící pás naší galaxie z okna kosmické lodi Dragon spojené s Mezinárodní vesmírnou stanicí. Snímek vznikl v lednu 2025 ve výšce zhruba 400 kilometrů nad Tichým oceánem. Na fotce jsou vidět také Velké a Malé Magellanovo mračno či souhvězdí Jižní kříž.",
+      "whyItMatters": "Snímek ukazuje pohled na vesmír z oběžné dráhy Země, který běžný člověk nezažije.",
+      "sayIt": "Věděl jsi, že astronaut Don Pettit vyfotografoval Mléčnou dráhu přímo z vesmírné stanice?",
+      "recap": "Astronaut nafotil Mléčnou dráhu z vesmírné stanice.",
+      "tease": "Podívej se na další vesmírné snímky.",
+      "publishedAt": "2027-01-02T05:05:00.000Z",
+      "firstSeenAt": "2027-01-02T07:39:45.451Z",
+      "verifiedAt": "2027-01-02T07:39:45.451Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "NASA News Releases",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T05:05:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Astronaut Don Pettit zachytil Mléčnou dráhu z vesmíru.",
+          "status": "supported"
+        },
+        {
+          "text": "Snímek pořídil z okna lodi Dragon u Mezinárodní vesmírné stanice v lednu 2025.",
+          "status": "supported"
+        },
+        {
+          "text": "Stanice se nacházela asi 400 kilometrů nad Tichým oceánem.",
+          "status": "supported"
+        },
+        {
+          "text": "Na fotografii jsou vidět Magellanova mračna a souhvězdí Jižní kříž.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.6,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-6d93674d98",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "politika",
+        "vláda",
+        "parlament",
+        "daně"
+      ],
+      "hook": "Politiky v lednu čekají daně, úspory i poplatky",
+      "body": "V prvním měsíci roku zahájí činnost vláda, sněmovna i Senát. Vládní koalice plánuje předložit řadu zákonů zaměřených na daňové oblasti a šetření. Opozice zároveň požaduje snižování rozpočtového schodku. Politici rovněž projednají změny v penzích nebo úpravy podpor v nezaměstnanosti.",
+      "whyItMatters": "Ukazuje, jaké politické kroky a zákony ovlivní chod státu hned na začátku roku.",
+      "sayIt": "Vláda a parlament budou v lednu řešit daně, úspory a penze.",
+      "recap": "Politici začínají rok projednáváním daní, penzí a úspor.",
+      "tease": "Co dalšího přinese nový rok v politice?",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "firstSeenAt": "2027-01-02T07:39:51.392Z",
+      "verifiedAt": "2027-01-02T07:39:51.392Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zacatek-roku-v-politice-vladu-i-parlament-cekaji-dane-uspory-i-verejnopravni-poplatky-380885",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "V lednu čeká politiky jednání vlády, sněmovny i Senátu.",
+          "status": "supported"
+        },
+        {
+          "text": "Koalice chce předložit zákony zaměřené na daně a úspory.",
+          "status": "supported"
+        },
+        {
+          "text": "Senát má probrat změny v penzijním spoření a snížení podpor.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.2,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-f8689f7f69",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "USA",
+        "Írán",
+        "bomba",
+        "konflikt"
+      ],
+      "hook": "USA shodily bombu GBU-43/B na Írán",
+      "body": "Americká armáda použila svou nejsilnější nejadernou zbraň přezdívanou matka všech bomb při úderu na ostrov v Hormuzském průlivu. Cílem měly být revoluční gardy. Tato zbraň váží asi devět a půl tuny, exploduje před dopadem a byla vyvinuta před invazí do Iráku. Dříve ji USA použily v roce 2017 v Afghánistánu.",
+      "whyItMatters": "Ukazuje to použití extrémně silné konvenční zbraně v současném konfliktu.",
+      "sayIt": "Američané zasáhli Írán nejsilnější nejadernou bombou.",
+      "recap": "USA použily v Íránu masivní bombu GBU-43/B.",
+      "tease": "Přečtěte si podrobnosti o historii této obří zbraně.",
+      "publishedAt": "2027-01-02T03:48:36.000Z",
+      "firstSeenAt": "2027-01-02T07:39:57.550Z",
+      "verifiedAt": "2027-01-02T07:39:57.550Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/americane-shodili-na-iran-matku-vsech-bomb-uvedla-armada-380898",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T03:48:36.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "USA shodily bombu GBU-43/B na ostrov v Íránu.",
+          "status": "supported"
+        },
+        {
+          "text": "Zbraň je přezdívaná matka všech bomb.",
+          "status": "supported"
+        },
+        {
+          "text": "Bomba váží asi devět a půl tuny.",
+          "status": "supported"
+        },
+        {
+          "text": "Americká armáda ji dříve použila v roce 2017 v Afghánistánu.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
+    {
+      "id": "popculture-55f6e168d8",
+      "type": "text",
+      "topic": "popculture",
+      "tags": [
+        "Írán",
+        "USA",
+        "Donald Trump"
+      ],
+      "hook": "Donald Trump uvedl, že útoky na Írán potrvají",
+      "body": "Americký prezident Donald Trump prohlásil, že vojenské údery budou pokračovat tak dlouho, jak to bude nutné. USA a Izrael zaútočily na několik míst včetně Teheránu a Mašhadu. Mezi oběťmi je hlavní poradce nejvyššího duchovního vůdce Saíd Džalílí. Trump také zmínil možný útok na podzemní zařízení Pickaxe Mountain.",
+      "whyItMatters": "Konflikt na Blízkém východě dál eskaluje a přináší ztráty na životech mezi vysokými íránskými činiteli.",
+      "sayIt": "Údery na Írán potrvají tak dlouho, jak bude třeba, tvrdí Donald Trump.",
+      "recap": "Vojenské údery proti Íránu budou pokračovat, oznámil americký prezident.",
+      "publishedAt": "2027-01-02T02:55:11.000Z",
+      "firstSeenAt": "2027-01-02T07:40:03.308Z",
+      "verifiedAt": "2027-01-02T07:40:03.308Z",
+      "verification": "TRUSTED",
+      "sources": [
+        {
+          "name": "ČT24 - hlavní zprávy",
+          "url": "https://ct24.ceskatelevize.cz/clanek/svet/udery-proti-iranu-potrvaji-tak-dlouho-jak-bude-treba-prohlasil-trump-380897",
+          "tier": "trusted",
+          "publishedAt": "2027-01-02T02:55:11.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Donald Trump prohlásil, že údery proti Íránu potrvají tak dlouho, jak bude třeba.",
+          "status": "supported"
+        },
+        {
+          "text": "Při útocích zahynul hlavní poradce nejvyššího duchovního vůdce Saíd Džalílí.",
+          "status": "supported"
+        },
+        {
+          "text": "Spojené státy pravděpodobně zaútočí na podzemní komplex Pickaxe Mountain.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.8,
+      "lang": "cs"
+    },
     {
       "id": "popculture-7e4226317b",
       "type": "text",
@@ -613,6 +856,51 @@
       ],
       "freshnessHalfLifeHours": null,
       "wowScore": 0.5,
+      "lang": "cs"
+    },
+    {
+      "id": "tech-8f7b5a162d",
+      "type": "text",
+      "topic": "tech",
+      "tags": [
+        "bakterie",
+        "biologie",
+        "věda"
+      ],
+      "hook": "Bakterie dokážou posunout vnitřní hodiny buněk",
+      "body": "Vědci zjistili, že zbytky bakterií dokážou výrazně posunout vnitřní denní rytmus buněk. V laboratorních pokusech působily i mrtvé bakterie, které dokázaly přenastavit čas buněk u myší, lidí, rostlin i řas. Tento objev ukazuje, že mikroby mohou fungovat jako dosud přehlížený časový signál pro živé organismy.",
+      "whyItMatters": "Tento objev odhaluje zcela nový způsob, jakým mikroby ovlivňují živé organismy. Může vést k lepšímu pochopení toho, jak naše tělo měří čas v místech, kam se nedostane světlo.",
+      "sayIt": "Bakterie dokážou resetovat vnitřní hodiny buněk.",
+      "recap": "Bakteriální zbytky dokážou v laboratoři posunout vnitřní čas buněk různých organismů.",
+      "tease": "Zjistěte, jaké další nečekané vlivy formují denní rytmus našeho těla.",
+      "publishedAt": "2027-01-01T17:01:02.000Z",
+      "firstSeenAt": "2027-01-02T07:40:09.718Z",
+      "verifiedAt": "2027-01-02T07:40:09.718Z",
+      "verification": "UNVERIFIED",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "tier": "general",
+          "publishedAt": "2027-01-01T17:01:02.000Z"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Bakteriální zbytky dokážou posunout vnitřní hodiny buněk.",
+          "status": "supported"
+        },
+        {
+          "text": "V laboratoři působily i mrtvé bakterie.",
+          "status": "supported"
+        },
+        {
+          "text": "Změny se objevily u myších i lidských buněk, rostlin a řas.",
+          "status": "supported"
+        }
+      ],
+      "freshnessHalfLifeHours": null,
+      "wowScore": 0.4,
       "lang": "cs"
     },
     {
